@@ -1,0 +1,371 @@
+[
+  {
+    "id": "k-5996",
+    "kategori": "Kanunlar",
+    "kod": "5996",
+    "baslik": "Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu",
+    "tarih_sayi": "RG: 13.06.2010 - 27610",
+    "ozet": "Gıda ve yem güvenilirliği, resmi kontroller, hijyen esasları, taklit-tağşiş ve idari para cezalarının (Madde 40, 41, 42) temel kanunu.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/34488"
+  },
+  {
+    "id": "k-5977",
+    "kategori": "Kanunlar",
+    "kod": "5977",
+    "baslik": "Biyogüvenlik Kanunu",
+    "tarih_sayi": "RG: 26.03.2010 - 27533",
+    "ozet": "Genetik yapısı değiştirilmiş organizmalar (GDO) ve ürünlerinin gıda/yem amaçlı kullanım, risk değerlendirmesi ve denetim esasları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/29065"
+  },
+  {
+    "id": "k-5262",
+    "kategori": "Kanunlar",
+    "kod": "5262",
+    "baslik": "Organik Tarım Kanunu",
+    "tarih_sayi": "RG: 03.12.2004 - 25659",
+    "ozet": "Organik tarım ürünleri ve girdilerinin üretimi, sertifikasyonu, etiketlenmesi ve denetim yaptırımları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/28637"
+  },
+  {
+    "id": "k-4634",
+    "kategori": "Kanunlar",
+    "kod": "4634",
+    "baslik": "Şeker Kanunu",
+    "tarih_sayi": "RG: 19.04.2001 - 24378",
+    "ozet": "Şeker üretimi, kotaları, nişasta bazlı şekerler ve piyasa denetimi esasları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/33187"
+  },
+  {
+    "id": "y-mikro-2025",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "TGK-2025",
+    "baslik": "Türk Gıda Kodeksi Mikrobiyolojik Kriterler Yönetmeliği",
+    "tarih_sayi": "RG: 13.02.2025 - 32812",
+    "ozet": "Gıdaların mikrobiyolojik güvenilirlik ve süreç hijyeni kriterlerini (Salmonella, Listeria, E. coli vb.) belirleyen 2025 güncel yönetmelik.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/205266"
+  },
+  {
+    "id": "y-bulasan-2023",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "TGK-2023",
+    "baslik": "Türk Gıda Kodeksi Bulaşanlar Yönetmeliği",
+    "tarih_sayi": "RG: 05.11.2023 - 32360",
+    "ozet": "Gıdalardaki mikotoksin (aflatoksin, okratoksin), ağır metal (kurşun, kadmiyum, cıva) ve dioksin maksimum limitlerini düzenler.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/199647"
+  },
+  {
+    "id": "y-katki-2023",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "TGK-2023",
+    "baslik": "Türk Gıda Kodeksi Gıda Katkı Maddeleri Yönetmeliği",
+    "tarih_sayi": "RG: 13.10.2023 - 32338 Mük.",
+    "ozet": "Gıdalarda izin verilen katkı maddeleri, kullanım koşulları ve maksimum kullanım limitlerini belirler.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-beslenme-2023",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "TGK-2023",
+    "baslik": "Türk Gıda Kodeksi Beslenme Beyanları Yönetmeliği",
+    "tarih_sayi": "RG: 20.04.2023 - 32169",
+    "ozet": "Gıda etiket ve tanıtımlarında 'şekersiz, düşük yağlı, yüksek proteinli' gibi beslenme beyanlarının kullanım şartlarını düzenler.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-taklit-2021",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "5996-TT",
+    "baslik": "Gıda ve Yemlerde Taklit ve Tağşiş Fiili ve İdari Para Cezalarının Hesaplanmasına Dair Yönetmelik",
+    "tarih_sayi": "RG: 16.04.2021 - 31456",
+    "ozet": "5996 m. 40/1-l kapsamında taklit/tağşiş tespiti ve yıllık gayri safi gelirin %1'i üzerinden İPC hesaplama usullerini düzenler.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-pestisit-2021",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "TGK-MRL",
+    "baslik": "Türk Gıda Kodeksi Pestisitlerin Maksimum Kalıntı Limitleri Yönetmeliği",
+    "tarih_sayi": "RG: 27.09.2021 - 31611",
+    "ozet": "Bitkisel ve hayvansal gıdalarda pestisit maksimum kalıntı limitlerini (MRL) belirler.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-lab-2022",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "LAB-2022",
+    "baslik": "Gıda Kontrol Laboratuvarları Yönetmeliği",
+    "tarih_sayi": "RG: 18.02.2022 - 31754",
+    "ozet": "Resmi ve özel gıda kontrol laboratuvarlarının kuruluş, yetki, analiz ve denetim esaslarını düzenler.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-etiket-2017",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "TGK-ETK",
+    "baslik": "Türk Gıda Kodeksi Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği",
+    "tarih_sayi": "RG: 26.01.2017 - 29960 Mük.",
+    "ozet": "Zorunlu etiket bilgileri, alerjen bildirimi, TETT/STT, menşe ve tüketiciyi yanıltıcı beyan yasakları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/95839"
+  },
+  {
+    "id": "y-farmakolojik-2017",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "TGK-FAR",
+    "baslik": "Hayvansal Gıdalarda Bulunabilecek Farmakolojik Aktif Maddelerin Sınıflandırılması ve MRL Yönetmeliği",
+    "tarih_sayi": "RG: 07.03.2017 - 30000",
+    "ozet": "Hayvansal gıdalardaki veteriner ilaç kalıntıları (antibiyotik, hormon vb.) için maksimum kalıntı limitleri.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/103919"
+  },
+  {
+    "id": "y-hijyen-2011",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "5996-HJ",
+    "baslik": "Gıda Hijyeni Yönetmeliği",
+    "tarih_sayi": "RG: 17.12.2011 - 28145",
+    "ozet": "Tüm gıda işletmeleri için genel hijyen gereklilikleri ve HACCP ilkeleri.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-resmikontrol-2011",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "5996-RK",
+    "baslik": "Gıda ve Yemin Resmi Kontrollerine Dair Yönetmelik",
+    "tarih_sayi": "RG: 17.12.2011 - 28145",
+    "ozet": "Risk esaslı denetim, numune alma, şahit numune, itiraz analizi, idari yaptırım ve karekod uygulaması.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-kayitonay-2011",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "5996-KO",
+    "baslik": "Gıda İşletmelerinin Kayıt ve Onay İşlemlerine Dair Yönetmelik",
+    "tarih_sayi": "RG: 17.12.2011 - 28145",
+    "ozet": "Onaya ve kayda tabi işletmelerin belge süreçleri, şartlı onay ve faaliyet durdurma kuralları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-hayvansal-2011",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "5996-HH",
+    "baslik": "Hayvansal Gıdalar İçin Özel Hijyen Kuralları Yönetmeliği",
+    "tarih_sayi": "RG: 27.12.2011 - 28155",
+    "ozet": "Et, süt, yumurta, bal ve su ürünleri işleme/kesimhane tesisleri için özel hijyen ve soğuk zincir şartları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-yem-2011",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "5996-YEM",
+    "baslik": "Yem Hijyeni Yönetmeliği & Yemlerin Piyasaya Arzı Yönetmeliği",
+    "tarih_sayi": "RG: 27.12.2011 - 28155",
+    "ozet": "Yem işletmelerinin kayıt/onay, HACCP, etiketleme ve yem güvenilirliği esasları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-kantin-2013",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "5996-KNT",
+    "baslik": "Okul Kantinlerine Dair Özel Hijyen Kuralları Yönetmeliği",
+    "tarih_sayi": "RG: 05.02.2013 - 28550",
+    "ozet": "Okul kantini ve yemekhanelerinde hijyen eğitimi, yasaklı ürünler ve denetim kuralları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "y-kizartma-2012",
+    "kategori": "Kurum Yönetmelikleri",
+    "kod": "5996-KY",
+    "baslik": "Kızartmada Kullanılmakta Olan Katı ve Sıvı Yağlar İçin Özel Hijyen Kuralları Yönetmeliği",
+    "tarih_sayi": "RG: 12.05.2012 - 28290",
+    "ozet": "Toplu tüketim yerlerinde kızartma yağlarının polar madde (%25 üst sınır) ve hijyen denetimi.",
+    "url": "https://kms.kaysis.gov.tr/Home/Kurum/24308110"
+  },
+  {
+    "id": "t-zeytinyagi",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2017/26",
+    "baslik": "Türk Gıda Kodeksi Zeytinyağı ve Pirina Yağı Tebliği",
+    "tarih_sayi": "RG: 17.09.2017 - 30183",
+    "ozet": "Natürel sızma, riviera ve pirina yağlarında saflık, sterol ve tağşiş tespit kriterleri.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/133345"
+  },
+  {
+    "id": "t-peynir",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2015/6",
+    "baslik": "Türk Gıda Kodeksi Peynir Tebliği",
+    "tarih_sayi": "RG: 08.02.2015 - 29261",
+    "ozet": "Peynir çeşitlerinde süt yağı, bitkisel yağ yasağı, nem, tuz ve etiket kuralları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/44274"
+  },
+  {
+    "id": "t-yumurta",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2014/55",
+    "baslik": "Türk Gıda Kodeksi Yumurta Tebliği",
+    "tarih_sayi": "RG: 20.12.2014 - 29211",
+    "ozet": "A ve B sınıfı yumurtalarda yetiştirme metodu kodu, işletme numarası damgalama ve raf ömrü.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/44071"
+  },
+  {
+    "id": "t-cikolata",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2017/29",
+    "baslik": "Türk Gıda Kodeksi Kakao ve Çikolata Ürünleri Tebliği",
+    "tarih_sayi": "RG: 03.11.2017 - 30229",
+    "ozet": "Kakao yağı oranları, bitkisel yağ sınırlamaları ve çikolata/kokolin ayrımı.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/136359"
+  },
+  {
+    "id": "t-cay",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2015/30",
+    "baslik": "Türk Gıda Kodeksi Çay Tebliği",
+    "tarih_sayi": "RG: 17.06.2015 - 29389",
+    "ozet": "Siyah ve yeşil çayda gıda boyası yasağı, ham selüloz, nem ve yabancı madde limitleri.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/56162"
+  },
+  {
+    "id": "t-tahin",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2015/27-28",
+    "baslik": "Türk Gıda Kodeksi Tahin ve Tahin Helvası Tebliğleri",
+    "tarih_sayi": "RG: 13.06.2015 - 29385",
+    "ozet": "Susam yağı safiyeti, yer fıstığı/ayçiçek yağı karıştırma yasağı ve helva bileşimi.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/55712"
+  },
+  {
+    "id": "t-enerji",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2017/4",
+    "baslik": "Türk Gıda Kodeksi Enerji İçecekleri Tebliği",
+    "tarih_sayi": "RG: 30.06.2017 - 30110",
+    "ozet": "Kafein, taurin, glukuronolakton üst sınırları ve 18 yaş altı satış/etiket uyarıları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/106519"
+  },
+  {
+    "id": "t-pekmez",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2017/8",
+    "baslik": "Türk Gıda Kodeksi Üzüm Pekmezi Tebliği",
+    "tarih_sayi": "RG: 30.06.2017 - 30110",
+    "ozet": "HMF sınır değerleri, ilave şeker yasağı ve suda çözünür kuru madde oranları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/106520"
+  },
+  {
+    "id": "t-kahve",
+    "kategori": "TGK Tebliğleri",
+    "kod": "2016/7",
+    "baslik": "Türk Gıda Kodeksi Kahve ve Kahve Ekstraktları Tebliği",
+    "tarih_sayi": "RG: 03.03.2016 - 29642",
+    "ozet": "Kavrulmuş/öğütülmüş kahvede kafein, nem ve yabancı bitkisel madde yasağı.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/72599"
+  },
+  {
+    "id": "g-2016-05",
+    "kategori": "Genelgeler",
+    "kod": "2016/05",
+    "baslik": "Gıda Zinciri Bilgisi Hakkında Genelge",
+    "tarih_sayi": "KAYSİS Resmi Genelge",
+    "ozet": "Kesimhanelere sevk edilen hayvanlara ait gıda zinciri bilgi formlarının resmi kontrol esasları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/150829"
+  },
+  {
+    "id": "g-2013-09",
+    "kategori": "Genelgeler",
+    "kod": "2013/9",
+    "baslik": "Canlı Hayvan ve Hayvansal Ürünlerde Kalıntı İzleme Genelgesi (GKGM)",
+    "tarih_sayi": "KAYSİS Resmi Genelge",
+    "ozet": "Ulusal Kalıntı İzleme Planı (UKİP) kapsamında numune alma, takip ve yaptırım usulleri.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/23750"
+  },
+  {
+    "id": "g-2012-06",
+    "kategori": "Genelgeler",
+    "kod": "2012/6",
+    "baslik": "Kaçak Canlı Hayvan ve Hayvansal Ürünlerin Tasfiyesi Genelgesi",
+    "tarih_sayi": "KAYSİS Resmi Genelge",
+    "ozet": "El konulan veya kaçak tespit edilen hayvansal gıdaların tasfiye ve imha süreçleri.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/56124"
+  },
+  {
+    "id": "tal-pestisit-2025",
+    "kategori": "Talimatlar",
+    "kod": "23128520",
+    "baslik": "Hasat Öncesi Pestisit Denetimi Uygulama Talimatı",
+    "tarih_sayi": "KAYSİS Güncel Talimat",
+    "ozet": "Bitkisel ürünlerde hasat öncesi pestisit numune alımı, hasat geciktirme ve imha/İPC uygulaması.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/208517"
+  },
+  {
+    "id": "tal-lab-2025-02",
+    "kategori": "Talimatlar",
+    "kod": "2025/02",
+    "baslik": "Gıda Kontrol Laboratuvarları Yönetmeliği Uygulama Talimatı",
+    "tarih_sayi": "2025 Güncel Talimat",
+    "ozet": "Gıda analiz raporları, şahit numune ve laboratuvar yetkilendirme uygulama esasları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/207251"
+  },
+  {
+    "id": "tal-lab-2025-01",
+    "kategori": "Talimatlar",
+    "kod": "2025/01",
+    "baslik": "Gıda Kontrol Laboratuvarları Denetim Talimatı",
+    "tarih_sayi": "2025 Güncel Talimat",
+    "ozet": "Gıda kontrol laboratuvarlarının resmi denetim usulleri ve uygunsuzluk yaptırımları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/205340"
+  },
+  {
+    "id": "tal-bulasan",
+    "kategori": "Talimatlar",
+    "kod": "18400054",
+    "baslik": "Bulaşanlar Genel Talimatı",
+    "tarih_sayi": "KAYSİS Güncel Talimat",
+    "ozet": "Gıdalarda bulaşan analizleri, hızlı uyarı (RASFF) ve idari yaptırım uygulama rehberi.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/206774"
+  },
+  {
+    "id": "tal-yem-artik",
+    "kategori": "Talimatlar",
+    "kod": "9353973",
+    "baslik": "Restoran ve Yemek Artıklarının Hayvan Yemlerinde Kullanımına İlişkin Talimat",
+    "tarih_sayi": "KAYSİS Güncel Talimat",
+    "ozet": "Toplu tüketim işletmelerinden çıkan yemek artıklarının gıda amaçlı olmayan hayvan yemlerinde değerlendirilme kuralları.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/196505"
+  },
+  {
+    "id": "kil-etiket",
+    "kategori": "Kılavuzlar",
+    "kod": "23835066",
+    "baslik": "TGK Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği Kılavuzu",
+    "tarih_sayi": "KAYSİS Güncel Kılavuz",
+    "ozet": "Denetimlerde etiket uygunluğunun değerlendirilmesine yönelik resmi GKGM uygulama kılavuzu.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/204259"
+  },
+  {
+    "id": "kil-beslenme-2025",
+    "kategori": "Kılavuzlar",
+    "kod": "2025/2",
+    "baslik": "TGK Beslenme Beyanları Yönetmeliği Hakkında Kılavuz",
+    "tarih_sayi": "2025 Güncel Kılavuz",
+    "ozet": "Ambalaj ve reklamlardaki beslenme beyanlarının denetim kriterleri.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/203292"
+  },
+  {
+    "id": "kil-yem-gmp",
+    "kategori": "Kılavuzlar",
+    "kod": "28728",
+    "baslik": "Yem Sektörü İçin İyi Üretim Uygulamaları ve Yem Hijyeni Kılavuzu",
+    "tarih_sayi": "KAYSİS Resmi Kılavuz",
+    "ozet": "Yem üretim tesislerinin hijyen ve GMP denetim kriterleri.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/58481"
+  },
+  {
+    "id": "kil-yem-etiket",
+    "kategori": "Kılavuzlar",
+    "kod": "41927",
+    "baslik": "Karma Yemlerin Etiketlenmesi Kılavuzu",
+    "tarih_sayi": "KAYSİS Resmi Kılavuz",
+    "ozet": "Gıda amaçlı yetiştirilen hayvanlar için kullanılan karma yemlerin etiket denetimi.",
+    "url": "https://kms.kaysis.gov.tr/Home/Goster/58500"
+  }
+]

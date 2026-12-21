@@ -1,0 +1,38 @@
+[
+  {
+    "madde": "Tebliğ/1",
+    "baslik": "TGK Et, Hazırlanmış Et Karışımları ve Et Ürünleri Tebliği",
+    "icerik": "Kırmızı et ve kanatlı et ürünlerinde (sucuk, salam, sosis, kavurma, köfte, döner) tür tespiti (tek tırnaklı/domuz/kanatlı karıştırma yasağı), yağ-nem-protein limitleri, mekanik ayrılmış et (MAE) yasağı ve kasaplarda hazır kıyma bulundurma kurallarını belirler.",
+    "iliskili_idler": ["gida-40-1-l-uretici", "gida-40-1-l-perakende", "gida-40-1-j-kodeks", "gida-40-1-a"]
+  },
+  {
+    "madde": "Tebliğ/2",
+    "baslik": "TGK Peynir, Fermente Süt Ürünleri ve Tereyağı Tebliğleri",
+    "icerik": "Süt ürünlerinde bitkisel yağ (margarin/palm yağı) veya nişasta katılması yasağı, süt yağı oranları, nem/tuz sınırları, eritme peyniri etiket kuralları ve soğuk zincir muhafaza şartlarını düzenler. Bitkisel yağ tespiti 5996/40/1/l (Taklit/Tağşiş) kapsamındadır.",
+    "iliskili_idler": ["gida-40-1-l-uretici", "gida-40-1-l-perakende", "gida-40-1-j-kodeks", "gida-40-1-k-etiket"]
+  },
+  {
+    "madde": "Tebliğ/3",
+    "baslik": "TGK Bal Tebliği",
+    "icerik": "Çiçek ve salgı ballarında C4 şeker oranı, prolin, diastaz sayısı, HMF, nem ve fruktoz/glukoz oranı kriterlerini belirler. Şeker şurubu ilavesi veya yapay bal satışı taklit/tağşiş (5996/40/1/l) kapsamındadır.",
+    "iliskili_idler": ["gida-40-1-l-uretici", "gida-40-1-l-perakende", "gida-40-1-j-kodeks"]
+  },
+  {
+    "madde": "Tebliğ/4",
+    "baslik": "TGK Zeytinyağı ve Pirina Yağı Tebliği",
+    "icerik": "Natürel sızma, natürel birinci ve riviera zeytinyağlarında serbest yağ asitliği, peroksit, UV özgül soğurma ve sterol/yağ asidi kompozisyonunu düzenler. Tohum yağı (ayçiçek, kanola vb.) karıştırılması ağır tağşiş ihlalidir.",
+    "iliskili_idler": ["gida-40-1-l-uretici", "gida-40-1-l-perakende", "gida-40-1-j-kodeks"]
+  },
+  {
+    "madde": "Tebliğ/5",
+    "baslik": "TGK Ekmek ve Ekmek Çeşitleri Tebliği",
+    "icerik": "Ekmeklerde tuz oranı üst sınırı, kepek/tam buğday oranları, gramaj standartları, ambalajsız ekmek satışında eldiven/maşa ve hijyen dolabı zorunluluğu ile taşıma kasalarının temizliğini düzenler.",
+    "iliskili_idler": ["gida-40-1-j-kodeks", "gida-41-1-a-uretim", "gida-41-1-a-perakende"]
+  },
+  {
+    "madde": "Tebliğ/6",
+    "baslik": "TGK Baharat, Çay, Kahve ve Alkolsüz İçecekler Tebliğleri",
+    "icerik": "Baharatlarda gıda boyası (Sudan boyası vb.) ve yabancı madde yasağı, çayda boya/nem kriterleri, enerji içeceklerinde kafein/taurin üst sınırları ve yaş uyarısı zorunluluklarını düzenler.",
+    "iliskili_idler": ["gida-40-1-l-uretici", "gida-40-1-j-kodeks", "gida-40-1-k-etiket", "gida-40-1-d-uretici"]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "madde": "Yön/1",
+    "baslik": "Gıda ve Yemin Resmi Kontrollerine Dair Yönetmelik",
+    "icerik": "Resmî Gazete: 17.12.2011 / 28145 (Güncel değişikliklerle).\nKapsam: Risk esaslı resmi denetimlerin planlanması, numune alma ve analiz prosedürleri, şahit numune hakları, itiraz analizleri, geri çekme, RASFF, idari yaptırım tutanaklarının düzenlenmesi ve Gıda İşletmesi Karekod uygulamasının usul ve esaslarını düzenler.",
+    "iliskili_idler": ["gida-41-1-c-engelleme", "gida-41-1-d-stt", "gida-41-1-e-karekod", "gida-42-1-sahtecilik", "gida-40-1-e", "gida-40-1-f-gericekme", "gida-40-1-g-bildirim", "gida-40-1-h-isbirligi", "gida-40-1-m", "gida-40-1-no-acil", "gida-40-1-g-izlenebilirlik"]
+  },
+  {
+    "madde": "Yön/2",
+    "baslik": "Gıda Hijyeni Yönetmeliği",
+    "icerik": "Resmî Gazete: 17.12.2011 / 28145.\nKapsam: Birincil üretimden son tüketiciye kadar tüm gıda işletmelerinin bina, ekipman, su kalitesi, haşere mücadelesi, atık yönetimi, personel hijyeni, sıcaklık kontrolü ve HACCP sistemi kurma yükümlülüklerini belirler. İhlallerinde 5996/41/1/a uygulanır.",
+    "iliskili_idler": ["gida-41-1-a-uretim", "gida-41-1-a-perakende", "gida-41-1-a-birincil", "gida-41-1-a-haccp"]
+  },
+  {
+    "madde": "Yön/3",
+    "baslik": "Hayvansal Gıdalar İçin Özel Hijyen Kuralları Yönetmeliği",
+    "icerik": "Resmî Gazete: 27.12.2011 / 28155.\nKapsam: Kırmızı et, kanatlı eti, kıyma/et ürünleri, çiğ süt ve süt ürünleri, yumurta, su ürünleri ve bal işleyen onaya tabi işletmelerin özel teknik, soğuk zincir, tanımlama işareti ve sağlık işareti kurallarını düzenler.",
+    "iliskili_idler": ["gida-41-1-a-uretim", "gida-41-1-b-uretim", "gida-41-1-b-depo"]
+  },
+  {
+    "madde": "Yön/4",
+    "baslik": "Gıda İşletmelerinin Kayıt ve Onay İşlemlerine Dair Yönetmelik",
+    "icerik": "Resmî Gazete: 17.12.2011 / 28145.\nKapsam: Hangi işletmelerin İşletme Onay Belgesine, hangilerinin İşletme Kayıt Belgesine tabi olduğunu, Ek-1 zorunlu teknik personel şartlarını, başvuru evraklarını ve belge iptal koşullarını belirler. İhlallerinde 5996/41/1/b, 41/1/c ve 40/1/ı uygulanır.",
+    "iliskili_idler": ["gida-41-1-b-uretim", "gida-41-1-b-depo", "gida-41-1-c-uretim", "gida-41-1-c-perakende", "gida-40-1-i-personel"]
+  },
+  {
+    "madde": "Yön/5",
+    "baslik": "TGK Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği",
+    "icerik": "Resmî Gazete: 26.01.2017 / 29960 (Mükerrer).\nKapsam: Zorunlu etiket bilgileri (gıda adı, bileşenler, alerjen vurgusu, net miktar, TETT/STT, işletme kayıt/onay no, menşe ülke, beslenme bildirimi) ve tüketiciyi yanıltıcı ifade yasaklarını düzenler. İhlallerinde 5996/40/1/k ve 40/1/d uygulanır.",
+    "iliskili_idler": ["gida-40-1-k-etiket", "gida-40-1-k-tanitim", "gida-40-1-d-etiket"]
+  },
+  {
+    "madde": "Yön/6",
+    "baslik": "Türk Gıda Kodeksi Yönetmeliği (Katkı, Bulaşanlar, Temas, Mikrobiyoloji)",
+    "icerik": "Gıda katkı maddeleri, gıda ile temas eden madde/malzemeler, bulaşanlar (aflatoksin, ağır metaller, PAH vb.), pestisit maksimum kalıntı limitleri (MRL) ve mikrobiyolojik kriterler için yasal sınır değerleri içerir. Analiz uygunsuzluklarında 5996/40/1/a, 40/1/c, 40/1/d ve 40/1/j hükümleri işletilir.",
+    "iliskili_idler": ["gida-40-1-a", "gida-40-1-c", "gida-40-1-d-uretici", "gida-40-1-j-kodeks"]
+  },
+  {
+    "madde": "Yön/7",
+    "baslik": "Takviye Edici Gıdaların İthalatı, Üretimi, İşlenmesi ve Piyasaya Arzı Yönetmeliği",
+    "icerik": "Resmî Gazete: 02.05.2013 / 28635.\nKapsam: Takviye edici gıdaların Bakanlık onay numarası alma süreci, izin verilen etken madde/bitki listeleri ve sağlık beyanı yasaklarını düzenler. Onaysız ürün arzında 5996/40/1/ğ uygulanır.",
+    "iliskili_idler": ["gida-40-1-g-onaysiz-urun", "gida-40-1-k-tanitim"]
+  },
+  {
+    "madde": "Yön/8",
+    "baslik": "Yem Hijyeni & Yemlerin Piyasaya Arzı ve Kullanımı Yönetmelikleri",
+    "icerik": "Resmî Gazete: 27.12.2011 / 28155.\nKapsam: Yem işletmelerinin kayıt/onay şartları, yem üretiminde HACCP uygulamaları, yem etiketleme, istenmeyen maddeler ve yem güvenilirliği esaslarını belirler. İhlallerinde 5996/40/1/b ve 41. madde uygulanır.",
+    "iliskili_idler": ["gida-40-1-b", "gida-41-1-a-haccp", "gida-41-1-b-uretim"]
+  },
+  {
+    "madde": "Yön/9",
+    "baslik": "Gıda ve Yemde Taklit ve Tağşişin Belirlenmesi ve İlanı Yönetmeliği",
+    "icerik": "Resmî Gazete: 16.04.2021 / 31456.\nKapsam: Taklit ve tağşiş tespit usulleri, yıllık gayri safi gelirin %1'i oranında İPC hesaplanması, tekerrür halinde adli bildirim ve kesinleşen firmaların guvenilirgida.tarimorman.gov.tr üzerinden kamuoyuna duyurulması esaslarını düzenler.",
+    "iliskili_idler": ["gida-40-1-l-uretici", "gida-40-1-l-perakende"]
+  },
+  {
+    "madde": "Yön/10",
+    "baslik": "Bitkisel Gıda/Yem İthalatı Resmi Kontrolleri & İhracattan Geri Dönen Ürünler Yönetmeliği",
+    "icerik": "İthalat aşamasında resmi kontrole tabi bitkisel gıda/yemlerin gümrük giriş kontrolleri, kaçak veya uygunsuz ürünlerin piyasadan toplanması, mahrecine iadesi veya imhası ile ihracattan geri dönen ürünlerin değerlendirme usullerini düzenler (5996/34 & 41/1/ı).",
+    "iliskili_idler": ["gida-41-1-i-ithalat"]
+  },
+  {
+    "madde": "Yön/11",
+    "baslik": "Tütün Mamulleri ve Alkollü İçkilerin Satışına ve Sunumuna İlişkin Yönetmelik",
+    "icerik": "TADAB satış belgesi, nargilelik tütün mamulü sunum uygunluk belgesi, internet/posta satış yasağı, 22:00–06:00 perakende alkol satış yasağı, reklam/promosyon yasakları ve 18 yaş altı satış yasağı esaslarını düzenler (4733 & 4250 SK).",
+    "iliskili_idler": ["tadab-4733-belgesiz", "tadab-4733-internet", "tadab-4733-nargile", "tadab-4250-gece", "tadab-4250-reklam"]
+  },
+  {
+    "madde": "Yön/12",
+    "baslik": "GDO ve Ürünlerine Dair Yönetmelik & Organik Tarım Yönetmeliği",
+    "icerik": "5977 SK uyarınca onaysız GDO ithalatı/üretimi yasağı, yemlik GDO izlenebilirlik/etiketleme esasları ile 5262 SK uyarınca organik tarım sertifikasyonu ve 'organik/ekolojik/biyolojik' ibaresi kullanım kurallarını düzenler.",
+    "iliskili_idler": ["gdo-5977-izinsiz", "organik-5262-sahte"]
+  }
+]

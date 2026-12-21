@@ -1,0 +1,110 @@
+[
+  {
+    "madde": "5996/1",
+    "baslik": "5996 SK Madde 1 — Amaç ve Kapsam",
+    "icerik": "5996 Sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu; gıda ve yem güvenilirliğini, halk sağlığını, bitki ve hayvan sağlığını, tüketici menfaatlerini ve çevreyi korumayı amaçlar. Gıda, gıda ile temas eden madde/malzemeler ile yemlerin üretim, işleme ve dağıtımının tüm aşamalarını, resmi kontrolleri ve yaptırımları kapsar. (Resmî Gazete: 13.06.2010 / 27610)",
+    "eslesme": ["5996/1"]
+  },
+  {
+    "madde": "5996/21",
+    "baslik": "5996 SK Madde 21 — Gıda ve Yem Güvenilirliği Şartları",
+    "icerik": "Güvenilir olmayan, insan sağlığına zararlı veya tüketime uygun olmayan gıdalar ile hayvan sağlığına zararlı yemler piyasaya arz edilemez. Gıda ile temas eden madde ve malzemeler insan sağlığını tehlikeye atacak veya gıdanın bileşimini kabul edilemez şekilde değiştirecek özellikte olamaz. Maksimum kalıntı ve bulaşan limitlerine uyulması zorunludur.",
+    "eslesme": ["5996/21"]
+  },
+  {
+    "madde": "5996/22",
+    "baslik": "5996 SK Madde 22 — İşletmecinin Sorumlulukları, Geri Çekme ve Ek-1 Personel",
+    "icerik": "Gıda ve yem işletmecisi, faaliyetinin her aşamasında 5996 sayılı Kanun şartlarını yerine getirmekten, güvenilir olmayan ürünü piyasadan geri çekip Bakanlığa ve tüketiciye bildirmekten ve risk azaltma tedbirlerinde işbirliği yapmaktan sorumludur. Kanun Ek-1 listesinde yer alan iş kollarında belirlenen nitelikte zorunlu teknik personel (gıda/ziraat/su ürünleri/kimya mühendisi, veteriner hekim) istihdam edilmesi mecburidir.",
+    "eslesme": ["5996/22"]
+  },
+  {
+    "madde": "5996/23",
+    "baslik": "5996 SK Madde 23 — Türk Gıda Kodeksi ve Yem Standartları",
+    "icerik": "Gıda ve gıda ile temas eden madde ve malzemelerin asgari teknik ve hijyenik kriterleri, katkı maddeleri, aroma vericiler, pestisit/veteriner ilaç kalıntıları, bulaşanlar, mikrobiyolojik kriterler ve numune alma/analiz metotları Bakanlıkça yayımlanan Türk Gıda Kodeksi Yönetmeliği ve ürün tebliğleri ile belirlenir.",
+    "eslesme": ["5996/23"]
+  },
+  {
+    "madde": "5996/24",
+    "baslik": "5996 SK Madde 24 — İzlenebilirlik, Etiketleme ve Taklit/Tağşiş Yasağı",
+    "icerik": "İşletmeciler, bir önceki tedarikçiyi ve bir sonraki alıcıyı (bir adım geri — bir adım ileri) belgeleyecek izlenebilirlik sistemini kurmak zorundadır. Gıdaların etiketlenmesi, tanıtımı ve reklamı tüketiciyi yanıltıcı olamaz. Gıda ve yemde taklit veya tağşiş yapılması kesinlikle yasaktır; laboratuvar sonucuyla kesinleşen ihlaller Bakanlıkça kamuoyuna (Güvenilir Gıda portalında) duyurulur.",
+    "eslesme": ["5996/24"]
+  },
+  {
+    "madde": "5996/25",
+    "baslik": "5996 SK Madde 25 ve 26 — Hızlı Uyarı (RASFF), Acil Durum ve İhtiyati Tedbir",
+    "icerik": "İnsan, hayvan veya bitki sağlığı açısından ciddi risk tespit edilmesi halinde Bakanlık Hızlı Uyarı Sistemi (RASFF) devreye alınır; acil durum, kriz yönetimi ve ihtiyati tedbir kapsamında piyasaya arz kısıtlaması, toplatma ve imha kararları derhal uygulanır.",
+    "eslesme": ["5996/25", "5996/26"]
+  },
+  {
+    "madde": "5996/28",
+    "baslik": "5996 SK Madde 28 — Onaya Tabi Ürünler (Takviye Edici Gıda vb.)",
+    "icerik": "Takviye edici gıdalar, özel tıbbi amaçlı diyet gıdalar ve bebek/küçük çocuk ek gıdaları Bakanlıktan onay numarası alınmadan üretilemez, ithal edilemez ve piyasaya arz edilemez.",
+    "eslesme": ["5996/28"]
+  },
+  {
+    "madde": "5996/29",
+    "baslik": "5996 SK Madde 29 — Hijyen Esasları ve HACCP",
+    "icerik": "Birincil üretim dahil tüm gıda ve yem işletmecileri genel ve özel hijyen kurallarına uymakla yükümlüdür. Birincil üretim dışındaki gıda ve yem işletmeleri, Tehlike Analizi ve Kritik Kontrol Noktaları (HACCP) ilkelerine dayalı prosedürleri kurmak, uygulamak ve kayıtlarını muhafaza etmek zorundadır.",
+    "eslesme": ["5996/29"]
+  },
+  {
+    "madde": "5996/30",
+    "baslik": "5996 SK Madde 30 — İşletmelerin Kayıt ve Onay İşlemleri",
+    "icerik": "Onaya tabi gıda ve yem işletmeleri (et/süt işleme, kesimhane, soğuk hava deposu, yem fabrikası vb.) faaliyete geçmeden önce Bakanlıktan İşletme Onay Belgesi; diğer tüm gıda ve yem işletmeleri (market, fırın, lokanta, kantin, satış/toplu tüketim yerleri) ise İşletme Kayıt Belgesi almak zorundadır.",
+    "eslesme": ["5996/30"]
+  },
+  {
+    "madde": "5996/31",
+    "baslik": "5996 SK Madde 31 — Resmi Kontroller, Numune Alma, STT ve Karekod",
+    "icerik": "Resmi kontroller risk esaslı olarak, önceden haber verilmeksizin Bakanlık kontrol görevlilerince gerçekleştirilir. İşletmeciler denetim sırasında her türlü kolaylığı sağlamak, bilgi/belge sunmak ve ücretsiz numune vermekle yükümlüdür. Bozulmuş/STT geçmiş ürünler satışta bulundurulamaz; satış ve toplu tüketim işletmelerinde Gıda İşletmesi Karekodu görünür şekilde bulundurulur.",
+    "eslesme": ["5996/31"]
+  },
+  {
+    "madde": "5996/34",
+    "baslik": "5996 SK Madde 34 — İthalat ve İhracat Resmi Kontrolleri",
+    "icerik": "Ülkeye kaçak getirilen veya ithalat/ihracat resmi kontrol şartlarına aykırı bulunan gıda ve yemler piyasadan toplatılır; masrafları sorumlusuna ait olmak üzere mahrecine iade edilir veya imha edilir. Toplama yükümlülüğüne uymayanlara 5996/41/1/ı uygulanır.",
+    "eslesme": ["5996/34"]
+  },
+  {
+    "madde": "5996/40",
+    "baslik": "5996 SK Madde 40 — Gıda ve Yem Güvenilirliği Yaptırımları",
+    "icerik": "Gıda ve yem güvenilirliği ihlallerine uygulanacak yaptırımları düzenler:\n• 5996/40/1/a: Sağlığı tehlikeye sokan gıdalarda toplatma/imha + 1–5 yıl hapis ve adli para cezası (tekrarda 5–10 yıl men).\n• 5996/40/1/b..o: Zararlı yem, temas malzemesi, kalıntı/bulaşan, yasaklama, geri çekme, bildirim, işbirliği, onaysız ürün, izlenebilirlik, Ek-1 personel, kodeks, etiket/tanıtım, RASFF ve acil durum İPC'leri.\n• 5996/40/1/l (Taklit ve Tağşiş): Önceki yıl gayri safi gelirinin %1'i (2026 Üretici Alt: 474.079 TL, Perakende Alt: 132.108 TL, Üst: 4.740.890 TL).",
+    "eslesme": ["5996/40"]
+  },
+  {
+    "madde": "5996/41",
+    "baslik": "5996 SK Madde 41 — Hijyen, Onay, Kayıt, Resmi Kontrol ve İthalat Yaptırımları",
+    "icerik": "Hijyen (41/1/a), onaysız çalışma (41/1/b), kayıtsız çalışma (41/1/c), resmi kontrolü engelleme (41/1/ç), bozulmuş/STT geçmiş ürün (41/1/d), karekod (41/1/e) ve kaçak/uygunsuz ithal ürünü toplamama (41/1/ı) yaptırımlarını düzenler.",
+    "eslesme": ["5996/41"]
+  },
+  {
+    "madde": "5996/42",
+    "baslik": "5996 SK Madde 42 — Evrakta Sahtecilik, Yetki, Tahsilat ve İtiraz",
+    "icerik": "İdari yaptırım kararlarını vermeye İl Tarım ve Orman Müdürü yetkilidir; yazılı olarak İlçe Müdürlerine devredilebilir. Resmi evrakta/analiz raporunda sahtecilik tespitinde işlemler durdurulur ve Cumhuriyet Savcılığına suç duyurusu yapılır. 5326 SK gereği 15 gün içinde Sulh Ceza Hâkimliğine itiraz edilebilir; 30 gün içinde peşin ödemede %25 indirim uygulanır.",
+    "eslesme": ["5996/42"]
+  },
+  {
+    "madde": "4733/8",
+    "baslik": "4733 SK Madde 8/5 — Alkol ve Tütün Satış / Sunum Yaptırımları (TADAB)",
+    "icerik": "TADAB satış belgesi almadan tütün mamulü, alkol veya alkollü içki satışı/depolaması (8/5/g), internet/posta/telefon yoluyla satış (8/5/k) ve Nargilelik Tütün Mamulü Sunum Uygunluk Belgesi olmadan nargile sunumu veya açık tütün/makaron satışı (8/5/ı) yaptırımlarını düzenler. İtiraz mercii 15 gün içinde İdare Mahkemesidir.",
+    "eslesme": ["4733/8"]
+  },
+  {
+    "madde": "4250/6",
+    "baslik": "4250 SK Madde 6 ve 7 — Gece Alkol Satışı, Reklam ve 18 Yaş Altı",
+    "icerik": "Perakende alkollü içki satışının 22:00–06:00 saatleri arasında yasaklanması, alkollü içki reklamı/promosyonu yasağı, okul/ibadethanelere 100 m mesafe kuralı ve 18 yaş altına alkol/tütün satış yasağını (4207 SK & TCK m. 194) düzenler. İtiraz mercii 15 gün içinde Sulh Ceza Hâkimliğidir.",
+    "eslesme": ["4250/6", "4250/7"]
+  },
+  {
+    "madde": "5977/15",
+    "baslik": "5977 SK Madde 15 — Biyogüvenlik (GDO) Yaptırımları",
+    "icerik": "Bakanlık onayı olmayan GDO ve ürünlerinin ithalatı, üretimi, gıda veya yemde kullanılması ile bebek mamalarında GDO bulunması 5–12 yıl hapis ve 10.000 güne kadar adli para cezası ile cezalandırılır. Onaylı GDO yemlerde etiketleme ve izlenebilirlik ihlallerinde İPC uygulanır.",
+    "eslesme": ["5977/15"]
+  },
+  {
+    "madde": "5262/12",
+    "baslik": "5262 SK Madde 12 — Organik Tarım Yaptırımları",
+    "icerik": "Yetkilendirilmiş kuruluş sertifikası bulunmayan ürünleri 'organik, ekolojik, biyolojik' adıyla veya logosuyla satan, etiketleyen ya da tanıtanlara idari para cezası (2026: 132.108 TL) uygulanır ve ürünler piyasadan toplatılır.",
+    "eslesme": ["5262/12"]
+  }
+]

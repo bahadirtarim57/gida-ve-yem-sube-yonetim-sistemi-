@@ -1,0 +1,32 @@
+[
+  {
+    "madde": "Yem/1",
+    "baslik": "Yemlerde İstenmeyen Maddeler Hakkında Tebliğ",
+    "icerik": "Hayvan yemlerinde bulunabilecek ağır metaller (kurşun, kadmiyum, arsenik, cıva), mikotoksinler (Aflatoksin B1), dioksinler ve zararlı botanik safsızlıklar için maksimum kabul edilebilir sınır değerleri belirler.",
+    "iliskili_idler": ["gida-40-1-b", "gida-40-1-d-uretici"]
+  },
+  {
+    "madde": "Yem/2",
+    "baslik": "Yem Katkı Maddeleri ve Karma Yem Etiketleme Esasları",
+    "icerik": "Onaylı yem katkı maddeleri listesi, karma yemlerde ham protein/selüloz/kül/yağ beyan toleransları ve ambalaj üzerinde üretim tarihi, son kullanma tarihi ve işletme onay numarası zorunluluğunu düzenler.",
+    "iliskili_idler": ["gida-40-1-j-kodeks", "gida-40-1-k-etiket", "gida-40-1-d-etiket", "gida-41-1-b-uretim"]
+  },
+  {
+    "madde": "Özel/1",
+    "baslik": "Okul Kantinlerine Dair Özel Hijyen Kuralları Yönetmeliği",
+    "icerik": "Milli Eğitim Bakanlığına bağlı okul kantinleri, yemekhaneler ve büfelerde satışı yasaklanan gıdalar, personel hijyen eğitimi zorunluluğu, gıda güvenilirliği denetim sıklığı ve izlenebilirlik kurallarını düzenler.",
+    "iliskili_idler": ["gida-41-1-a-perakende", "gida-41-1-c-perakende", "gida-41-1-d-stt", "gida-41-1-e-karekod"]
+  },
+  {
+    "madde": "Özel/2",
+    "baslik": "Gıda İşletmelerinde Karekod ve Tüketici Bilgilendirme Uygulaması",
+    "icerik": "GKGM tarafından yürürlüğe konulan sistemle tüm satış ve toplu tüketim işletmelerinin (market, restoran, kafe, kasap, fırın) Bakanlıkça üretilen işletme karekodunu görünür alanda sergilemesi zorunludur.",
+    "iliskili_idler": ["gida-41-1-e-karekod"]
+  },
+  {
+    "madde": "Özel/3",
+    "baslik": "TADAB 2026 Yılı Alkol ve Tütün İPC Uygulama Cetveli",
+    "icerik": "4733 ve 4250 sayılı kanunlar kapsamında belgesiz alkol/tütün satışı, internet/posta satışı, nargile sunum uygunluk belgesi, 22:00–06:00 gece satış yasağı, reklam/promosyon ve 18 yaş altı satış yaptırımlarının 2026 yılı tutarlarını içerir.",
+    "iliskili_idler": ["tadab-4733-belgesiz", "tadab-4733-internet", "tadab-4733-nargile", "tadab-4250-gece", "tadab-4250-reklam"]
+  }
+]

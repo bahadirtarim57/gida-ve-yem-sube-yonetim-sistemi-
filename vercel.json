@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!dokumanlar/|assets/|images/|.*\\.[a-zA-Z0-9]+$).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
