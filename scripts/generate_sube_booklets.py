@@ -144,7 +144,7 @@ def build_sube_pages(fines, year):
               <div class="tier-box tier-red"><div class="tier-lbl">Engelleme (41/1-ç)</div><div class="tier-val" style="color:#8B1313">{p_41c_eng}</div></div>
             </div>
             <div class="p-tekerrur" style="margin-top:0">
-              İşletmeci bina, depo, nakil aracı ve bilgisayar kayıtlarını açmak zorundadır. Engelleme veya tehditte kolluk kuvveti çağrılır, en az 2 görevliyle <strong>Engelleme Tutanağı</strong> tutulur.
+              <strong>5996 m. 31/3:</strong> İşletmeci resmi kontrollerde gerekli kolaylığı göstermek, bina, depo, nakil aracı ve bilgisayar kayıtlarını açmak ve ücretsiz numune vermek zorundadır. Engelleme veya tehditte kolluk kuvveti çağrılır, en az 2 görevliyle <strong>Engelleme Tutanağı</strong> tutulur (<strong>41/1-ç: {p_41c_eng}</strong>).
             </div>
           </div>
           <div class="ref-card">
@@ -264,8 +264,10 @@ def build_sube_pages(fines, year):
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#8B1313">1</span> HANGİ İŞLETMELERDE ZORUNLU? (5996 m. 22/7 &amp; Ek-1)</div>
             <div class="p-tekerrur" style="margin-top:0">
+              <strong>5996 m. 22/7 &amp; Ek-1:</strong> Gıda ve yem işletmeleri, faaliyet alanlarına göre Kanun Ek-1'de belirtilen meslek mensuplarını (Gıda/Ziraat/Kimya Müh., Veteriner Hekim) istihdam etmek zorundadır.<br/>
               • <strong>Kapasiteden Bağımsız:</strong> Kesimhane, et/süt/su ürünleri işleme, yemek fabrikası, takviye gıda, bebek maması, yem fabrikası.<br/>
-              • <strong>≥ 30 HP (Beygir Gücü) kurulu motor gücü veya ≥ 10 Çalışan:</strong> Un, ekmek/unlu mamul, yağ, bal/şekerleme, içecek, meyve-sebze işleme tesislerinde zorunlu teknik personel (Gıda/Ziraat/Kimya Müh., Vet. Hekim) bulundurulur (<strong>5996 m. 40/1-ı — Zorunlu teknik personel çalıştırmama cezası: {p_40i}</strong>).
+              • <strong>≥ 30 HP (Beygir Gücü) kurulu motor gücü veya ≥ 10 Çalışan:</strong> Un, ekmek/unlu mamul, yağ, bal/şekerleme, içecek, meyve-sebze işleme tesisleri.<br/>
+              <strong>5996 m. 40/1-ı:</strong> Ek-1'de belirtilen zorunlu teknik personeli çalıştırmayan işletmelere <strong>{p_40i}</strong> idari para cezası uygulanır.
             </div>
           </div>
           <div class="ref-card">
