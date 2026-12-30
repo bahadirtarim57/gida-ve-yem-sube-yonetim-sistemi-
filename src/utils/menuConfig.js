@@ -41,6 +41,7 @@ export const defaultSections = [
       { id: '/formlar/el-koyma', label: 'El Koyma / İmha Tutanağı', iconName: 'ShieldAlert', link: '/formlar/el-koyma' },
       { id: '/formlar/mulkiyetin-kamuya-gecirilmesi', label: 'Mülkiyetin Kamuya Geç.', iconName: 'FileText', link: '/formlar/mulkiyetin-kamuya-gecirilmesi' },
       { id: '/formlar/denetim-formu', label: 'Resmi Kontrol Formu', iconName: 'ClipboardCheck', link: '/formlar/denetim-formu' },
+      { id: '/formlar/resmi-evraklar', label: 'Resmi Evrak & Ekler (Numune/Süre)', iconName: 'FileBadge', link: '/formlar/resmi-evraklar' },
       { id: '/raporlar', label: 'İstatistik & İcmal', iconName: 'PieChart', link: '/raporlar' },
       { id: '/arsiv', label: 'Ceza Arşivi / İşletme Sicili', iconName: 'Archive', link: '/arsiv' }
     ]

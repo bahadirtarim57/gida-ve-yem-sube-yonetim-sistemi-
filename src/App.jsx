@@ -26,6 +26,7 @@ import IdariParaCezasiKarari from './components/forms/IdariParaCezasiKarari';
 import TutanakVeTebligat from './components/forms/TutanakVeTebligat';
 import MulkiyetinKamuya from './components/forms/MulkiyetinKamuya';
 import DenetimFormu from './components/forms/DenetimFormu';
+import ResmiEvrakMerkezi from './components/forms/ResmiEvrakMerkezi';
 import './index.css';
 import excelCezalarJson from './data/excel_cezalar.json';
 import { PROVINCES, DISTRICTS } from './utils/turkeyData';
@@ -70,6 +71,17 @@ function App() {
   const [showThemeColors, setShowThemeColors] = useState(false);
   const [showGhostModal, setShowGhostModal] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [, setPermTick] = useState(0);
+
+  useEffect(() => {
+    const bump = () => setPermTick((t) => t + 1);
+    window.addEventListener('permissionsUpdated', bump);
+    window.addEventListener('settingsSynced', bump);
+    return () => {
+      window.removeEventListener('permissionsUpdated', bump);
+      window.removeEventListener('settingsSynced', bump);
+    };
+  }, []);
 
   const [cezalarData, setCezalarData] = useState(() => {
     const defaults = excelCezalarJson.TümCezalar || [];
@@ -171,21 +183,46 @@ function App() {
     );
   }
 
+  const currentAreaPerms = (() => {
+    if (!currentUser) return {};
+    try {
+      const permsMap = JSON.parse(localStorage.getItem('gysys_area_permissions') || '{}');
+      const norm = (s) => String(s || '').replace(/\u00a0/g, ' ').toLocaleLowerCase('tr-TR').replace(/\s+/g, ' ').trim();
+      const targetName = norm(currentUser.adSoyad || currentUser.name || '');
+      const matchedKey = Object.keys(permsMap).find((k) => norm(k) === targetName);
+      return matchedKey ? (permsMap[matchedKey] || {}) : {};
+    } catch {
+      return {};
+    }
+  })();
+
+  const isCoordinatorOrManager = (() => {
+    if (!currentUser || currentUser.impersonated) return false;
+    const roleStr = String(currentUser.role || currentUser.unvan || '').toLocaleLowerCase('tr-TR');
+    return currentUser.sicil === 'admin' || roleStr.includes('koordinatör') || roleStr.includes('müdür') || roleStr.includes('yönetici');
+  })();
+
+  const canViewAllDocs = isCoordinatorOrManager || Boolean(currentAreaPerms.kitapcik_sunum || (currentAreaPerms.tumu && currentAreaPerms.ayarlar));
+  const canAccessSettings = isCoordinatorOrManager || Boolean(currentAreaPerms.ayarlar || currentAreaPerms.tumu);
+
   return (
     <ErrorBoundary>
       <Router>
         <Toaster position="top-right" />
-        <div className="app-layout" style={{ display: 'flex', minHeight: '100vh', background: '#f8fafc' }}>
+        <div className="app-layout" style={{ display: 'flex', height: '100dvh', overflow: 'hidden', background: '#f8fafc' }}>
           <Sidebar
             isMobileMenuOpen={isMobileMenuOpen}
             setIsMobileMenuOpen={setIsMobileMenuOpen}
             currentUser={currentUser}
             setCurrentUser={setCurrentUser}
             selectedCity={selectedCity}
-            selectedUnit={activeUnitName !== 'Birim Seçilmedi' ? activeUnitName : ''}
+            selectedUnitType={selectedUnitType}
+            selectedUnit={selectedUnit}
+            selectedDistrict={selectedDistrict}
+            canViewAllDocs={canViewAllDocs}
           />
 
-          <div className="main-content" style={{ flex: 1, display: 'flex', flexDirection: 'column', minWidth: 0 }}>
+          <div className="main-content" style={{ flex: 1, display: 'flex', flexDirection: 'column', minWidth: 0, minHeight: 0, height: '100dvh', overflow: 'hidden' }}>
             <header
               className="top-header"
               style={{
@@ -290,24 +327,34 @@ function App() {
                 </div>
               </div>
 
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
+                <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '5px 12px', background: '#eff6ff', borderRadius: '999px', border: '1px solid #bfdbfe', color: '#1e40af', fontSize: '12px', fontWeight: '700' }}>
+                  <UserCircle size={15} /> Hoşgeldiniz, {currentUser.adSoyad}
+                </div>
+
                 {originalAdminUser && (
                   <button
                     onClick={stopImpersonating}
-                    style={{ padding: '6px 12px', borderRadius: '8px', border: 'none', background: '#fef2f2', color: '#dc2626', fontWeight: '600', fontSize: '12px', cursor: 'pointer' }}
+                    style={{ padding: '6px 12px', borderRadius: '999px', border: '1px solid #fecaca', background: '#fef2f2', color: '#dc2626', fontWeight: '700', fontSize: '12px', cursor: 'pointer' }}
                   >
                     Yöneticiye Dön
                   </button>
                 )}
 
-                {currentUser?.sicil === 'admin' && (
+                {isCoordinatorOrManager && (
                   <button
                     onClick={() => setShowGhostModal(true)}
-                    title="Personel Gözünden Gör"
-                    style={{ background: '#f1f5f9', border: 'none', borderRadius: '8px', padding: '8px', cursor: 'pointer', color: '#475569' }}
+                    title="Personel Kimliğine Bürün"
+                    style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: '#f3e8ff', border: '1px solid #d8b4fe', borderRadius: '999px', padding: '5px 12px', cursor: 'pointer', color: '#7e22ce', fontSize: '12px', fontWeight: '700' }}
                   >
-                    <Ghost size={17} />
+                    <Ghost size={15} /> Kimliğine Bürün
                   </button>
+                )}
+
+                {activeUnitName && activeUnitName !== 'Birim Seçilmedi' && (
+                  <div style={{ display: 'inline-flex', alignItems: 'center', padding: '5px 12px', background: '#ecfdf5', borderRadius: '999px', border: '1px solid #a7f3d0', color: '#047857', fontSize: '12px', fontWeight: '700' }}>
+                    Birim: {activeUnitName}
+                  </div>
                 )}
 
                 <div style={{ position: 'relative' }}>
@@ -335,18 +382,10 @@ function App() {
                     </div>
                   )}
                 </div>
-
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '6px 12px', background: '#f8fafc', borderRadius: '10px', border: '1px solid #e2e8f0' }}>
-                  <UserCircle size={20} color="#059669" />
-                  <div style={{ lineHeight: '1.2' }}>
-                    <div style={{ fontSize: '12.5px', fontWeight: '700', color: '#0f172a' }}>{currentUser.adSoyad}</div>
-                    <div style={{ fontSize: '11px', color: '#64748b' }}>{currentUser.unvan || 'Personel'}</div>
-                  </div>
-                </div>
               </div>
             </header>
 
-            <main style={{ flex: 1, padding: '24px', overflowY: 'auto' }}>
+            <main style={{ flex: 1, minHeight: 0, padding: '24px', overflowY: 'auto', overflowX: 'auto' }}>
               <Routes>
                 <Route path="/" element={<GenelDashboard cezalarData={cezalarData} selectedWorkYear={selectedWorkYear} />} />
                 <Route path="/ihlaller-ozet" element={<IhlallerDashboard data={cezalarData} selectedWorkYear={selectedWorkYear} />} />
@@ -356,7 +395,7 @@ function App() {
                 <Route path="/mevzuat/yonetmelik" element={<MevzuatYukle category="yonetmelik" selectedWorkYear={selectedWorkYear} />} />
                 <Route path="/mevzuat/teblig" element={<MevzuatYukle category="teblig" selectedWorkYear={selectedWorkYear} />} />
                 <Route path="/yeniden-degerlendirme" element={<RevaluationRate selectedWorkYear={selectedWorkYear} />} />
-                <Route path="/ipc-kitapcik" element={<IpcKitapcikSunum selectedWorkYear={selectedWorkYear} activeSystemYear={activeSystemYear} />} />
+                <Route path="/ipc-kitapcik" element={<IpcKitapcikSunum selectedWorkYear={selectedWorkYear} activeSystemYear={activeSystemYear} canViewAllDocs={canViewAllDocs} />} />
                 <Route path="/hesaplama" element={<Calculator data={cezalarData} />} />
                 <Route path="/cezalar" element={<FinesTable data={cezalarData} setData={setCezalarData} searchTerm={searchTerm} />} />
                 <Route path="/formlar" element={<FormGenerator data={cezalarData} />} />
@@ -365,21 +404,26 @@ function App() {
                 <Route path="/formlar/el-koyma" element={<ElKoymaTutanagi data={cezalarData} />} />
                 <Route path="/formlar/mulkiyetin-kamuya-gecirilmesi" element={<MulkiyetinKamuya data={cezalarData} />} />
                 <Route path="/formlar/denetim-formu" element={<DenetimFormu data={cezalarData} />} />
+                <Route path="/formlar/resmi-evraklar" element={<ResmiEvrakMerkezi />} />
                 <Route path="/raporlar" element={<Reports data={cezalarData} />} />
                 <Route path="/arsiv" element={<Archive data={cezalarData} />} />
-                <Route path="/ayarlar" element={<InstitutionSettings selectedCity={selectedCity} setSelectedCity={setSelectedCity} selectedUnit={selectedUnit} setSelectedUnit={setSelectedUnit} />} />
-                <Route path="/veri-yonetimi" element={<DataManagement />} />
-                <Route path="/personel" element={<PersonnelList />} />
-                <Route path="/roller" element={<RoleAssignments />} />
+                <Route path="/ayarlar" element={canAccessSettings ? <InstitutionSettings selectedCity={selectedCity} setSelectedCity={setSelectedCity} selectedUnit={selectedUnit} setSelectedUnit={setSelectedUnit} /> : <Navigate to="/" replace />} />
+                <Route path="/veri-yonetimi" element={canAccessSettings ? <DataManagement /> : <Navigate to="/" replace />} />
+                <Route path="/personel" element={canAccessSettings ? <PersonnelList /> : <Navigate to="/" replace />} />
+                <Route path="/roller" element={canAccessSettings ? <RoleAssignments /> : <Navigate to="/" replace />} />
                 <Route
                   path="/yetki-matrisi"
                   element={
-                    <PermissionMatrix
-                      selectedCity={selectedCity}
-                      selectedUnitType={selectedUnitType}
-                      selectedUnit={selectedUnit}
-                      selectedDistrict={selectedDistrict}
-                    />
+                    canAccessSettings ? (
+                      <PermissionMatrix
+                        selectedCity={selectedCity}
+                        selectedUnitType={selectedUnitType}
+                        selectedUnit={selectedUnit}
+                        selectedDistrict={selectedDistrict}
+                      />
+                    ) : (
+                      <Navigate to="/" replace />
+                    )
                   }
                 />
                 <Route path="*" element={<Navigate to="/" replace />} />
@@ -391,6 +435,9 @@ function App() {
             <GhostLoginModal
               isOpen={showGhostModal}
               onClose={() => setShowGhostModal(false)}
+              selectedUnitType={selectedUnitType}
+              selectedUnit={selectedUnit}
+              selectedDistrict={selectedDistrict}
             />
           )}
         </div>

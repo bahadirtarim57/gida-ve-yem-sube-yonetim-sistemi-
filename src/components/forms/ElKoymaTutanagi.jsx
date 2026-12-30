@@ -108,22 +108,19 @@ const ElKoymaTutanagi = () => {
             </div>
             
             <div style={{ gridColumn: '1 / -1', marginTop: '10px' }}>
-              <label style={{ display: 'block', marginBottom: '4px', fontSize: '12px', fontWeight: 'bold' }}>Zaptetme Gerekçesi</label>
+              <label style={{ display: 'block', marginBottom: '4px', fontSize: '12px', fontWeight: 'bold' }}>El Koyma Gerekçesi (Yönetmelik / Tebliğ)</label>
               <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
-                <span style={{ fontSize: '13px' }}>Sirkülerin</span>
-                <input type="text" name="sirkulerNo" value={formData.sirkulerNo} onChange={handleChange} placeholder="Numarası" style={{ width: '80px', padding: '8px', border: '1px solid #d1d5db', borderRadius: '4px' }} />
-                <span style={{ fontSize: '13px' }}>Numaralı Sirkülerin</span>
-                <input type="text" name="sirkulerMadde" value={formData.sirkulerMadde} onChange={handleChange} placeholder="Maddesi" style={{ width: '80px', padding: '8px', border: '1px solid #d1d5db', borderRadius: '4px' }} />
-                <span style={{ fontSize: '13px' }}>maddesi hükümlerine...</span>
+                <input type="text" name="sirkulerNo" value={formData.sirkulerNo} onChange={handleChange} placeholder="Örn: Resmi Kontroller Yön." style={{ flex: 1, padding: '8px', border: '1px solid #d1d5db', borderRadius: '4px' }} />
+                <input type="text" name="sirkulerMadde" value={formData.sirkulerMadde} onChange={handleChange} placeholder="Madde (Örn: 33)" style={{ width: '130px', padding: '8px', border: '1px solid #d1d5db', borderRadius: '4px' }} />
               </div>
             </div>
 
             <div style={{ gridColumn: '1 / -1' }}>
               <label style={{ display: 'block', marginBottom: '4px', fontSize: '12px', fontWeight: 'bold' }}>Yasal Dayanak (5996 / 4733 / 5977 / 5262 SK)</label>
               <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
-                <input type="text" name="yasalDayanakBendi" value={formData.yasalDayanakBendi} onChange={handleChange} placeholder="Bendi" style={{ width: '80px', padding: '8px', border: '1px solid #d1d5db', borderRadius: '4px' }} />
-                <span style={{ fontSize: '13px' }}>bendi /</span>
-                <input type="text" name="yasalDayanakFikrasi" value={formData.yasalDayanakFikrasi} onChange={handleChange} placeholder="Fıkrası" style={{ width: '80px', padding: '8px', border: '1px solid #d1d5db', borderRadius: '4px' }} />
+                <input type="text" name="yasalDayanakBendi" value={formData.yasalDayanakBendi} onChange={handleChange} placeholder="Madde (Örn: 41)" style={{ width: '120px', padding: '8px', border: '1px solid #d1d5db', borderRadius: '4px' }} />
+                <span style={{ fontSize: '13px' }}>madde /</span>
+                <input type="text" name="yasalDayanakFikrasi" value={formData.yasalDayanakFikrasi} onChange={handleChange} placeholder="Fıkra-Bent (Örn: 1-d)" style={{ width: '140px', padding: '8px', border: '1px solid #d1d5db', borderRadius: '4px' }} />
                 <span style={{ fontSize: '13px' }}>fıkrası</span>
               </div>
             </div>
@@ -149,13 +146,13 @@ const ElKoymaTutanagi = () => {
         {/* Çıktı Alanı - A4 Formatında */}
         <div className="print-area" style={{ width: '210mm', minHeight: '297mm', background: 'white', padding: '20mm', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)', flexShrink: 0, position: 'relative', color: 'black', fontFamily: '"Times New Roman", Times, serif' }}>
           
-          <div style={{ marginBottom: '30px' }}>
-            <div style={{ fontWeight: 'bold', fontSize: '14px' }}>EK-12</div>
-            <div style={{ fontSize: '14px' }}>(Ek:RG-15/2/2004-25374)</div>
+          <div style={{ marginBottom: '24px' }}>
+            <div style={{ fontWeight: 'bold', fontSize: '14px' }}>T.C. SİNOP VALİLİĞİ — İL TARIM VE ORMAN MÜDÜRLÜĞÜ</div>
+            <div style={{ fontSize: '13px' }}>Gıda ve Yem Şube Müdürlüğü (5996 Sayılı Kanun)</div>
           </div>
 
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '10px' }}>
-            <h1 style={{ fontSize: '16px', fontWeight: 'bold', margin: 0 }}>ZAPTETME (ELKOYMA) TUTANAĞI</h1>
+            <h1 style={{ fontSize: '16px', fontWeight: 'bold', margin: 0 }}>EL KOYMA / YEDİEMİN / İMHA TUTANAĞI</h1>
             <div style={{ textAlign: 'left', fontSize: '14px', fontWeight: 'bold', minWidth: '150px' }}>
               <div>No : {formData.no || '....................'}</div>
               <div>Tarih: {formData.tarih ? new Date(formData.tarih).toLocaleDateString('tr-TR') : '..../..../........'}</div>
@@ -166,11 +163,11 @@ const ElKoymaTutanagi = () => {
             <tbody>
               <tr>
                 <td rowSpan={Math.max(5, formData.urunler.length + 1)} style={{ width: '30%', border: '1px solid black', padding: '10px', textAlign: 'center', fontWeight: 'bold', verticalAlign: 'middle' }}>
-                  ZAPTEDİLEN SU<br/>ÜRÜNLERİ VE<br/>İSTİHSAL<br/>VASITALARININ
+                  EL KONULAN<br/>GIDA / YEM<br/>ÜRÜNLERİNİN
                 </td>
-                <td style={{ width: '20%', border: '1px solid black', padding: '8px', textAlign: 'center', fontWeight: 'bold' }}>Türü</td>
+                <td style={{ width: '20%', border: '1px solid black', padding: '8px', textAlign: 'center', fontWeight: 'bold' }}>Ürün Adı / Türü</td>
                 <td style={{ width: '20%', border: '1px solid black', padding: '8px', textAlign: 'center', fontWeight: 'bold' }}>Miktarı</td>
-                <td style={{ width: '30%', border: '1px solid black', padding: '8px', textAlign: 'center', fontWeight: 'bold' }}>Özelliği</td>
+                <td style={{ width: '30%', border: '1px solid black', padding: '8px', textAlign: 'center', fontWeight: 'bold' }}>Parti / Lot / STT</td>
               </tr>
               
               {Array.from({ length: Math.max(4, formData.urunler.length) }).map((_, i) => (
@@ -189,11 +186,11 @@ const ElKoymaTutanagi = () => {
               
               <tr>
                 <td style={{ border: '1px solid black', padding: '12px 8px', fontWeight: 'bold', textAlign: 'center' }}>
-                  ZAPTETME<br/>GEREKÇESİ
+                  EL KOYMA<br/>GEREKÇESİ
                 </td>
                 <td colSpan="3" style={{ border: '1px solid black', padding: '12px 8px', lineHeight: '1.6' }}>
-                  5996 Sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu/Yönetmeliği/ {formData.sirkulerNo ? formData.sirkulerNo : '..............................'} Numaralı<br/>
-                  Sirkülerin {formData.sirkulerMadde ? formData.sirkulerMadde : '.................'} maddesi hükümlerine aykırı olarak hareket edildiğinden
+                  5996 Sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu ile {formData.sirkulerNo || 'ilgili Yönetmelik/Tebliğ'}<br/>
+                  {formData.sirkulerMadde ? `Madde ${formData.sirkulerMadde}` : 'ilgili'} hükümlerine aykırı olarak hareket edildiğinden
                 </td>
               </tr>
               
@@ -202,7 +199,7 @@ const ElKoymaTutanagi = () => {
                   YASAL DAYANAK
                 </td>
                 <td colSpan="3" style={{ border: '1px solid black', padding: '12px 8px' }}>
-                  5996 Sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanununun 36/ {formData.yasalDayanakBendi || '.......'} bendi/ {formData.yasalDayanakFikrasi || '.........'} fıkrası
+                  5996 Sayılı Kanun Madde {formData.yasalDayanakBendi || '40 / 41'} / {formData.yasalDayanakFikrasi || '.......'} bendi-fıkrası
                 </td>
               </tr>
 

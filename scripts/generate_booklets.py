@@ -219,8 +219,8 @@ def build_pages_and_slides_data(fines, year):
           </div>
           <div class="cover-box" style="{banner_bg}">
             <div class="cover-box-inner">
-              <div class="law-kicker">5996 • 4733 • 4250 • 5977 • 5262</div>
-              <div class="cover-main-title">İDARİ PARA CEZASI<br/>İŞLEMLERİ<br/>EL KİTABI</div>
+              <div class="law-kicker">5996 • 4733 • 4250 • 5977 • 5262 • 6769</div>
+              <div class="cover-main-title">İDARİ PARA CEZASI<br/>VE SAHA DENETİM<br/>EL KİTABI</div>
             </div>
           </div>
           <div class="cover-dots">{dots_html}</div>
@@ -236,36 +236,41 @@ def build_pages_and_slides_data(fines, year):
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           <div class="toc-head">İÇİNDEKİLER</div>
 
-          <div class="toc-sec" style="background:#334155">USUL VE YETKİ</div>
+          <div class="toc-sec" style="background:#334155">USUL, ALO 174, NUMUNE VE FORMLAR</div>
           <div class="toc-row"><span>Süreler, Yetki, İtiraz (Sulh Ceza / İdare Mah.)</span><b>3</b></div>
+          <div class="toc-row"><span>Alo 174 Gıda Hattı & Numune / Şahit Numune / İtiraz</span><b>4</b></div>
+          <div class="toc-row"><span>Resmi Kontrol Formları, Tutanaklar ve Ekleri</span><b>5</b></div>
 
           <div class="toc-sec" style="background:#0A2E52">BÖLÜM 1 — GIDA VE YEM GÜVENİLİRLİĞİ (5996 SK)</div>
-          <div class="toc-row"><span>Sağlığa Zararlı Gıda (40/1-a) & Zararlı Yem (40/1-b)</span><b>4</b></div>
-          <div class="toc-row"><span>Temas Eden Malzeme (40/1-c) & Kalıntı/Bulaşan (40/1-d)</span><b>5</b></div>
-          <div class="toc-row"><span>Onaysız Özel Ürün (40/1-ğ) & Ek-1 Personel (40/1-ı)</span><b>6</b></div>
-          <div class="toc-row"><span>Türk Gıda Kodeksi (40/1-j) & Yasaklama / RASFF (40/1-e, m)</span><b>7</b></div>
-          <div class="toc-row"><span>Geri Çekme, Bildirim, Acil Durum & İthalat/İhracat (40/1-f,g,h,n,o • 41/1-ı)</span><b>8</b></div>
+          <div class="toc-row"><span>Sağlığa Zararlı Gıda (40/1-a) & Zararlı Yem (40/1-b)</span><b>6</b></div>
+          <div class="toc-row"><span>Temas Malzemesi (40/1-c) & Kalıntı/Bulaşan (40/1-d)</span><b>7</b></div>
+          <div class="toc-row"><span>Onaysız Özel Ürün (40/1-ğ) & Ek-1 Personel (40/1-ı)</span><b>8</b></div>
+          <div class="toc-row"><span>Türk Gıda Kodeksi (40/1-j) & Yasaklama / RASFF (40/1-e, m)</span><b>9</b></div>
+          <div class="toc-row"><span>Geri Çekme, Acil Durum & İthalat/İhracat (40/1-f..o • 41/1-ı)</span><b>10</b></div>
 
           <div class="toc-sec" style="background:#8B1313">BÖLÜM 2 — TAKLİT, TAĞŞİŞ VE ETİKET</div>
-          <div class="toc-row"><span>Taklit ve Tağşiş — %1 Ciro (40/1-l)</span><b>9</b></div>
-          <div class="toc-row"><span>Etiket–Analiz Uyuşmazlığı & Yanıltıcı Tanıtım (40/1-k)</span><b>10</b></div>
+          <div class="toc-row"><span>Taklit ve Tağşiş (%1 Ciro — 40/1-l) & Etiket/Tanıtım (40/1-k)</span><b>11–12</b></div>
 
-          <div class="toc-sec" style="background:#0B4F71">BÖLÜM 3 — HİJYEN VE HACCP</div>
-          <div class="toc-row"><span>Hijyen Esasları ve HACCP Sistemi (41/1-a)</span><b>11</b></div>
+          <div class="toc-sec" style="background:#0B4F71">BÖLÜM 3 & 4 — HİJYEN, ONAY, KAYIT VE KONTROL</div>
+          <div class="toc-row"><span>Hijyen & HACCP (41/1-a) • Onaysız/Kayıtsız (41/1-b, c)</span><b>13–14</b></div>
+          <div class="toc-row"><span>Kontrolü Engelleme (41/1-ç) & Evrakta Sahtecilik (42/1)</span><b>15</b></div>
 
-          <div class="toc-sec" style="background:#9A3412">BÖLÜM 4 — ONAY, KAYIT VE KONTROL</div>
-          <div class="toc-row"><span>Onaysız (41/1-b) ve Kayıtsız (41/1-c) Çalışma</span><b>12</b></div>
-          <div class="toc-row"><span>Kontrolü Engelleme (41/1-ç) & Evrakta Sahtecilik (42/1)</span><b>13</b></div>
+          <div class="toc-sec" style="background:#064E3B">BÖLÜM 5 & 6 — STT, KAREKOD, İZLENEBİLİRLİK & ÖZEL KANUNLAR</div>
+          <div class="toc-row"><span>Bozulmuş/STT (41/1-d), Karekod (41/1-e), İzlenebilirlik (40/1-ğ)</span><b>16–17</b></div>
+          <div class="toc-row"><span>Alkol & Tütün (4733 & 4250/4207 SK) • GDO, Organik & Coğ. İşaret</span><b>18–20</b></div>
 
-          <div class="toc-sec" style="background:#064E3B">BÖLÜM 5 — STT, KAREKOD VE İZLENEBİLİRLİK</div>
-          <div class="toc-row"><span>Bozulmuş / STT Geçmiş Ürün (41/1-d) & Karekod (41/1-e)</span><b>14</b></div>
-          <div class="toc-row"><span>İzlenebilirlik (40/1-ğ) & Ürün Tebliğleri</span><b>15</b></div>
+          <div class="toc-sec" style="background:#1E3A8A">SAHA DENETİM REHBERLERİ (İŞLETME TÜRÜNE GÖRE)</div>
+          <div class="toc-row"><span>Süt/Mandıra (21) • Kasap/Et/Balık (22) • İmalathaneler (23)</span><b>21–23</b></div>
+          <div class="toc-row"><span>Fırın/Pastane (24) • Lokanta/Otel/Catering (25) • Market/Pazar (26)</span><b>24–26</b></div>
+          <div class="toc-row"><span>Kantin/Aktar/E-Tic. (27) • Depo/Nakil/İth. (28) • Alkol & Yem (29)</span><b>27–29</b></div>
 
-          <div class="toc-sec" style="background:#115E59">BÖLÜM 6 — ALKOL, TÜTÜN, GDO, ORGANİK & FİHRİST</div>
-          <div class="toc-row"><span>Alkol & Tütün Belgesiz, İnternet ve Nargile Satışı (4733 SK)</span><b>16</b></div>
-          <div class="toc-row"><span>22:00–06:00 Alkol Satışı, Reklam & 18 Yaş Altı (4250 & 4207 SK)</span><b>17</b></div>
-          <div class="toc-row"><span>Biyogüvenlik / GDO (5977 SK) & Organik Tarım (5262 SK)</span><b>18</b></div>
-          <div class="toc-row"><span>Fihrist</span><b>19</b></div>
+          <div class="toc-sec" style="background:#115E59">SAHA ÇİZELGELERİ & FİHRİST</div>
+          <div class="toc-row"><span>Çizelge A (Limitler) • B (Onay/Ek-1) • C (Tutanak/Ekler)</span><b>30–32</b></div>
+          <div class="toc-row"><span>A–Z Fihrist (33–34) • Çizelge D: 2026 Tüm İPC Özeti (35)</span><b>33–35</b></div>
+
+          <div class="toc-sec" style="background:#0F766E">ŞUBE İŞLEMLERİ & YENİ PERSONEL REHBERİ</div>
+          <div class="toc-row"><span>İşletme Kayıt (36) • Onay & Ek-1 (37) • İthalat/TADAB/Yem (38)</span><b>36–38</b></div>
+          <div class="toc-row"><span>Yeni Personel Günlük İş Akışı, GGBS & Sistemler</span><b>39</b></div>
 
           <div class="page-foot">— 2 —</div>
         </section>
@@ -274,11 +279,11 @@ def build_pages_and_slides_data(fines, year):
         "pill_rgb": (17, 94, 89),
         "slide_title": "İçindekiler",
         "hl_label": f"{year} YILI GIDA VE YEM ŞUBESİ EL KİTABI",
-        "hl_val": "5 KANUN  |  6 BÖLÜM  |  20 SAYFA",
+        "hl_val": "6 KANUN  |  9 SEKTÖR  |  40 SAYFA",
         "bullets": [
-            "Usul, Süreler ve Yetki (s. 3): Sulh Ceza vs. İdare Mahkemesi itiraz farkı dahil.",
-            "Bölüm 1–5 (s. 4–15): 5996 SK tüm maddeleri (m. 40, 41, 42 — ithalat/ihracat ve geri çekme dahil).",
-            "Bölüm 6 (s. 16–19): Alkol/Tütün (4733 & 4250), GDO (5977), Organik (5262) ve Fihrist."
+            "Usul, Alo 174, Numune Alma ve Resmi Formlar/Ekler (s. 3–5).",
+            "Tüm İPC Maddeleri ve Mevzuat Hükümleri: 5996, 4733, 4250, 5977, 5262, 6769 SK (s. 6–20).",
+            "9 Sektör Rehberi (s. 21–29), Çizelge A–D & Fihrist (s. 30–35), Şube İşlemleri & Yeni Personel (s. 36–39)."
         ]
     })
 
@@ -333,11 +338,95 @@ def build_pages_and_slides_data(fines, year):
         ]
     })
 
-    # SAYFA 4: BÖLÜM 1 — SAĞLIĞA ZARARLI GIDA (40/1-a) & ZARARLI YEM (40/1-b)
+    # SAYFA 4: ALO 174 GIDA HATTI & NUMUNE ALMA / ŞAHİT NUMUNE / İTİRAZ USULÜ
     pages.append({
         "html": f"""
         <section class="page inner-page p-even">
-          {thumb_tab(4, 0)}
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#0A2E52"><span class="sec-band-badge">USUL</span><div class="sec-band-title">ALO 174 & NUMUNE ALMA / İTİRAZ USULÜ</div></div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#8B1313">1</span> ALO 174 GIDA HATTI & İHBAR DENETİM SÜRELERİ</div>
+            <div class="tiers-grid">
+              <div class="tier-box tier-red"><div class="tier-lbl">Gıda Zehirlenmesi</div><div class="tier-val" style="color:#8B1313">DERHAL</div></div>
+              <div class="tier-box"><div class="tier-lbl">Standart İhbar</div><div class="tier-val" style="color:#0A2E52">En Geç 15 Gün</div></div>
+              <div class="tier-box"><div class="tier-lbl">Yemek Şahit Numune</div><div class="tier-val" style="color:#064E3B">72 Saat Sakla</div></div>
+            </div>
+            <div class="p-tekerrur">Alo 174 / CİMER / yazılı ihbarlarda gizlilik esastır; kontrol görevlisi şikâyetçinin kimliğini işletmeye açıklayamaz. Sonuç GGBS'ye işlenip başvuru sahibine bildirilir. Zehirlenme şüphesinde Sağlık Müdürlüğü ile eş zamanlı numune alınır.</div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#0B4F71">2</span> NUMUNE ALMA, MÜHÜRLEME & ŞAHİT NUMUNE (Resmi Kont. m. 19–28)</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              • <strong>Ücretsiz Numune (5996 m. 31/3):</strong> İşletmeci analiz ve şahit numunesini bedelsiz verir; vermemesi kontrolü engellemedir (41/1-ç: {p_41c_eng}).<br/>
+              • <strong>2 Takım Mühürlü Numune:</strong> Biri laboratuvara, diğeri (şahit) mühürlü ve soğuk zincir/saklama şartı belirtilerek işletmeye yediemin teslim edilir (mikrobiyolojik/hızlı bozulan ürünlerde tek takım analiz edilir, şahit ayrılmaz).<br/>
+              • <strong>Numune Etiketi & Tutanağı:</strong> Parti/lot no, üretim/STT, sıcaklık, miktar, mühür no ve tarafların imzası eksiksiz yazılır.
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#064E3B">3</span> ANALİZ SONUCUNA İTİRAZ HAKKI (7 GÜN)</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              Uygunsuz analiz raporu işletmeye tebliğ edilir. İşletmeci tebliğden itibaren <strong>7 gün içinde</strong> (ücreti kendisine ait olmak üzere) şahit numunenin referans/yetkili laboratuvarda incelenmesini isteyebilir. Şahit analiz sonucu kesindir; uygunsuz çıkarsa İPC + toplatma/imha uygulanır.
+            </div>
+          </div>
+          <div class="page-foot">— 4 —</div>
+        </section>
+        """,
+        "pill_text": "USUL • ALO 174 & NUMUNE",
+        "pill_rgb": (10, 46, 82),
+        "slide_title": "Alo 174, Numune Alma ve Şahit Numune Usulü",
+        "hl_label": "RESMİ KONTROLLER YÖN. m. 19–28",
+        "hl_val": "15 Gün İhbar  |  7 Gün İtiraz  |  72 Saat Şahit",
+        "bullets": [
+            "Alo 174: Gıda zehirlenmesinde derhal, standart ihbarlarda en geç 15 gün içinde sonuçlandırılır; ihbarcı gizliliği esastır.",
+            "Numune Alma: Bedelsiz 2 takım (analiz + şahit) mühürlü alınır; mikrobiyolojik/hızlı bozulanlarda şahit ayrılmaz.",
+            "İtiraz Hakkı: Analiz sonucunun tebliğinden itibaren 7 gün içinde şahit numune analizi talep edilebilir; sonuç kesindir."
+        ]
+    })
+
+    # SAYFA 5: RESMİ KONTROL FORMLARI, TUTANAKLAR VE EKLERİ REHBERİ
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-odd">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#9A3412"><span class="sec-band-badge">FORMLAR</span><div class="sec-band-title">RESMİ KONTROL FORMLARI VE EKLERİ</div></div>
+
+          <table class="chk-tbl">
+            <thead><tr><th style="width:31%">Resmi Form / Tutanak</th><th style="width:43%">Ne Zaman Düzenlenir?</th><th style="width:26%">Zorunlu Ekler</th></tr></thead>
+            <tbody>
+              <tr><td><b>1. Resmi Kontrol Raporu</b><br/>(GGBS Denetim Formu)</td><td>Her rutin, takip, şikâyet ve ihbar denetiminde (Üretim, Satış, Toplu Tük., Kantin, Yem)</td><td>İşletme Kayıt/Onay fotokopisi, fotoğraf</td></tr>
+              <tr><td><b>2. Süre Verme Tutanağı</b><br/>(Uygunsuzluk Bildirimi)</td><td>İnsan sağlığını doğrudan tehdit etmeyen teknik/hijyen eksikliğinde (makul süre verilir)</td><td>Takip denetimi tarihi + imzalı tutanak</td></tr>
+              <tr><td><b>3. Numune Alma Tutanağı</b><br/>(Resmi Kont. Yön. Ekleri)</td><td>Analiz için ürün alındığında (etiket, mikrobiyoloji, kalıntı, tağşiş, GDO, yem)</td><td>Mühürlü Numune Etiketi + Şahit Teslimi</td></tr>
+              <tr><td><b>4. El Koyma / Yediemin / İmha Tutanağı</b></td><td>STT geçmiş (41/1-d), taklit/tağşiş (40/1-l), onaysız takviye (40/1-ğ), belgesiz alkol/tütün (4733)</td><td>Parti/lot, miktar, STT listesi + İmha tutanağı</td></tr>
+              <tr><td><b>5. Faaliyet Durdurma / Mühürleme Tutanağı</b></td><td>Onaysız çalışma (41/1-b), ağır hijyen (41/1-a), sağlığa zararlı üretim (40/1-a)</td><td>Mühür no, fotoğraf, kolluk/zabıta imzası</td></tr>
+              <tr><td><b>6. Mülkiyetin Kamuya Geçirilmesi Kararı</b></td><td>El konulan ürünlerin kamuya geçirilip imhası veya tasfiyesi gerektiğinde</td><td>El koyma tutanağı + İl/İlçe Müdürü onayı</td></tr>
+              <tr><td><b>7. İdari Para Cezası Kararı & Tebligat</b></td><td>Tespit edilen her kabahatte (5326 SK + 7201 Tebligat Kanunu)</td><td>Tutanak, analiz raporu, vergi/ciro belgesi</td></tr>
+              <tr><td><b>8. C. Savcılığı Suç Duyurusu Dosyası</b></td><td>Zararlı gıda (40/1-a), tağşiş 2. tekrar, sahtecilik (42/1), direnme, GDO (5977), 18 yaş altı</td><td>Tüm tutanak, analiz raporu, ifade/kolluk</td></tr>
+            </tbody>
+          </table>
+
+          <div class="mini-note"><strong>İmza İmtina Kuralı:</strong> İşletmeci imzadan kaçınırsa tutanağa <em>"İmzadan imtina etmiştir"</em> şerhi düşülüp en az 2 kontrol görevlisi tarafından imzalanır; karar 7201 SK uyarınca tebliğ edilir.</div>
+          <div class="page-foot">— 5 —</div>
+        </section>
+        """,
+        "pill_text": "USUL • FORMLAR & EKLER",
+        "pill_rgb": (154, 52, 18),
+        "slide_title": "Resmi Kontrol Formları, Tutanaklar ve Ekleri",
+        "hl_label": "GGBS • 5996 SK • 5326 SK • 7201 SK",
+        "hl_val": "8 TEMEL RESMİ FORM VE TUTANAK",
+        "bullets": [
+            "Her denetimde Resmi Kontrol Raporu tutulur; hafif eksiklikte Süre Verme, ağır ihlalde Faaliyet Durdurma/Mühürleme yapılır.",
+            "El koymada parti/lot/STT/miktar listesi + Yediemin/İmha tutanağı ve Mülkiyetin Kamuya Geçirilmesi Kararı eksiksiz düzenlenir.",
+            "İşletmeci imzadan kaçınırsa 'İmzadan imtina etmiştir' şerhiyle en az 2 görevli imzalar ve 7201 SK gereği tebliğ edilir."
+        ]
+    })
+
+    # SAYFA 6: BÖLÜM 1 — SAĞLIĞA ZARARLI GIDA (40/1-a) & ZARARLI YEM (40/1-b)
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-even">
+          {thumb_tab(6, 0)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(0, "Sağlığa Zararlı Gıda ve Yem (40/1-a, b)")}
 
@@ -361,7 +450,7 @@ def build_pages_and_slides_data(fines, year):
               ("Mikrobiyolojik Kriterler Yön. m. 5 (RG 13.02.2025)", "Gıdalarda Salmonella, Listeria monocytogenes, Stafilokok enterotoksinleri, E. coli vb. patojenlerin yasal limitleri aşması insan sağlığına zararlı gıda kapsamında işlem görür."),
               ("5996 m. 21/2 & Yem Arzı Yön. m. 5 (40/1-b)", "Hayvan sağlığı için tehlike oluşturan, bozulmuş veya Aflatoksin B1 / ağır metal limitini aşan yemler arz edilemez; toplatılır, imha edilir ve İPC kesilir (3 yıl tekrarda 2×)."),
           ], "#0A2E52")}
-          <div class="page-foot">Bölüm 1 — 4 —</div>
+          <div class="page-foot">Bölüm 1 — 6 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 1 • GIDA GÜVENİLİRLİĞİ",
@@ -380,7 +469,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
-          {thumb_tab(5, 0)}
+          {thumb_tab(7, 0)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(0, "Temas Eden Malzeme ve Kalıntı (40/1-c, d)")}
 
@@ -404,7 +493,7 @@ def build_pages_and_slides_data(fines, year):
               ("5996 m. 21/5 (40/1-d)", "Pestisit, veteriner ilacı kalıntısı veya bulaşan maksimum limitlerini aşan gıda/yem piyasaya arz edilemez. Aykırılık sadece şekli etiket bilgisindeyse alt kademe ceza uygulanır."),
               ("Bulaşanlar (2023) & Pestisit MRL (2021) m. 5", "Aflatoksin, okratoksin, kurşun, kadmiyum, cıva veya MRL üstü pestisit tespitinde (Talimat 23128520 / 18400054) hasat geciktirme, toplatma, imha ve İPC uygulanır."),
           ], "#0A2E52")}
-          <div class="page-foot">Bölüm 1 — 5 —</div>
+          <div class="page-foot">Bölüm 1 — 7 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 1 • TEMAS & KALINTI",
@@ -423,7 +512,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-even">
-          {thumb_tab(6, 0)}
+          {thumb_tab(8, 0)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(0, "Onaysız Ürün ve Zorunlu Personel (40/1-ğ, ı)")}
 
@@ -446,7 +535,7 @@ def build_pages_and_slides_data(fines, year):
               ("5996 m. 22/7 & Kanun Ek-1 Listesi (40/1-ı)", "Et/süt/su ürünleri işleme, kesimhane, yemek fabrikası, 30 HP üzeri veya 10+ çalışanlı un/ekmek/yağ/şekerli mamul/içecek tesisleri ile yem fabrikaları; işin nev'ine göre Gıda/Ziraat/Su Ürünleri/Kimya Mühendisi veya Veteriner Hekim istihdam etmek zorundadır."),
               ("Tekerrür", "Her iki fiilin 3 yıl içinde tekrarında ceza 2 katı uygulanır."),
           ], "#0A2E52")}
-          <div class="page-foot">Bölüm 1 — 6 —</div>
+          <div class="page-foot">Bölüm 1 — 8 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 1 • ÖZEL ÜRÜN & PERSONEL",
@@ -465,7 +554,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
-          {thumb_tab(7, 0)}
+          {thumb_tab(9, 0)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(0, "Kodeks, Yasaklama ve RASFF (40/1-j, e, m)")}
 
@@ -489,7 +578,7 @@ def build_pages_and_slides_data(fines, year):
               ("5996 m. 21/6 (40/1-e)", "Bakanlık tarafından insan, hayvan veya bitki sağlığı gerekçesiyle belirli ürün/bölgeler için getirilen geçici kısıtlama veya yasaklamalara aykırı hareket edilemez."),
               ("5996 m. 25/2 (40/1-m)", "Ulusal veya uluslararası Hızlı Uyarı Sistemi (RASFF) bildirimine istinaden Bakanlıkça verilen acil geri çağırma ve toplatma talimatlarına derhal uyulur."),
           ], "#0A2E52")}
-          <div class="page-foot">Bölüm 1 — 7 —</div>
+          <div class="page-foot">Bölüm 1 — 9 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 1 • KODEKS & RASFF",
@@ -508,7 +597,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-even">
-          {thumb_tab(8, 0)}
+          {thumb_tab(10, 0)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(0, "Geri Çekme, Acil Durum & İthalat (40/1-f..o, 41/1-ı)")}
 
@@ -532,7 +621,7 @@ def build_pages_and_slides_data(fines, year):
               ("5996 m. 25–26 (40/1-n, o)", "Acil durum, kriz yönetimi veya ihtiyati tedbir kapsamında Bakanlıkça alınan kısıtlama ve toplatma kararlarına uymayanlara İPC ve el koyma uygulanır."),
               ("5996 m. 34 (41/1-ı — İthalat & İhracat)", "Ülkeye kaçak sokulan veya ithalat resmi kontrol şartlarına aykırı ürünleri piyasadan toplamayanlara İPC kesilir; ürünler masrafları sorumlusuna ait olmak üzere mahrecine iade veya imha edilir."),
           ], "#0A2E52")}
-          <div class="page-foot">Bölüm 1 — 8 —</div>
+          <div class="page-foot">Bölüm 1 — 10 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 1 • GERİ ÇEKME & İTHALAT",
@@ -551,7 +640,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
-          {thumb_tab(9, 1)}
+          {thumb_tab(11, 1)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(1, "Taklit ve Tağşiş — %1 Ciro (40/1-l)")}
 
@@ -569,7 +658,7 @@ def build_pages_and_slides_data(fines, year):
               ("Tekerrür ve Kamuoyu İfşası", "3 yıl içinde 1. tekrarda alt ve üst sınır 2 katına çıkar; 2. tekrarda 1–5 yıl hapis + sektörden men uygulanır. Kesinleşen firmalar guvenilirgida.tarimorman.gov.tr'de ifşa edilir."),
               ("Başlıca Tebliğ İhlalleri", "Et Teb. m. 5 (tek tırnaklı/kanatlı/MAE karıştırma, kasapta hazır kıyma) • Peynir 2015/6 m. 5 (bitkisel yağ/nişasta) • Zeytinyağı 2017/26 m. 5 (tohum yağı) • Bal Teb. m. 5 (C4/şeker şurubu) • Çay/Baharat (Sudan/gıda boyası)."),
           ], "#8B1313")}
-          <div class="page-foot">Bölüm 2 — 9 —</div>
+          <div class="page-foot">Bölüm 2 — 11 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 2 • TAKLİT & TAĞŞİŞ",
@@ -588,7 +677,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-even">
-          {thumb_tab(10, 1)}
+          {thumb_tab(12, 1)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(1, "Etiket ve Yanıltıcı Tanıtım (40/1-k)")}
 
@@ -605,7 +694,7 @@ def build_pages_and_slides_data(fines, year):
               ("TGK Etiketleme Yön. m. 7 & m. 9 (RG 26.01.2017)", "Ambalajda gıda adı, bileşenler listesi, alerjen vurgusu, net miktar, TETT/STT, işletme kayıt/onay numarası, menşe ülke ve beslenme bildirimi doğru ve okunaklı bulunmak zorundadır. Analiz sonucuyla çelişen beyan 40/1-k kapsamındadır."),
               ("TGK Beslenme Beyanları Yön. m. 5 (RG 20.04.2023)", "'Şekersiz, düşük yağlı, yüksek proteinli, lif kaynağı' gibi beslenme beyanları yalnızca yönetmelik ekindeki sayısal limitleri sağlayan ürünlerde kullanılabilir (Kılavuz: 2025/2)."),
           ], "#8B1313")}
-          <div class="page-foot">Bölüm 2 — 10 —</div>
+          <div class="page-foot">Bölüm 2 — 12 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 2 • ETİKET & TANITIM",
@@ -624,7 +713,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
-          {thumb_tab(11, 2)}
+          {thumb_tab(13, 2)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(2, "Hijyen ve HACCP (41/1-a)")}
 
@@ -649,7 +738,7 @@ def build_pages_and_slides_data(fines, year):
               ("5996 m. 29/3 & Gıda Hijyeni Yön. m. 7", "Birincil üretim hariç tüm gıda ve yem işletmecileri HACCP (Tehlike Analizi ve Kritik Kontrol Noktaları) prosedürlerini kurar, uygular ve kayıtlarını denetime hazır tutar."),
               ("Özel Hijyen Yönetmelikleri", "Hayvansal Gıdalar Özel Hijyen m. 5 (et/süt soğuk zincir) • Okul Kantinleri Yön. m. 5–6 (yasaklı gıda ve hijyen eğitimi) • Kızartma Yağları Yön. m. 5 (%25 polar madde üst sınırı)."),
           ], "#0B4F71")}
-          <div class="page-foot">Bölüm 3 — 11 —</div>
+          <div class="page-foot">Bölüm 3 — 13 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 3 • HİJYEN & HACCP",
@@ -668,7 +757,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-even">
-          {thumb_tab(12, 3)}
+          {thumb_tab(14, 3)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(3, "Onaysız ve Kayıtsız Çalışma (41/1-b, c)")}
 
@@ -692,7 +781,7 @@ def build_pages_and_slides_data(fines, year):
               ("Onaya Tabi Tesisler (5996 m. 30/1 & Kayıt–Onay Yön. m. 5, 7)", "Kesimhaneler, parçalama tesisleri, et/kıyma/süt/yumurta/su ürünleri işleme tesisleri, soğuk hava depoları ve yem fabrikaları faaliyete geçmeden önce Bakanlıktan Şartlı Onay / İşletme Onay Belgesi almak zorundadır. Onaysız çalışmada faaliyet derhal durdurulur, ürünlere el konulur."),
               ("Kayda Tabi İşletmeler (5996 m. 30/1 & Kayıt–Onay Yön. m. 5, 6)", "Onay kapsamı dışındaki tüm market, bakkal, kasap, manav, fırın, pastane, lokanta, restoran, kafe, kantin, yemekhane, depo ve bitkisel üretim/paketleme yerleri İl/İlçe Müdürlüğünden İşletme Kayıt Belgesi almadan çalışamaz."),
           ], "#9A3412")}
-          <div class="page-foot">Bölüm 4 — 12 —</div>
+          <div class="page-foot">Bölüm 4 — 14 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 4 • ONAY & KAYIT",
@@ -711,7 +800,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
-          {thumb_tab(13, 3)}
+          {thumb_tab(15, 3)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(3, "Kontrol Engelleme ve Sahtecilik (41/1-ç, 42/1)")}
 
@@ -733,7 +822,7 @@ def build_pages_and_slides_data(fines, year):
               ("5996 m. 31/3 & Resmi Kontroller Yön. m. 5 (41/1-ç)", "İşletmeci; resmi kontrollerin habersiz yapılmasını kabul etmek, bina, depo, nakliye aracı, yazılı ve bilgisayar kayıtlarına erişim sağlamak, ücretsiz numune vermek ve her türlü kolaylığı göstermek zorundadır. Engelleme halinde kolluk kuvveti desteği istenir; fiil suç oluşturuyorsa (tehdit/hakaret/direnme) ayrıca Savcılığa bildirilir."),
               ("5996 m. 42/1 (Evrakta Sahtecilik)", "Bakanlıkça istenen resmi belgelerde, sağlık sertifikasında, onay/kayıt belgesinde veya laboratuvar analiz raporunda tahrifat/sahtecilik yaparak kurumu yanılttığı tespit edilenlerin işlemleri durdurulur, belgeleri iptal edilir ve Cumhuriyet Savcılığına suç duyurusunda bulunulur."),
           ], "#9A3412")}
-          <div class="page-foot">Bölüm 4 — 13 —</div>
+          <div class="page-foot">Bölüm 4 — 15 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 4 • RESMİ KONTROL",
@@ -752,7 +841,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-even">
-          {thumb_tab(14, 4)}
+          {thumb_tab(16, 4)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(4, "STT Geçmiş Ürün ve Karekod (41/1-d, e)")}
 
@@ -774,7 +863,7 @@ def build_pages_and_slides_data(fines, year):
               ("5996 m. 31/6 & Resmi Kontroller Yön. m. 33 (41/1-d)", "Resmi kontrolde bozulduğu, kokuştuğu, ambalajının hasar gördüğü veya Son Tüketim Tarihi (STT) geçtiği tespit edilen ürünler satış reyonunda ya da depoda bulundurulamaz. Ürünlere el konularak yediemin/imha tutanağı düzenlenir; tutanakta ürün adı, miktarı, parti/lot no ve STT eksiksiz yazılır."),
               ("Gıda İşletmesi Karekodu (41/1-e)", "Market, bakkal, kasap, manav, fırın, pastane, lokanta, restoran, kafe ve kantinlerde Bakanlıkça üretilen Gıda İşletmesi Karekodu tüketicinin kolayca görebileceği ve okutabileceği yerde bulundurulmak zorundadır."),
           ], "#064E3B")}
-          <div class="page-foot">Bölüm 5 — 14 —</div>
+          <div class="page-foot">Bölüm 5 — 16 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 5 • STT & KAREKOD",
@@ -793,7 +882,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
-          {thumb_tab(15, 4)}
+          {thumb_tab(17, 4)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(4, "İzlenebilirlik ve Ürün Tebliğleri (40/1-ğ)")}
 
@@ -809,7 +898,7 @@ def build_pages_and_slides_data(fines, year):
               ("Yumurta Tebliği (2014/55) & Ekmek Tebliği (2012/2)", "A sınıfı yumurtalarda yetiştirme metodu kodu (0–3) ve işletme numarası damgalı olmalı, yumurtlama tarihinden itibaren en geç 28 günde tüketiciye ulaşmalıdır. Ambalajsız ekmek sadece hijyen dolabında, eldiven/maşa ile satılabilir."),
               ("Enerji İçecekleri (2017/4) & Tahin (2015/27)", "Enerji içeceklerinde toplam kafein 150 mg/L'yi aşamaz, 18 yaş altına satılamaz ve spor içeceği gibi tanıtılamaz. Tahine susam yağı dışında başka bitkisel yağ karıştırılamaz."),
           ], "#064E3B")}
-          <div class="page-foot">Bölüm 5 — 15 —</div>
+          <div class="page-foot">Bölüm 5 — 17 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 5 • İZLENEBİLİRLİK",
@@ -828,7 +917,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-even">
-          {thumb_tab(16, 5)}
+          {thumb_tab(18, 5)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(5, "Alkol ve Tütün Satış / Sunum (4733 SK)")}
 
@@ -852,7 +941,7 @@ def build_pages_and_slides_data(fines, year):
               ("4733 m. 8/5-k & 8/5-ı", "İnternet, telefon, faks veya posta yoluyla alkol/tütün satışı 605.070 – 3.025.926 TL; Nargilelik Tütün Mamulü Sunum Uygunluk Belgesi olmadan nargile sunumu veya açık tütün/makaron satışı 302.484 TL + el koyma yaptırımına tabidir."),
               ("İtiraz Mercii Farkı", "4733 SK cezalarına itiraz Sulh Ceza Hâkimliğine değil, 15 gün içinde İdare Mahkemesine yapılır."),
           ], "#115E59")}
-          <div class="page-foot">Bölüm 6 — 16 —</div>
+          <div class="page-foot">Bölüm 6 — 18 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 6 • ALKOL & TÜTÜN (4733)",
@@ -871,7 +960,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
-          {thumb_tab(17, 5)}
+          {thumb_tab(19, 5)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(5, "Gece Satış, Reklam & 18 Yaş Altı (4250 & 4207 SK)")}
 
@@ -896,7 +985,7 @@ def build_pages_and_slides_data(fines, year):
               ("4250 m. 6/1–3 (Reklam, Promosyon ve Mesafe)", "Alkollü içkilerin her türlü reklamı, kampanyası, promosyonu ve ücretsiz dağıtımı yasaktır (103.207 – 4.130.222 TL). Okul ve ibadethanelere 100 m mesafe şartı aranır."),
               ("4250 m. 6 & 4207 SK (18 Yaş Altı)", "18 yaşını doldurmamış kişilere alkollü içki, tütün mamulü veya nargile satılamaz ve sunulamaz; İPC yanında TCK m. 194 (sağlık için tehlikeli madde temini) uyarınca Savcılığa bildirilir."),
           ], "#115E59")}
-          <div class="page-foot">Bölüm 6 — 17 —</div>
+          <div class="page-foot">Bölüm 6 — 19 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 6 • 4250 & 4207 SK",
@@ -915,7 +1004,7 @@ def build_pages_and_slides_data(fines, year):
     pages.append({
         "html": f"""
         <section class="page inner-page p-even">
-          {thumb_tab(18, 5)}
+          {thumb_tab(20, 5)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
           {section_band(5, "Biyogüvenlik / GDO (5977) & Organik Tarım (5262)")}
 
@@ -936,9 +1025,9 @@ def build_pages_and_slides_data(fines, year):
 
           {law_box([
               ("5977 m. 5 & m. 15 (Biyogüvenlik / GDO)", "Bakanlık onayı olmayan GDO ve ürünlerinin ithalatı, üretimi, gıda veya yemde kullanılması ile bebek mamalarında GDO bulunması kesinlikle yasaktır (5–12 yıl hapis + 10.000 güne kadar adli para cezası). Onaylı yemlik GDO'da etiket/izlenebilirlik/bulaşma ihlalinde İPC kesilir."),
-              ("5262 m. 12 (Organik Tarım)", "Yetkilendirilmiş kuruluşça verilmiş geçerli Organik Tarım Sertifikası bulunmayan ürünleri 'organik, ekolojik, biyolojik' ibaresi veya logosuyla satan, etiketleyen ya da tanıtanlara 132.108 TL İPC uygulanır ve ürünler piyasadan toplatılır."),
+              ("5262 m. 12 (Organik Tarım) & 6769 SK (Coğrafi İşaret)", "Geçerli Organik Tarım Sertifikası olmayan ürünü 'organik/ekolojik/biyolojik' adıyla satanlara 132.108 TL İPC + toplatma uygulanır. Tescilli coğrafi işaretli ürünleri (Sinop mantısı, kestane balı vb.) şartnamesine aykırı üreten/satanlara 6769 SK & 5996 m. 40/1-k/l kapsamında işlem yapılır."),
           ], "#115E59")}
-          <div class="page-foot">Bölüm 6 — 18 —</div>
+          <div class="page-foot">Bölüm 6 — 20 —</div>
         </section>
         """,
         "pill_text": "BÖLÜM 6 • GDO & ORGANİK",
@@ -953,72 +1042,737 @@ def build_pages_and_slides_data(fines, year):
         ]
     })
 
-    # SAYFA 19: BÖLÜM 6 — FİHRİST
-    az_rows = [
-        ("18 Yaş Altı Alkol / Tütün / Nargile", "17", "4250 / 4207", "TCK m. 194", "Savcılık"),
-        ("22:00–06:00 Perakende Alkol Satışı", "17", "4250 m. 7", "Satış Sunum Yön.", "m. 6/5"),
-        ("Acil Durum / Kriz / İhtiyati Tedbir", "8", "40/1-n, o", "Resmi Kont.", "m. 25–26"),
-        ("Alkol Reklamı / Promosyonu", "17", "4250 m. 7", "Satış Sunum Yön.", "m. 6"),
-        ("Alkol/Tütün Belgesiz Satış (TADAB)", "16", "4733 8/5-g", "İdare Mah.", "m. 8/5-g"),
-        ("Alkol/Tütün İnternet / Posta Satışı", "16", "4733 8/5-k", "İdare Mah.", "m. 8/5-k"),
-        ("Bakanlık Yasakları / Kısıtlamaları", "7", "40/1-e", "Resmi Kont.", "m. 21/6"),
-        ("Bozulmuş / Kokuşmuş / STT Geçmiş Ürün", "14", "41/1-d", "Resmi Kont. m. 33", "m. 31/6"),
-        ("Bulaşan & Pestisit Kalıntı Limit Aşımı", "5", "40/1-d", "Bulaşan/MRL m. 5", "m. 21/5"),
-        ("Etiket–Analiz Uyuşmazlığı", "10", "40/1-k", "TGK Etiket m. 7, 9", "m. 24/4"),
-        ("Evrakta Tahrifat / Sahtecilik", "13", "42/1", "Resmi Kont.", "Savcılık"),
-        ("GDO İzinsiz İthalat / Üretim / Etiket", "18", "5977 m. 15", "GDO Yön.", "5–12 Yıl"),
-        ("Geri Çekme / Bildirim / İşbirliği", "8", "40/1-f,g,h", "Resmi Kont.", "m. 22/2–5"),
-        ("Gıda ile Temas Eden Madde/Malzeme", "5", "40/1-c", "TGK Temas m. 5", "m. 21/3"),
-        ("Gıda İşletmesi Karekod Bulundurmama", "14", "41/1-e", "Resmi Kont.", "m. 31/6"),
-        ("HACCP Sistemini Kurmama / Uygulamama", "11", "41/1-a", "Gıda Hijyeni m. 7", "m. 29/3"),
-        ("Hijyen Esaslarına Aykırılık (3 Kademe)", "11", "41/1-a", "Gıda Hijyeni m. 5–6", "m. 29/2"),
-        ("Hızlı Uyarı (RASFF) Tedbir İhlali", "7", "40/1-m", "Resmi Kont.", "m. 25/2"),
-        ("İthalat / İhracat Kaçak Ürün Toplamama", "8", "41/1-ı", "İthalat Yön.", "m. 34"),
-        ("İzlenebilirlik Kaydı Bulundurmama", "15", "40/1-ğ", "Resmi Kont.", "m. 24/2"),
-        ("Kayıt Belgesi Olmadan Çalışma", "12", "41/1-c", "Kayıt–Onay m. 5, 6", "m. 30/1"),
-        ("Nargile Belgesiz Sunum / Açık Tütün", "16", "4733 8/5-ı", "İdare Mah.", "m. 8/5-ı"),
-        ("Onay Belgesi Olmadan Çalışma", "12", "41/1-b", "Kayıt–Onay m. 5, 7", "m. 30/1"),
-        ("Onaysız Ürün (Takviye Edici Gıda vb.)", "6", "40/1-ğ", "Takviye m. 5, 12", "m. 28/1"),
-        ("Organik Sertifikasız Satış / Etiket", "18", "5262 m. 12", "Organik Tarım Yön.", "m. 12"),
-        ("Resmi Kontrolü Engelleme / Direnme", "13", "41/1-ç", "Resmi Kont. m. 5", "m. 31/3"),
-        ("Sağlığı Tehlikeye Sokan Gıda (Adli)", "4", "40/1-a", "Mikrobiyoloji m. 5", "m. 21/1"),
-        ("Taklit veya Tağşiş (%1 Ciro)", "9", "40/1-l", "Taklit Yön. m. 5–7", "m. 24/3"),
-        ("Türk Gıda Kodeksine Aykırı Ürün", "7", "40/1-j", "TGK Katkı m. 5", "m. 23/1"),
-        ("Yanıltıcı Tanıtım / Sağlık Beyanı", "10", "40/1-k", "Beslenme m. 5", "m. 24/4"),
-        ("Zararlı Yem Üretimi / Piyasaya Arzı", "4", "40/1-b", "Yem Arzı m. 5", "m. 21/2"),
-        ("Zorunlu Teknik Personel (Ek-1)", "6", "40/1-ı", "Kayıt–Onay Ek-1", "m. 22/7"),
-    ]
-    az_html = "".join(
-        f'<tr><td>{k}</td><td class="c-s"><b>{s}</b></td><td class="c-m">{m}</td><td>{y}</td><td>{t}</td></tr>'
-        for k, s, m, y, t in az_rows
-    )
+    # =========================================================================
+    # SEKTÖR BAZLI SAHA DENETİM REHBERLERİ (SAYFA 21–29)
+    # =========================================================================
+    def sector_page(page_num, title, subtitle, rows, note_text, slide_title, hl_label, hl_val, bullets, accent="#1E3A8A"):
+        side_cls = "p-odd" if page_num % 2 == 1 else "p-even"
+        tab_cls = "thumb-right" if page_num % 2 == 1 else "thumb-left"
+        rows_html = "".join(
+            f'<tr><td><b>{k}</b></td><td>{d}</td><td class="c-m">{m}</td></tr>'
+            for k, d, m in rows
+        )
+        return {
+            "html": f"""
+            <section class="page inner-page {side_cls}">
+              <div class="thumb-tab {tab_cls}" style="background:{accent}; top:54mm;">SAHA • {page_num - 20}</div>
+              <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+              <div class="sec-band" style="background:{accent}"><span class="sec-band-badge">SAHA {page_num - 20}</span><div class="sec-band-title">{title}</div></div>
+              <div class="sub-strip">{subtitle}</div>
+              <table class="chk-tbl">
+                <thead><tr><th style="width:28%">Kontrol Noktası</th><th style="width:48%">Aranan Şart / Saha Tespiti</th><th style="width:24%">İhlal / 2026 İPC</th></tr></thead>
+                <tbody>{rows_html}</tbody>
+              </table>
+              <div class="mini-note">{note_text}</div>
+              <div class="page-foot">Saha Rehberi — {page_num} —</div>
+            </section>
+            """,
+            "pill_text": f"SAHA REHBERİ • {page_num - 20} / 9",
+            "pill_rgb": (30, 58, 138),
+            "slide_title": slide_title,
+            "hl_label": hl_label,
+            "hl_val": hl_val,
+            "bullets": bullets,
+        }
+
+    # SAYFA 21: SÜT VE SÜT ÜRÜNLERİ İMALATHANELERİ / MANDIRALAR / SÜT TOPLAMA
+    pages.append(sector_page(
+        21,
+        "Süt ve Süt Ürünleri / Mandıralar / Süt Toplama",
+        "Hayvansal Gıdalar Özel Hijyen Yön. • Çiğ Süt, Peynir (2015/6), Tereyağı & Fermente Süt Teb.",
+        [
+            ("İşletme Onay Belgesi", "Süt işleme/mandıra/toplama merkezi onaysız çalışamaz; tanımlama işareti (TR-57-...) şarttır.", f"41/1-b<br/>{p_41b_ur} + Durd."),
+            ("Ek-1 Teknik Personel", "Süt ve süt ürünleri işleyen tesislerde Gıda/Ziraat Müh. veya Veteriner Hekim zorunlu.", f"40/1-ı<br/>{p_40i}"),
+            ("Çiğ Süt Soğuk Zincir", "Çiğ süt soğutma tankında ≤ +4°C (günlük alımda ≤ +6°C), nakilde ≤ +10°C korunmalı.", f"41/1-a<br/>{p_41a_ur}"),
+            ("Pastörizasyon & HACCP", "Sıcaklık-süre kayıtları (72°C/15 sn), fosfataz kontrolü ve HACCP kayıtları denetlenir.", f"41/1-a<br/>{p_41a_haccp}"),
+            ("Antibiyotik / Somatik", "Çiğ sütte antibiyotik kalıntısı, aflatoksin M1, su katma veya somatik hücre aşımı.", f"40/1-d<br/>{p_40d_ur}"),
+            ("Bitkisel Yağ / Nişasta", "Peynir, tereyağı, yoğurt, dondurmada bitkisel yağ (palm/margarin), nişasta veya jelatin tağşişi.", f"40/1-l (%1 Ciro)<br/>{p_40l_ur_alt}+"),
+            ("İzlenebilirlik", "Müstahsil makbuzu, süt toplama defteri, parti/lot ve sevk irsaliyeleri ibraz edilir.", f"40/1-ğ<br/>{p_40g_izl}"),
+        ],
+        "<strong>Tutulacak Formlar:</strong> GGBS Üretim Denetim Formu + Şüphede Numune Alma Tutanağı (Peynir/Tereyağı yağ asidi, M1, antibiyotik) + Onaysız/ağır hijyende Faaliyet Durdurma.",
+        "Süt, Mandıra ve Süt Toplama Merkezleri Denetimi",
+        "ONAY • SOĞUK ZİNCİR • TAĞŞİŞ",
+        f"{p_41a_ur}  |  {p_41b_ur}  |  %1 Ciro",
+        [
+            f"Onay Belgesi (41/1-b: {p_41b_ur} + Durdurma) ve Ek-1 Teknik Personel (40/1-ı: {p_40i}) ilk kontrol noktasıdır.",
+            "Çiğ süt ≤ +4°C/+6°C soğuk zincir, pastörizasyon (72°C/15 sn) kayıtları, antibiyotik ve Aflatoksin M1 limitleri kontrol edilir.",
+            f"Peynir/tereyağı/yoğurtta bitkisel yağ veya nişasta tespiti 40/1-l (%1 ciro, Alt: {p_40l_ur_alt}) + el koyma + kamuoyu ifşasıdır."
+        ]
+    ))
+
+    # SAYFA 22: KASAP, ET İŞLEME, KESİMHANE, KANATLI & BALIK/SU ÜRÜNLERİ
+    pages.append(sector_page(
+        22,
+        "Kasap, Et İşleme, Kesimhane & Balık / Su Ürünleri",
+        "Hayvansal Gıdalar Özel Hijyen Yön. • Et Tebliği (2019/1) • Su Ürünleri Hijyen & Etiketleme",
+        [
+            ("Onay / Kayıt Ayrımı", "Kesimhane, parçalama, et/balık işleme → Onay (41/1-b); Kasap/balıkçı perakende → Kayıt (41/1-c).", f"41/1-b/c<br/>{p_41c_per}–{p_41b_ur}"),
+            ("Hazır Kıyma Yasağı", "Kasaplarda önceden çekilmiş/bekletilmiş kıyma bulundurulamaz; müşteri talebinde anlık çekilir.", f"40/1-j<br/>{p_40j}"),
+            ("Sağlık İşareti & Fatura", "Karkas/etlerde kesimhane sağlık damgası ve veteriner sağlık raporu / fatura şarttır.", f"40/1-ğ<br/>{p_40g_izl}"),
+            ("Tür Tespiti & MAE", "Kırmızı ette tek tırnaklı/domuz/kanatlı, sucuk/köftede sakatat/MAE veya soya tağşişi.", f"40/1-l (%1 Ciro)<br/>{p_40l_ur_alt}+"),
+            ("Soğuk Zincir", "Kırmızı et ≤ +7°C, kanatlı ≤ +4°C, sakatat ≤ +3°C, kıyma ≤ +2°C, taze balık 0°C/+2°C (buzlu).", f"41/1-a<br/>{p_41a_per} / {p_41a_ur}"),
+            ("Balık / Su Ürünleri", "Çözdürülmüş ürün 'taze' satılamaz; parazit/histamin/ağır metal ve kokuşma kontrol edilir.", f"41/1-d / 40/1-k<br/>{p_41d_stt} / {p_40k_et}"),
+            ("Bozulmuş / Kaçak Et", "Kokuşmuş, rengi değişmiş veya menşei belirsiz et/balığa derhal el konulup imha edilir.", f"41/1-d / 40/1-a<br/>{p_41d_stt} / Adli"),
+        ],
+        "<strong>Tutulacak Formlar:</strong> Resmi Kontrol Raporu + Tür/MAE şüphesinde Numune Tutanağı + Menşesiz/bozulmuş üründe El Koyma/İmha Tutanağı + Mülkiyetin Kamuya Geçirilmesi.",
+        "Kasap, Et İşleme, Kesimhane ve Balık Satış Denetimi",
+        "HAZIR KIYMA • SAĞLIK DAMGASI • TÜR TAĞŞİŞİ",
+        f"{p_40j}  |  {p_41b_ur}  |  %1 Ciro",
+        [
+            f"Kasapta hazır kıyma (40/1-j: {p_40j}), kesimhane sağlık damgası/fatura (40/1-ğ: {p_40g_izl}) ve soğuk zincir (+2°C/+4°C/+7°C) kontrol edilir.",
+            f"Et/sucuk/dönerde tür karıştırma veya MAE tespiti 40/1-l (%1 ciro, Alt: {p_40l_ur_alt}) + el koyma + ifşa yaptırımına tabidir.",
+            f"Taze balıkta 0/+2°C buzlama ve 'çözdürülmüş' beyanı aranır; kokuşmuş/menşesiz ürüne derhal el konulur (41/1-d: {p_41d_stt})."
+        ]
+    ))
+
+    # SAYFA 23: GIDA İMALATHANELERİ (YAĞ, BAL, TAHİN, SALÇA, TATLI, BAHARAT, İÇECEK)
+    pages.append(sector_page(
+        23,
+        "Gıda İmalathaneleri (Yağ, Bal, Tatlı, Baharat, İçecek)",
+        "TGK Ürün Tebliğleri • Kayıt–Onay Yön. • Ek-1 Personel • Taklit/Tağşiş & Bulaşanlar",
+        [
+            ("Zeytinyağı & Sıvı Yağ", "Zeytinyağına tohum yağı (ayçiçek/kanola/pirina) karıştırma; asitlik, peroksit, UV kriteri.", f"40/1-l / 40/1-j<br/>{p_40l_ur_alt}+ / {p_40j}"),
+            ("Bal & Arı Ürünleri", "C4 şeker şurubu, fruktoz/glukoz, prolin, diastaz, HMF, kalıntı ve yapay bal kontrolü.", f"40/1-l<br/>{p_40l_ur_alt}+"),
+            ("Tahin / Helva / Pekmez", "Tahine yabancı bitkisel yağ, pekmeze glukoz şurubu veya şeker ilavesi, aflatoksin.", f"40/1-l / 40/1-d<br/>{p_40l_ur_alt}+ / {p_40d_ur}"),
+            ("Salça / Konserve / Turşu", "Brix/kuru madde, izin verilmeyen koruyucu (sodyum benzoat/sorbat), bombajlı kutu.", f"40/1-j / 40/1-a<br/>{p_40j} / Adli"),
+            ("Baklava / Tatlı / Çikolata", "Fıstık yerine bezelye/yer fıstığı/boya, tereyağı yerine margarin, ilaç etken maddesi (sildenafil).", f"40/1-l / 40/1-a<br/>%1 Ciro / Hapis"),
+            ("Baharat / Çay / Kahve", "Sudan boyası/gıda boyası, yabancı bitki, aflatoksin/okratoksin, ağır metal.", f"40/1-a / 40/1-l<br/>Adli / %1 Ciro"),
+            ("Ek-1 & Kayıt / HACCP", "30 HP üstü veya 10+ çalışanlı imalathanede Ek-1 personel, Kayıt Belgesi ve HACCP şart.", f"40/1-ı / 41/1-a,c<br/>{p_40i} / {p_41c_ur}"),
+        ],
+        "<strong>Tutulacak Formlar:</strong> GGBS Üretim Kontrol Formu + Şüpheli üründe Numune Tutanağı + Yasaklı boya/ilaç etken maddesinde (40/1-a) El Koyma + Savcılık Suç Duyurusu.",
+        "Gıda İmalathaneleri Saha Denetim Rehberi",
+        "YAĞ • BAL • TAHİN • TATLI • BAHARAT • SALÇA",
+        f"{p_40j}  |  {p_40l_ur_alt}+  |  Adli",
+        [
+            "Zeytinyağında tohum yağı, balda C4/şurup, tahinde yabancı yağ, baklavada fıstık/tereyağı hilesi ve baharatta boya öncelikli tağşiş alanlarıdır.",
+            "Çikolata/macun/içeceklerde ilaç etken maddesi (sildenafil/sibutramin) veya Sudan boyası tespitinde 40/1-a (1–5 yıl hapis + Savcılık) uygulanır.",
+            f"30 HP üzeri veya 10+ çalışanlı tüm gıda imalathanelerinde Ek-1 personel (40/1-ı: {p_40i}) ve HACCP (41/1-a: {p_41a_haccp}) zorunludur."
+        ]
+    ))
+
+    # SAYFA 24: FIRIN, PASTANE VE UNLU MAMULLER
+    pages.append(sector_page(
+        24,
+        "Fırın, Pastane ve Unlu Mamuller Denetimi",
+        "TGK Ekmek Tebliği (2012/2) • Gıda Hijyeni Yön. • Kızartma Yağları Yön. • Ek-1 Personel",
+        [
+            ("Kayıt & Ek-1 Personel", "İşletme Kayıt Belgesi zorunlu; 30 HP üzeri veya 10+ çalışanda Ek-1 teknik personel şart.", f"41/1-c / 40/1-ı<br/>{p_41c_ur} / {p_40i}"),
+            ("Ekmek Hijyen Dolabı", "Ambalajsız ekmek sadece kapalı hijyen dolabında, maşa/eldivenle satılır; elle temas yasak.", f"41/1-a / 40/1-j<br/>{p_41a_per} / {p_40j}"),
+            ("Ekmek Tuz & Gramaj", "Tuz oranı kuru maddede en fazla %1,5; taşıma kasaları ve ekmek nakil araçları hijyenik olmalı.", f"40/1-j / 41/1-a<br/>{p_40j} / {p_41a_ur}"),
+            ("Krema & Pasta Soğuk Zincir", "Yaş pasta, sütlü tatlı ve kremalı ürünler ≤ +4°C dolapta muhafaza edilmeli; STT takibi şart.", f"41/1-a / 41/1-d<br/>{p_41a_ur} / {p_41d_stt}"),
+            ("Kızartma Yağı (Lokma/Tulumba)", "Kızartma yağında polar madde ≤ %25, asit sayısı ≤ 2,5 olmalı; test çubuğu/cihazla ölçülür.", f"41/1-a<br/>{p_41a_ur}"),
+            ("Hamurhane & Haşere", "Un eleği, hamur teknesi, paslanmaz ekipman, zemin/duvar temizliği ve haşere kontrol kayıtları.", f"41/1-a<br/>{p_41a_ur} (+ Durd.)"),
+            ("Karekod & Alerjen", "Satış noktasında Gıda İşletmesi Karekodu ve ambalajsız ürünlerde gluten/süt/fındık alerjen bilgisi.", f"41/1-e / 40/1-k<br/>{p_41e_qr} / {p_40k_et}"),
+        ],
+        "<strong>Tutulacak Formlar:</strong> GGBS Üretim/Satış Kontrol Formu + Hafif eksiklikte Süre Verme Tutanağı + Ağır hamurhane/haşere ihlalinde Faaliyet Durdurma + İPC.",
+        "Fırın, Pastane ve Unlu Mamuller Denetimi",
+        "EKMEK TEB. (2012/2) • HİJYEN • POLAR %25",
+        f"{p_41a_per}  |  {p_41a_ur}  |  {p_40i}",
+        [
+            f"Ambalajsız ekmek kapalı dolap ve maşa/eldivenle satılmalı, tuz ≤ %1,5 olmalı (40/1-j: {p_40j} • 41/1-a: {p_41a_per}/{p_41a_ur}).",
+            f"Pastanelerde kremalı ürünler ≤ +4°C dolapta tutulmalı; lokma/tulumba kızartma yağında polar madde %25'i aşmamalıdır.",
+            f"30 HP üzeri veya 10+ çalışanlı fırın/pastanelerde Ek-1 teknik personel (40/1-ı: {p_40i}) ve HACCP kayıtları kontrol edilir."
+        ]
+    ))
+
+    # SAYFA 25: LOKANTA, RESTORAN, OTEL, KAFE VE YEMEK/CATERING FABRİKALARI
+    pages.append(sector_page(
+        25,
+        "Lokanta, Restoran, Otel, Kafe & Yemek Fabrikaları",
+        "Gıda Hijyeni Yön. • Toplu Tüketim Kuralları • Kızartma Yağları Yön. • Etiket/Alerjen",
+        [
+            ("Kayıt & Karekod", "İşletme Kayıt Belgesi ve tüketicinin görebileceği yerde Gıda İşletmesi Karekodu zorunlu.", f"41/1-c / 41/1-e<br/>{p_41c_per} / {p_41e_qr}"),
+            ("72 Saat Şahit Numune", "Yemek fabrikası, otel, hastane, okul yemekhanesi her öğün her yemekten 250 g / 72 saat saklar.", f"41/1-a<br/>{p_41a_ur}"),
+            ("Sıcak & Soğuk Zincir", "Sıcak yemek servisi ≥ +63°C, soğuk meze/et ≤ +4°C, dondurulmuş ≤ -18°C; çözdürülen tekrar donmaz.", f"41/1-a<br/>{p_41a_ur}"),
+            ("Mutfak & Çapraz Bulaşma", "Çiğ et/sebze kesme tahtaları ve bıçakları ayrı; davlumbaz, zemin, gider, personel bone/el hijyeni.", f"41/1-a<br/>{p_41a_ur} (+ Durd.)"),
+            ("Kızartma Yağı (%25 Polar)", "Fritöz yağları düzenli değişmeli; polar madde > %25 tespitinde yağ imha edilir + İPC.", f"41/1-a<br/>{p_41a_ur}"),
+            ("Menü / Tağşiş & Alerjen", "Menüde 'dana/kuzu/tereyağı' yazıp kanatlı/sakatat/margarin kullanmak tağşiş; alerjen bilgisi şart.", f"40/1-l / 40/1-k<br/>{p_40l_pr_alt}+ / {p_40k_et}"),
+            ("Yemek Fabrikası Ek-1", "Yemek fabrikası ve toplu yemek üreticilerinde (kapasiteden bağımsız) Ek-1 personel + HACCP şart.", f"40/1-ı / 41/1-a<br/>{p_40i} / {p_41a_haccp}"),
+        ],
+        "<strong>Tutulacak Formlar:</strong> GGBS Toplu Tüketim Kontrol Formu + Zehirlenme/tağşiş şüphesinde 72 saatlik şahit/servis numunesi + STT/bozulmuş üründe El Koyma/İmha.",
+        "Lokanta, Otel, Kafe ve Yemek Fabrikaları Denetimi",
+        "72 SAAT ŞAHİT • SICAK/SOĞUK ZİNCİR • HİJYEN",
+        f"{p_41e_qr}  |  {p_41a_ur}  |  {p_40i}",
+        [
+            f"Otel ve yemek fabrikalarında her öğünden 72 saat şahit numune, sıcak serviste ≥ +63°C, soğukta ≤ +4°C ve fritözde ≤ %25 polar şarttır.",
+            f"Yemek fabrikalarında kapasiteden bağımsız Ek-1 personel (40/1-ı: {p_40i}) ve HACCP (41/1-a: {p_41a_haccp}) zorunludur.",
+            f"Menüde 'dana/tereyağı' beyan edip farklı et/yağ sunmak 40/1-l tağşiş kapsamındadır; Karekod (41/1-e: {p_41e_qr}) görünür olmalıdır."
+        ]
+    ))
+
+    # SAYFA 26: MARKET, BAKKAL, MANAV, ŞARKÜTERİ, SEMT PAZARI & YUMURTA
+    pages.append(sector_page(
+        26,
+        "Market, Bakkal, Manav, Şarküteri, Pazar & Yumurta",
+        "Resmi Kontroller m. 33 • TGK Etiketleme • Yumurta Tebliği (2014/55) • Karekod",
+        [
+            ("Kayıt & Karekod", "Market, bakkal, manav, şarküteri Kayıt Belgesi ve görünür Gıda İşletmesi Karekodu bulundurur.", f"41/1-c / 41/1-e<br/>{p_41c_per} / {p_41e_qr}"),
+            ("STT / Bozulmuş Ürün", "Reyon ve depoda STT geçmiş, küflenmiş, şişmiş, ambalajı yırtık ürün bulundurulamaz.", f"41/1-d<br/>{p_41d_stt} + El Koy."),
+            ("Şarküteri & Süt Dolabı", "Açık peynir/zeytin/sucuk dolapları ≤ +4°C; dökme üründe etiket/üretici/STT bilgisi ibraz edilmeli.", f"41/1-a / 40/1-ğ<br/>{p_41a_per} / {p_40g_izl}"),
+            ("Yumurta (2014/55)", "A sınıfı yumurtada yetiştirme kodu (0–3) + işletme no damgası ve 28 gün raf ömrü kontrol edilir.", f"40/1-j / 41/1-d<br/>{p_40j} / {p_41d_stt}"),
+            ("Manav & Pestisit / Pazar", "Yaş meyve-sebzede pestisit kalıntı numunesi; semt pazarında ambalajsız süt/et/peynir satışı yasak.", f"40/1-d / 41/1-a<br/>{p_40d_ur} / {p_41a_per}"),
+            ("Etiket & Organik İddiası", "Türkçe etiket, kayıt/onay no, alerjen kontrolü; sertifikasız ürüne 'organik/köy' etiketi yasak.", f"40/1-k / 5262<br/>{p_40k_et} / {p_5262_org}"),
+            ("İzlenebilirlik (Fatura)", "Reyondaki tüm ürünlerin alış faturası/irsaliyesi (1 adım geri) ibraz edilmek zorundadır.", f"40/1-ğ<br/>{p_40g_izl}"),
+        ],
+        "<strong>Tutulacak Formlar:</strong> GGBS Satış Yeri Denetim Formu + STT geçmiş/bozulmuş üründe El Koyma/İmha Tutanağı (parti, miktar, STT tek tek yazılır) + Mülkiyetin Kamuya Geçirilmesi.",
+        "Market, Bakkal, Manav, Şarküteri ve Semt Pazarı",
+        "STT • KAREKOD • YUMURTA 28 GÜN • FATURA",
+        f"{p_41d_stt}  |  {p_41a_per}  |  {p_40g_izl}",
+        [
+            f"STT geçmiş, bozulmuş veya ambalajı hasarlı üründe 41/1-d ({p_41d_stt}) + el koyma, mülkiyetin kamuya geçirilmesi ve imha uygulanır.",
+            f"Yumurtada yetiştirme kodu (0–3) + işletme no damgası ve 28 gün raf ömrü; şarküteri dolaplarında ≤ +4°C ve fatura (40/1-ğ: {p_40g_izl}) aranır.",
+            f"Sertifikasız ürünü 'organik' diye satan manav/pazar esnafına 5262 m. 12 ({p_5262_org}) + toplatma uygulanır."
+        ]
+    ))
+
+    # SAYFA 27: OKUL KANTİNLERİ + AKTARLAR / TAKVİYE EDİCİ GIDA / E-TİCARET
+    pages.append(sector_page(
+        27,
+        "Okul Kantinleri + Aktar, Takviye Gıda & E-Ticaret",
+        "Okul Kantinleri Özel Hijyen Yön. • Takviye Edici Gıdalar Yön. • Beslenme Beyanları Yön.",
+        [
+            ("Kantin Yasaklı Gıdalar", "Enerji içeceği, gazlı/kolalı içecek, cips, kızartma, çikolata/şekerleme vb. yasaklı ürün satılamaz.", f"41/1-a<br/>{p_41a_per}"),
+            ("Kantin Hijyen & Eğitim", "Kantin çalışanlarının MEB/Bakanlık Özel Hijyen Eğitimi Belgesi, Kayıt Belgesi ve Karekod şart.", f"41/1-a, c, e<br/>{p_41a_per} / {p_41e_qr}"),
+            ("Kantin STT & İzlenebilirlik", "Tost/sandviç malzemeleri (sucuk/kaşar) faturalı ve STT'li olmalı; soğuk zincir ≤ +4°C korunur.", f"41/1-d / 40/1-ğ<br/>{p_41d_stt} / {p_40g_izl}"),
+            ("Aktar / Takviye Onay No", "Vitamin, mineral, bitkisel kapsül/tablet/macunlarda Bakanlık Takviye Onay Numarası şarttır.", f"40/1-ğ<br/>{p_40g_onay} + El Koy."),
+            ("Sağlık / Tedavi Beyanı", "Aktar veya internette 'zayıflatır, kansere/şekere iyi gelir' gibi hastalık tedavi beyanı yasaktır.", f"40/1-k<br/>{p_40k_tan}"),
+            ("Aktarda İlaç Etken Madde", "Bitkisel macun/çay/kahvede sildenafil, sibutramin vb. ilaç etken maddesi tespitinde adli işlem.", f"40/1-a<br/>1–5 Yıl Hapis"),
+            ("E-Ticaret / İnternet Satışı", "İnternet/sosyal medya gıda satıcısı Kayıt Belgesi almalı; onaysız takviye/alkol/tütün satılamaz.", f"41/1-c / 4733<br/>{p_41c_per} / {p_4733_int}"),
+        ],
+        "<strong>Tutulacak Formlar:</strong> Okul Kantini Denetim Formu + Onaysız takviye üründe El Koyma + İnternet/sosyal medya ihlalinde ekran görüntüsü tutanağı + Erişim Engeli/İPC.",
+        "Okul Kantinleri, Aktarlar ve E-Ticaret Denetimi",
+        "KANTİN YASAKLARI • TAKVİYE ONAYI • SAĞLIK BEYANI",
+        f"{p_41a_per}  |  {p_40g_onay}  |  {p_40k_tan}",
+        [
+            f"Okul kantinlerinde yasaklı gıda satışı ve hijyen eğitimi eksikliği 41/1-a ({p_41a_per}); Kayıt (41/1-c) ve Karekod (41/1-e: {p_41e_qr}) zorunludur.",
+            f"Aktar/eczane/internette Bakanlık onay numarasız takviye edici gıda satışı 40/1-ğ ({p_40g_onay}) + el koymadır.",
+            f"Hastalık tedavi/zayıflatma iddiası 40/1-k ({p_40k_tan}); üründe ilaç etken maddesi tespiti 40/1-a (1–5 yıl hapis + Savcılık) kapsamındadır."
+        ]
+    ))
+
+    # SAYFA 28: SOĞUK HAVA DEPOLARI, GIDA NAKİL ARAÇLARI & İTHALAT–İHRACAT
+    pages.append(sector_page(
+        28,
+        "Soğuk Hava Depoları, Nakil Araçları & İthalat–İhracat",
+        "Kayıt–Onay Yön. • Gıda Hijyeni Yön. • 5996 m. 34 • Bitkisel İthalat & Geri Dönen Yön.",
+        [
+            ("Soğuk Hava Deposu Onay", "Hayvansal gıda depolayan soğuk hava depoları Onay Belgesi (41/1-b), bitkisel depolar Kayıt alır.", f"41/1-b / 41/1-c<br/>{p_41b_dep} / {p_41c_per}"),
+            ("Sıcaklık & Kayıt Cihazı", "Soğuk oda (+4°C) ve donmuş oda (-18°C) kalibreli sıcaklık kaydedici (termograf) kayıtları tutulur.", f"41/1-a<br/>{p_41a_ur}"),
+            ("İstifleme & Çapraz Bulaşma", "Ürünler zemin/duvardan ayrı palet üstünde, çiğ-pişmiş ve gıda-kimyasal ayrı depolanmalıdır.", f"41/1-a<br/>{p_41a_ur}"),
+            ("Gıda Nakil Araçları", "Frigorifik/kapalı kasa, temizlenebilir yüzey, sıcaklık kontrolü ve sevk irsaliyesi (yol denetimi).", f"41/1-a / 40/1-ğ<br/>{p_41a_ur} / {p_40g_izl}"),
+            ("İthalat Resmi Kontrolü", "Gümrükten kontrolsüz/kaçak sokulan veya ithalat şartına uymayan ürünü piyasadan toplamama.", f"41/1-ı (m. 34)<br/>{p_41i_ith} + İmha"),
+            ("İhracattan Geri Dönen", "RASFF/kalıntı/mikotoksin nedeniyle geri dönen ürünlerin gümrükte analiz, imha veya yem değerlendirmesi.", f"40/1-m / 41/1-ı<br/>{p_40m} / {p_41i_ith}"),
+            ("Depoda STT / İzlenebilirlik", "Depoda STT geçmiş, etiketsiz veya irsaliyesiz ürün tespitinde derhal el koyma uygulanır.", f"41/1-d / 40/1-ğ<br/>{p_41d_stt} / {p_40g_izl}"),
+        ],
+        "<strong>Tutulacak Formlar:</strong> Depo/Nakil Resmi Kontrol Raporu + Kolluk destekli yol kontrol tutanağı + Kaçak/uygunsuz ithal üründe El Koyma + Mahrecine İade veya İmha Tutanağı.",
+        "Soğuk Hava Depoları, Nakil Araçları ve İthalat/İhracat",
+        "ONAY • TERMOGRAF • YOL DENETİMİ • m. 34",
+        f"{p_41a_ur}  |  {p_41b_dep}  |  {p_41i_ith}",
+        [
+            f"Hayvansal gıda soğuk hava depoları İşletme Onay Belgesine tabidir (41/1-b: {p_41b_dep} + Durdurma); +4°C/-18°C termograf kayıtları incelenir.",
+            f"Gıda nakil araçlarında frigorifik kasa, sıcaklık ve sevk irsaliyesi kontrol edilir (41/1-a: {p_41a_ur} • 40/1-ğ: {p_40g_izl}).",
+            f"Kaçak veya uygunsuz ithal/geri dönen ürünleri toplamayanlara 41/1-ı ({p_41i_ith}) + mahrecine iade veya imha uygulanır."
+        ]
+    ))
+
+    # SAYFA 29: ALKOL–TÜTÜN–NARGİLE SATIŞ/SUNUM & YEM FABRİKALARI / BAYİLERİ
+    pages.append(sector_page(
+        29,
+        "Alkol–Tütün–Nargile Yerleri & Yem Fabrikaları / Bayileri",
+        "4733 & 4250 & 4207 SK (TADAB) • Yem Hijyeni Yön. • Yemlerin Piyasaya Arzı Yön. • 5977 GDO",
+        [
+            ("TADAB Satış Belgesi", "Tekel, market, restoran, bar TADAB satış belgesi olmadan alkol/tütün satamaz ve depolayamaz.", f"4733 8/5-g<br/>{p_4733_bel}+ (İdare)"),
+            ("Nargile / Açık Tütün", "Nargilelik Tütün Sunum Uygunluk Belgesi olmadan nargile sunumu veya açık tütün/makaron satışı.", f"4733 8/5-ı<br/>{p_4733_nar} + El Koy."),
+            ("Gece, Reklam & 18 Yaş Altı", "22:00–06:00 perakende alkol satışı, reklam/promosyon, 100 m mesafe ve 18 yaş altı satış yasağı.", f"4250 m. 6–7<br/>{p_4250_gec} / TCK 194"),
+            ("Yem Fabrikası Onay & Ek-1", "Yem fabrikaları Onay Belgesi (41/1-b), HACCP (41/1-a) ve Ek-1 Ziraat Müh./Vet. Hekim bulundurur.", f"41/1-b / 40/1-ı<br/>{p_41b_ur} / {p_40i}"),
+            ("Yem Bayisi Kayıt & Etiket", "Yem bayileri Kayıt Belgesi alır; karma yem çuvallarında onay no, üretim/SKT, protein/kül beyanı şart.", f"41/1-c / 40/1-k<br/>{p_41c_per} / {p_40k_et}"),
+            ("Zararlı Yem & Aflatoksin B1", "Aflatoksin B1, ağır metal, küflü/bozulmuş veya hayvan sağlığına zararlı yem arzı yasaktır.", f"40/1-b / 40/1-d<br/>{p_40b} + İmha"),
+            ("Yemlik GDO (5977 SK)", "Onaysız GDO yem ithali/kullanımı adli suçtur; onaylı yemlik GDO'da etiket/izlenebilirlik şarttır.", f"5977 m. 15<br/>5–12 Yıl / İPC"),
+        ],
+        "<strong>İtiraz Farkı:</strong> 4733 SK tutanaklarında itiraz mercii <strong>15 gün İdare Mahkemesi</strong>; 4250 ve 5996 SK tutanaklarında <strong>15 gün Sulh Ceza Hâkimliği</strong> yazılır.",
+        "Alkol–Tütün–Nargile ve Yem İşletmeleri Denetimi",
+        "TADAB (4733/4250) • YEM HİJYENİ • GDO (5977)",
+        f"{p_4733_bel}+  |  {p_4250_gec}  |  {p_40b}",
+        [
+            f"Alkol/tütün/nargile denetiminde TADAB belgesi (4733 8/5-g: {p_4733_bel}+), 22:00–06:00 yasağı (4250: {p_4250_gec}) ve 18 yaş altı (TCK 194) kontrol edilir.",
+            f"Yem fabrikalarında Onay (41/1-b: {p_41b_ur}), Ek-1 personel (40/1-ı: {p_40i}), zararlı yem/Aflatoksin B1 (40/1-b: {p_40b}) denetlenir.",
+            "Onaysız GDO yem tespitinde 5977 m. 15 uyarınca el koyma/imha ve Cumhuriyet Savcılığına suç duyurusu yapılır."
+        ]
+    ))
+
+    # =========================================================================
+    # SAHA HIZLI BAŞVURU ÇİZELGELERİ & A–Z FİHRİST (SAYFA 30–35)
+    # =========================================================================
+
+    # SAYFA 30: ÇİZELGE A — KRİTİK SAHA SICAKLIK, SÜRE VE KİMYASAL LİMİTLER
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-even">
+          {thumb_tab(30, 5)}
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#115E59"><span class="sec-band-badge">ÇİZELGE A</span><div class="sec-band-title">KRİTİK SAHA LİMİTLERİ & SICAKLIKLAR</div></div>
+
+          <table class="chk-tbl">
+            <thead><tr><th style="width:36%">Konu / Parametre</th><th style="width:36%">Yasal Limit / Kural</th><th style="width:28%">Dayanak / İhlal</th></tr></thead>
+            <tbody>
+              <tr><td><b>Dondurulmuş Gıdalar</b></td><td>≤ -18°C (çözdürülen tekrar donmaz)</td><td>Hijyen Yön. • 41/1-a</td></tr>
+              <tr><td><b>Taze Balık / Su Ürünleri</b></td><td>0°C ile +2°C (buz içinde muhafaza)</td><td>Özel Hijyen • 41/1-a</td></tr>
+              <tr><td><b>Kıyma / Sakatat</b></td><td>Kıyma ≤ +2°C • Sakatat ≤ +3°C</td><td>Özel Hijyen • 41/1-a</td></tr>
+              <tr><td><b>Kanatlı Eti / Süt / Şarküteri</b></td><td>≤ +4°C (Çiğ süt günlük alımda ≤ +6°C)</td><td>Özel Hijyen • 41/1-a</td></tr>
+              <tr><td><b>Kırmızı Et (Karkas/Parça)</b></td><td>≤ +7°C</td><td>Özel Hijyen • 41/1-a</td></tr>
+              <tr><td><b>Sıcak Yemek Servisi</b></td><td>≥ +63°C (pişirme merkezi ≥ +75°C)</td><td>Gıda Hijyeni • 41/1-a</td></tr>
+              <tr><td><b>Kızartma Yağı Polar Madde</b></td><td>≤ %25 Polar Madde • Asit ≤ 2,5</td><td>Kızartma Yön. • 41/1-a</td></tr>
+              <tr><td><b>Yemek Şahit Numunesi</b></td><td>250 g / en az 72 saat (≤ +4°C)</td><td>Toplu Tük. • 41/1-a</td></tr>
+              <tr><td><b>A Sınıfı Yumurta Raf Ömrü</b></td><td>En geç 28 gün + 0–3 yetiştirme damgası</td><td>Tebliğ 2014/55 • 40/1-j</td></tr>
+              <tr><td><b>Ekmek Tuz Üst Sınırı</b></td><td>Kuru maddede ≤ %1,5</td><td>Tebliğ 2012/2 • 40/1-j</td></tr>
+              <tr><td><b>Enerji İçeceği Kafein / Yaş</b></td><td>≤ 150 mg/L • 18 yaş altına yasak</td><td>Tebliğ 2017/4 • 40/1-j</td></tr>
+              <tr><td><b>Alkol Gece Satışı / Mesafe</b></td><td>22:00–06:00 yasak • Okul/Camii 100 m</td><td>4250 m. 6 • m. 7</td></tr>
+              <tr><td><b>Alo 174 / Analiz İtirazı</b></td><td>İhbar ≤ 15 gün • Şahit itiraz 7 gün</td><td>Resmi Kont. Yön.</td></tr>
+            </tbody>
+          </table>
+          <div class="page-foot">Çizelge A — 30 —</div>
+        </section>
+        """,
+        "pill_text": "ÇİZELGE A • SAHA LİMİTLERİ",
+        "pill_rgb": (17, 94, 89),
+        "slide_title": "Çizelge A — Kritik Saha Sıcaklık ve Limitler",
+        "hl_label": "SOĞUK ZİNCİR • POLAR • ŞAHİT • SÜRELER",
+        "hl_val": "-18°C  |  +4°C  |  ≥ +63°C  |  %25 Polar",
+        "bullets": [
+            "Soğuk Zincir: Donmuş ≤ -18°C • Balık 0/+2°C • Kıyma ≤ +2°C • Kanatlı/Süt/Şarküteri ≤ +4°C • Kırmızı Et ≤ +7°C • Sıcak Servis ≥ +63°C.",
+            "Kimyasal/Fiziksel: Kızartma yağı ≤ %25 polar • Ekmek tuzu ≤ %1,5 • Enerji içeceği ≤ 150 mg/L kafein • Yumurta ≤ 28 gün.",
+            "Süreler: Yemek şahit numunesi 72 saat • Analiz itirazı 7 gün • Alo 174 ihbar sonuçlandırma 15 gün • Alkol yasağı 22:00–06:00."
+        ]
+    })
+
+    # SAYFA 31: ÇİZELGE B — ONAYA TABİ / KAYDA TABİ İŞLETMELER & EK-1 ZORUNLU PERSONEL
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
-          {thumb_tab(19, 5)}
+          {thumb_tab(31, 5)}
           <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
-          {section_band(5, "FİHRİST")}
-          <table class="az-tbl">
-            <thead><tr><th>Konu / İhlal</th><th style="width:7%;text-align:center">S</th><th style="width:16%">Ceza</th><th style="width:22%">Yön. / Mercii</th><th style="width:14%">Dayanak</th></tr></thead>
-            <tbody>{az_html}</tbody>
-          </table>
-          <div class="p-tekerrur" style="margin-top:1mm;">KAYSİS: <strong>kms.kaysis.gov.tr/Home/Kurum/24308110</strong></div>
-          <div class="page-foot">Bölüm 6 — 19 —</div>
+          <div class="sec-band" style="background:#9A3412"><span class="sec-band-badge">ÇİZELGE B</span><div class="sec-band-title">ONAY / KAYIT AYRIMI & EK-1 PERSONEL</div></div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#8B1313">1</span> İŞLETME ONAY BELGESİNE TABİ TESİSLER (41/1-b: {p_41b_ur})</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              • Kesimhaneler, parçalama tesisleri, et/kıyma/hazırlanmış et/et ürünleri işleme tesisleri.<br/>
+              • Çiğ süt toplama merkezleri, mandıralar, süt ve süt ürünleri işleme tesisleri.<br/>
+              • Su ürünleri işleme/paketleme/arındırma tesisleri, yumurta paketleme/işleme tesisleri.<br/>
+              • Hayvansal gıda depolayan bağımsız soğuk hava depoları, jelatin/kolajen ve <strong>yem fabrikaları</strong>.
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#0B4F71">2</span> İŞLETME KAYIT BELGESİNE TABİ İŞLETMELER (41/1-c: {p_41c_per} / {p_41c_ur})</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              • Market, bakkal, kasap, manav, balıkçı, şarküteri, büfe, aktar, yem bayii, e-ticaret.<br/>
+              • Lokanta, restoran, otel mutfağı, kafe, pastane, fırın, okul kantini, yemekhane.<br/>
+              • Bitkisel gıda üretim/paketleme tesisleri (un, yağ, bal, salça, şekerleme, içecek, baharat) ve bitkisel depolar.
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#0A2E52">3</span> KANUN EK-1 ZORUNLU TEKNİK PERSONEL (40/1-ı: {p_40i})</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              • <strong>Kapasiteden Bağımsız Zorunlu:</strong> Kesimhane, et/süt/su ürünleri işleme, yemek fabrikası, hazır yemek, takviye edici gıda, bebek maması, yem fabrikası.<br/>
+              • <strong>30 HP Üzeri veya 10+ Çalışanlı:</strong> Un, ekmek/unlu mamul, sıvı yağ, bal/şekerleme, içecek, alkollü içki, meyve-sebze işleme tesisleri.<br/>
+              • <strong>Meslek Grupları:</strong> İşin nev'ine göre Gıda / Ziraat / Su Ürünleri / Kimya Mühendisi, Veteriner Hekim, Kimyager.
+            </div>
+          </div>
+          <div class="page-foot">Çizelge B — 31 —</div>
         </section>
         """,
-        "pill_text": "BÖLÜM 6 • FİHRİST",
-        "pill_rgb": (17, 94, 89),
-        "slide_title": "Fihrist",
-        "hl_label": "KAYSİS: 24308110",
-        "hl_val": "32 KONU  |  5 KANUN  |  20 SAYFA",
+        "pill_text": "ÇİZELGE B • ONAY & EK-1",
+        "pill_rgb": (154, 52, 18),
+        "slide_title": "Çizelge B — Onay/Kayıt Ayrımı ve Ek-1 Personel",
+        "hl_label": "5996 m. 30/1 & KANUN EK-1",
+        "hl_val": f"Onay: {p_41b_ur}  |  Kayıt: {p_41c_per}/{p_41c_ur}  |  Ek-1: {p_40i}",
         "bullets": [
-            "5996, 4733, 4250, 5977 ve 5262 sayılı kanunların tamamı tek fihristte toplanmıştır.",
-            "Konu, sayfa numarası, ceza bendi, dayanak yönetmelik/itiraz mercii ve kanun maddesi eşleştirmesi.",
+            f"Onay (41/1-b: {p_41b_ur} + Durdurma): Kesimhane, et/süt/su ürünleri/yumurta işleme, hayvansal soğuk depo ve yem fabrikaları.",
+            f"Kayıt (41/1-c: {p_41c_per}/{p_41c_ur}): Market, kasap, fırın, lokanta, otel, kantin, aktar, yem bayii ve bitkisel üretim yerleri.",
+            f"Ek-1 Personel (40/1-ı: {p_40i}): Et/süt/su ürünleri/yemek/yem tesislerinde her zaman; diğer üretimlerde ≥ 30 HP veya ≥ 10 çalışanda zorunlu."
+        ]
+    })
+
+    # SAYFA 32: ÇİZELGE C — İHLALE GÖRE ZORUNLU TUTANAK VE EKLER KONTROL MATRİSİ
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-even">
+          {thumb_tab(32, 5)}
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#0A2E52"><span class="sec-band-badge">ÇİZELGE C</span><div class="sec-band-title">İHLALE GÖRE TUTANAK & EKLER MATRİSİ</div></div>
+
+          <table class="chk-tbl">
+            <thead><tr><th style="width:28%">İhlal Türü</th><th style="width:36%">Zorunlu Tutanak / Karar</th><th style="width:36%">Dosya Ekleri & İşlem</th></tr></thead>
+            <tbody>
+              <tr><td><b>Sağlığa Zararlı (40/1-a)</b></td><td>Numune + El Koyma + İmha + Savcılık</td><td>Analiz raporu, toplatma, mühür, C. Savcılığı</td></tr>
+              <tr><td><b>Taklit / Tağşiş (40/1-l)</b></td><td>Numune + El Koyma + Mülk. Kamuya + İPC</td><td>Analiz + Vergi dairesi ciro yazısı + İfşa</td></tr>
+              <tr><td><b>Hijyen / HACCP (41/1-a)</b></td><td>Resmi Kontrol + Süre Verme / İPC</td><td>Fotoğraf; ağır ihlalde Mühürleme Tutanağı</td></tr>
+              <tr><td><b>Onaysız Çalışma (41/1-b)</b></td><td>Faaliyet Durdurma + El Koyma + İPC</td><td>Mühür no, fotoğraf, Mülk. Kamuya Geçirme</td></tr>
+              <tr><td><b>Kayıtsız / Karekod (41/1-c,e)</b></td><td>Resmi Kontrol Raporu + İPC Kararı</td><td>Vergi levhası/kimlik, 7201 Tebligat</td></tr>
+              <tr><td><b>STT / Bozulmuş (41/1-d)</b></td><td>El Koyma + Yediemin/İmha + İPC</td><td>Ürün/parti/lot/STT listesi + Mülk. Kamuya</td></tr>
+              <tr><td><b>Kontrol Engelleme (41/1-ç)</b></td><td>Engelleme Tutanağı + Kolluk + İPC</td><td>En az 2 görevli + Kolluk imzası (+ Savcılık)</td></tr>
+              <tr><td><b>Sahtecilik (42/1)</b></td><td>İşlem Durdurma + Savcılık Suç Duyurusu</td><td>Sahte evrak/rapor aslı/sureti + Belge iptali</td></tr>
+              <tr><td><b>Alkol / Tütün (4733 SK)</b></td><td>Tespit + El Koyma + İPC (İdare Mah.)</td><td>Kolluk tutanağı + Mülk. Kamuya + TADAB</td></tr>
+              <tr><td><b>Alkol Gece / 18 Yaş (4250)</b></td><td>Tespit + İPC (Sulh Ceza) + Savcılık</td><td>Saatli tutanak/fiş; 18 yaş altında TCK m. 194</td></tr>
+              <tr><td><b>GDO (5977) / Organik (5262)</b></td><td>Numune + El Koyma + Savcılık / İPC</td><td>Analiz/sertifika yokluğu + Toplatma/İmha</td></tr>
+            </tbody>
+          </table>
+          <div class="page-foot">Çizelge C — 32 —</div>
+        </section>
+        """,
+        "pill_text": "ÇİZELGE C • TUTANAK MATRİSİ",
+        "pill_rgb": (10, 46, 82),
+        "slide_title": "Çizelge C — İhlale Göre Zorunlu Tutanak ve Ekler",
+        "hl_label": "EKSİKSİZ DOSYA VE HUKUKİ GEÇERLİLİK",
+        "hl_val": "TUTANAK + EK + TEBLİGAT (7201 SK)",
+        "bullets": [
+            "Taklit/tağşiş (40/1-l) dosyasında mutlaka analiz raporu + vergi dairesi gayri safi gelir yazısı + el koyma/mülkiyet kararı bulunur.",
+            "STT geçmiş/bozulmuş ürün (41/1-d) ve onaysız çalışmada (41/1-b) parti/lot/miktar listesi + yediemin/imha tutanağı zorunludur.",
+            "4733 SK kararlarında itiraz mercii İdare Mahkemesi; 5996, 4250 ve 5262 SK kararlarında Sulh Ceza Hâkimliği olarak yazılır."
+        ]
+    })
+
+    # SAYFA 33–34: A–Z FİHRİST (2 SAYFAYA FERAH BÖLÜNMÜŞ — 40 KONU)
+    az_all = [
+        ("18 Yaş Altı Alkol / Tütün / Nargile", "19", "4250 / 4207", "TCK m. 194", "Savcılık"),
+        ("22:00–06:00 Perakende Alkol Satışı", "19", "4250 m. 7", "Satış Sunum Yön.", "m. 6/5"),
+        ("Acil Durum / Kriz / İhtiyati Tedbir", "10", "40/1-n, o", "Resmi Kont.", "m. 25–26"),
+        ("Aktarlar & Takviye Edici Gıda Denetimi", "27", "40/1-ğ, k", "Takviye Yön.", "m. 28/1"),
+        ("Alkol Reklamı / Promosyonu / 100 m", "19", "4250 m. 7", "Satış Sunum Yön.", "m. 6"),
+        ("Alkol/Tütün Belgesiz Satış (TADAB)", "18", "4733 8/5-g", "İdare Mah.", "m. 8/5-g"),
+        ("Alkol/Tütün İnternet / Posta Satışı", "18", "4733 8/5-k", "İdare Mah.", "m. 8/5-k"),
+        ("Alo 174 Gıda Hattı & İhbar Süreleri", "4", "Usul", "Resmi Kont.", "15 Gün"),
+        ("Bakanlık Yasakları / Kısıtlamaları", "9", "40/1-e", "Resmi Kont.", "m. 21/6"),
+        ("Balık / Su Ürünleri Satış & İşleme", "22", "41/1-a,b,d", "Özel Hijyen", "0/+2°C"),
+        ("Bozulmuş / Kokuşmuş / STT Geçmiş Ürün", "16", "41/1-d", "Resmi Kont. m. 33", "m. 31/6"),
+        ("Bulaşan & Pestisit Kalıntı Limit Aşımı", "7", "40/1-d", "Bulaşan/MRL m. 5", "m. 21/5"),
+        ("Coğrafi İşaretli Ürün Denetimi", "20", "6769 / 40/1-k", "6769 SK", "Şartname"),
+        ("E-Ticaret / İnternet Gıda Satışı", "27", "41/1-c, 40/1-ğ", "Kayıt–Onay", "m. 30/1"),
+        ("Etiket–Analiz Uyuşmazlığı", "12", "40/1-k", "TGK Etiket m. 7, 9", "m. 24/4"),
+        ("Evrakta Tahrifat / Sahtecilik", "15", "42/1", "Resmi Kont.", "Savcılık"),
+        ("Fırın, Pastane ve Unlu Mamul Denetimi", "24", "40/1-j, 41/1-a", "Ekmek Teb.", "2012/2"),
+        ("GDO İzinsiz İthalat / Üretim / Etiket", "20", "5977 m. 15", "GDO Yön.", "5–12 Yıl"),
+        ("Geri Çekme / Bildirim / İşbirliği", "10", "40/1-f,g,h", "Resmi Kont.", "m. 22/2–5"),
+        ("Gıda İmalathaneleri (Yağ/Bal/Tatlı/Bah.)", "23", "40/1-l, j, a", "TGK Tebliğ.", "Saha 3"),
+        ("Gıda ile Temas Eden Madde/Malzeme", "7", "40/1-c", "TGK Temas m. 5", "m. 21/3"),
+        ("Gıda İşletmesi Karekod Bulundurmama", "16", "41/1-e", "Resmi Kont.", "m. 31/6"),
+        ("HACCP Sistemini Kurmama / Uygulamama", "13", "41/1-a", "Gıda Hijyeni m. 7", "m. 29/3"),
+        ("Hijyen Esaslarına Aykırılık (3 Kademe)", "13", "41/1-a", "Gıda Hijyeni m. 5–6", "m. 29/2"),
+        ("Hızlı Uyarı (RASFF) Tedbir İhlali", "9", "40/1-m", "Resmi Kont.", "m. 25/2"),
+        ("İthalat / İhracat Kaçak Ürün Toplamama", "10", "41/1-ı", "İthalat Yön.", "m. 34"),
+        ("İzlenebilirlik Kaydı Bulundurmama", "17", "40/1-ğ", "Resmi Kont.", "m. 24/2"),
+        ("Kasap, Et İşleme ve Kesimhane Denetimi", "22", "40/1-j,l, 41/1-b", "Et Teb. 2019/1", "Saha 2"),
+        ("Kayıt Belgesi Olmadan Çalışma", "14", "41/1-c", "Kayıt–Onay m. 5, 6", "m. 30/1"),
+        ("Lokanta, Otel, Kafe & Yemek Fabrikaları", "25", "41/1-a, 40/1-ı", "72 Saat Şahit", "Saha 5"),
+        ("Market, Bakkal, Manav, Pazar & Yumurta", "26", "41/1-d,e, 40/1-j", "Yumurta 2014/55", "Saha 6"),
+        ("Nargile Belgesiz Sunum / Açık Tütün", "18", "4733 8/5-ı", "İdare Mah.", "m. 8/5-ı"),
+        ("Numune Alma, Şahit Numune & 7 Gün İtiraz", "4", "Usul", "Resmi Kont. m. 19–28", "m. 31/3"),
+        ("Okul Kantinleri & Yemekhane Denetimi", "27", "41/1-a,c,d,e", "Kantin Hij. Yön.", "Saha 7"),
+        ("Onay Belgesi Olmadan Çalışma", "14", "41/1-b", "Kayıt–Onay m. 5, 7", "m. 30/1"),
+        ("Organik Sertifikasız Satış / Etiket", "20", "5262 m. 12", "Organik Tarım Yön.", "m. 12"),
+        ("Resmi Kontrol Formları & Tutanak Ekleri", "5", "Formlar", "GGBS / 7201 SK", "Çiz. C: 32"),
+        ("Resmi Kontrolü Engelleme / Direnme", "15", "41/1-ç", "Resmi Kont. m. 5", "m. 31/3"),
+        ("Sağlığı Tehlikeye Sokan Gıda (Adli)", "6", "40/1-a", "Mikrobiyoloji m. 5", "m. 21/1"),
+        ("Soğuk Hava Depoları & Gıda Nakil Araçları", "28", "41/1-a, b", "Termograf", "Saha 8"),
+        ("Süt & Süt Ürünleri / Mandıralar Denetimi", "21", "41/1-b, 40/1-l", "Peynir 2015/6", "Saha 1"),
+        ("Taklit veya Tağşiş (%1 Ciro)", "11", "40/1-l", "Taklit Yön. m. 5–7", "m. 24/3"),
+        ("Türk Gıda Kodeksine Aykırı Ürün", "9", "40/1-j", "TGK Katkı m. 5", "m. 23/1"),
+        ("Yanıltıcı Tanıtım / Sağlık Beyanı", "12", "40/1-k", "Beslenme m. 5", "m. 24/4"),
+        ("Yem Fabrikaları, Bayiler & Zararlı Yem", "6 / 29", "40/1-b, 41/1-b", "Yem Hijyeni Yön.", "m. 21/2"),
+        ("Zorunlu Teknik Personel (Ek-1)", "8 / 31", "40/1-ı", "Kayıt–Onay Ek-1", "m. 22/7"),
+    ]
+    az_p1 = az_all[:23]
+    az_p2 = az_all[23:]
+
+    def render_az(rows):
+        return "".join(
+            f'<tr><td>{k}</td><td class="c-s"><b>{s}</b></td><td class="c-m">{m}</td><td>{y}</td><td>{t}</td></tr>'
+            for k, s, m, y, t in rows
+        )
+
+    # SAYFA 33: FİHRİST (1 / 2)
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-odd">
+          {thumb_tab(33, 5)}
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          {section_band(5, "FİHRİST (1 / 2 — A–H)")}
+          <table class="az-tbl">
+            <thead><tr><th>Konu / İhlal / Sektör</th><th style="width:9%;text-align:center">S</th><th style="width:17%">Ceza</th><th style="width:21%">Yön. / Mercii</th><th style="width:14%">Dayanak</th></tr></thead>
+            <tbody>{render_az(az_p1)}</tbody>
+          </table>
+          <div class="page-foot">Fihrist — 33 —</div>
+        </section>
+        """,
+        "pill_text": "FİHRİST • 1 / 2",
+        "pill_rgb": (17, 94, 89),
+        "slide_title": "A–Z Fihrist (1 / 2)",
+        "hl_label": "KAYSİS: 24308110",
+        "hl_val": "46 KONU  |  6 KANUN  |  36 SAYFA",
+        "bullets": [
+            "A'dan H'ye tüm kanun, yönetmelik, tebliğ, sektör denetimi ve usul başlıkları.",
+            "Her satırda sayfa numarası, ceza bendi, dayanak yönetmelik veya itiraz mercii yer alır.",
             "Resmi arşiv: kms.kaysis.gov.tr/Home/Kurum/24308110"
         ]
     })
 
-    # SAYFA 20: ARKA KAPAK (HAZIRLAYAN VE DERLEYEN: Bahadır ŞENOĞLU)
+    # SAYFA 34: FİHRİST (2 / 2)
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-even">
+          {thumb_tab(34, 5)}
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          {section_band(5, "FİHRİST (2 / 2 — İ–Z)")}
+          <table class="az-tbl">
+            <thead><tr><th>Konu / İhlal / Sektör</th><th style="width:9%;text-align:center">S</th><th style="width:17%">Ceza</th><th style="width:21%">Yön. / Mercii</th><th style="width:14%">Dayanak</th></tr></thead>
+            <tbody>{render_az(az_p2)}</tbody>
+          </table>
+          <div class="p-tekerrur" style="margin-top:1mm;">KAYSİS: <strong>kms.kaysis.gov.tr/Home/Kurum/24308110</strong></div>
+          <div class="page-foot">Fihrist — 34 —</div>
+        </section>
+        """,
+        "pill_text": "FİHRİST • 2 / 2",
+        "pill_rgb": (17, 94, 89),
+        "slide_title": "A–Z Fihrist (2 / 2)",
+        "hl_label": "KAYSİS: 24308110 • GKGM • TADAB",
+        "hl_val": "TAM KAPSAMLI SAHA REHBERİ",
+        "bullets": [
+            "İ'den Z'ye kalan tüm sektör, ceza, çizelge ve tutanak başlıklarının sayfa eşleştirmesi.",
+            "Tüm güncel yönetmelik ve talimatlar GYSYS KAYSİS ekranında yer alır.",
+            "Resmi arşiv: kms.kaysis.gov.tr/Home/Kurum/24308110"
+        ]
+    })
+
+    # SAYFA 35: ÇİZELGE D — 2026 YILI TÜM İPC TUTARLARI TEK BAKIŞTA ÖZET CETVELİ
+    ozet_rows = [
+        ("Sağlığa Zararlı Gıda (40/1-a)", "1–5 Yıl Hapis", "Adli + İmha"),
+        ("Zararlı Yem / Temas / Kalıntı (40/1-b,c,d)", p_40b, "El Koyma"),
+        ("Bakanlık Yasağı / Geri Çekme / RASFF (40/1-e,f,g,m,n,o)", p_40e, "Toplatma"),
+        ("Risk İşbirliği Yapmama (40/1-h) & Ek-1 Personel (40/1-ı)", p_40i, "3 Yıl 2×"),
+        ("İzlenebilirlik (40/1-ğ) & Şekli Etiket (40/1-d)", p_40g_izl, "3 Yıl 2×"),
+        ("Onaysız Takviye Edici Gıda (40/1-ğ)", p_40g_onay, "El Koyma"),
+        ("Türk Gıda Kodeksi (40/1-j) & Etiket–Analiz (40/1-k)", p_40j, "El Koyma"),
+        ("Yanıltıcı Tanıtım / Sağlık Beyanı (40/1-k)", p_40k_tan, "3 Yıl 2×"),
+        ("Taklit ve Tağşiş — %1 Ciro (40/1-l)", f"{p_40l_pr_alt} / {p_40l_ur_alt}+", f"Üst: {p_40l_ust}"),
+        ("Hijyen: Birincil / Perakende / Üretim (41/1-a)", f"{p_41a_bir} / {p_41a_per} / {p_41a_ur}", "Ağırda Durd."),
+        ("HACCP Kurmama / Uygulamama (41/1-a)", p_41a_haccp, "3 Yıl 2×"),
+        ("Onaysız Çalışma: Depo / Üretim (41/1-b)", f"{p_41b_dep} / {p_41b_ur}", "Durdurma + EK"),
+        ("Kayıtsız Çalışma: Perakende / Üretim (41/1-c)", f"{p_41c_per} / {p_41c_ur}", "3 Yıl 2×"),
+        ("Kontrolü Engelleme (41/1-ç) & İthalat Kaçak (41/1-ı)", p_41c_eng, "Kolluk / İmha"),
+        ("Bozulmuş / STT Geçmiş (41/1-d) & Karekod (41/1-e)", p_41d_stt, "El Koyma (STT)"),
+        ("Evrakta Sahtecilik (42/1) & İzinsiz GDO (5977)", "Savcılık / 5–12 Yıl", "İşlem Durd."),
+        ("Alkol/Tütün Belgesiz & Nargile (4733 8/5-g,ı)", f"{p_4733_bel}+", "İdare Mah."),
+        ("Alkol/Tütün İnternet Satışı (4733 8/5-k)", f"{p_4733_int}+", "İdare Mah."),
+        ("Alkol 22:00–06:00 (4250) & Reklam (4250)", f"{p_4250_gec} / {p_4250_rek}+", "Sulh Ceza"),
+        ("Sertifikasız 'Organik' Satış (5262 m. 12)", p_5262_org, "Toplatma"),
+    ]
+    ozet_html = "".join(
+        f'<tr><td>{k}</td><td class="c-m">{t}</td><td>{n}</td></tr>'
+        for k, t, n in ozet_rows
+    )
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-odd">
+          {thumb_tab(35, 5)}
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#8B1313"><span class="sec-band-badge">ÇİZELGE D</span><div class="sec-band-title">{year} TÜM İPC TUTARLARI ÖZET CETVELİ</div></div>
+          <table class="az-tbl">
+            <thead><tr><th>İhlal / Madde</th><th style="width:33%">{year} Tutar</th><th style="width:20%">Not / Mercii</th></tr></thead>
+            <tbody>{ozet_html}</tbody>
+          </table>
+          <div class="page-foot">Çizelge D — 35 —</div>
+        </section>
+        """,
+        "pill_text": f"ÇİZELGE D • {year} İPC ÖZETİ",
+        "pill_rgb": (139, 19, 19),
+        "slide_title": f"Çizelge D — {year} Yılı Tüm İPC Tutarları Özeti",
+        "hl_label": f"{year} YDO (%25,49) GÜNCEL TARİFE",
+        "hl_val": "TEK SAYFADA TÜM İPC TUTARLARI",
+        "bullets": [
+            "5996, 4733, 4250, 5977 ve 5262 sayılı kanunların tamamının 2026 yılı tutarları tek çizelgede.",
+            "30 günde peşin ödemede %25 indirim • 3 yıl içinde tekrarda 2× artış.",
+            "YDO güncellendiğinde bu tablo dahil tüm kitapçık ve sunum tek tıkla otomatik yenilenir."
+        ]
+    })
+
+    # =========================================================================
+    # ŞUBE İŞLEMLERİ & YENİ PERSONEL REHBERİ (SAYFA 36–39)
+    # =========================================================================
+
+    # SAYFA 36: İŞLETME KAYIT BELGESİ İŞLEMLERİ
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-even">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#0F766E"><span class="sec-band-badge">İŞLEM 1</span><div class="sec-band-title">İŞLETME KAYIT BELGESİ İŞLEMLERİ</div></div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#0F766E">1</span> KİMLER ALIR? (Kayıt–Onay Yön. m. 5, 6)</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              Onay kapsamı dışındaki tüm <strong>market, bakkal, kasap, manav, fırın, pastane, lokanta, restoran, kafe, kantin, yemekhane, aktar, yem bayii, e-ticaret</strong> ve <strong>bitkisel gıda üretim/paketleme</strong> yerleri faaliyete geçmeden önce İl/İlçe Müdürlüğünden İşletme Kayıt Belgesi alır (Kayıtsız: 41/1-c).
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#0A2E52">2</span> BAŞVURUDA GEREKLİ BELGELER</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              • <strong>Başvuru Dilekçesi & Beyanname</strong> (Gıda/Yem İşletmesi Kayıt Başvuru Formu).<br/>
+              • <strong>Kapasite Raporu / Ekspertiz Raporu</strong> (Üretim işletmeleri için — 30 HP / 10+ çalışan kontrolü).<br/>
+              • <strong>Ek-1 Teknik Personel Sözleşmesi</strong> (30 HP üzeri veya 10+ çalışanlı üretim yerlerinde).<br/>
+              • <strong>Döner Sermaye Ücret Makbuzu</strong> (İl Müdürlüğü Döner Sermaye Birim Fiyat Listesine göre).
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#9A3412">3</span> SÜREÇ, ÜCRET VE DENETİM</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              Evraklar tamamsa başvuru GGBS'ye işlenir, <strong>İşletme Kayıt Belgesi (TR-57-K-...)</strong> düzenlenir. Ücretler Bakanlık Döner Sermaye İşletmesi yıllık birim fiyat tarifesine göre (faaliyet türü/kapasiteye göre) alınır. Belge sonrası en geç <strong>3 ay içinde</strong> ilk resmi kontrol yapılır; unvan/adres/faaliyet değişikliğinde belge yenilenir.
+            </div>
+          </div>
+          <div class="page-foot">Şube İşlemleri — 36 —</div>
+        </section>
+        """,
+        "pill_text": "ŞUBE İŞLEMLERİ • KAYIT",
+        "pill_rgb": (15, 118, 110),
+        "slide_title": "İşletme Kayıt Belgesi İşlemleri",
+        "hl_label": "KAYIT–ONAY YÖN. m. 5, 6 • GGBS",
+        "hl_val": "TR-57-K-...  |  DÖNER SERMAYE  |  3 AY KONTROL",
+        "bullets": [
+            "Market, kasap, fırın, lokanta, kafe, kantin, aktar, yem bayii ve bitkisel üretim yerleri Kayıt Belgesi alır.",
+            "Gerekli belgeler: Dilekçe/Beyanname, Döner Sermaye Makbuzu, üretimde Kapasite Raporu ve şartı varsa Ek-1 sözleşme.",
+            "Belge GGBS'den düzenlenir; ücret Bakanlık Döner Sermaye birim fiyat listesinden alınır, 3 ay içinde ilk denetim yapılır."
+        ]
+    })
+
+    # SAYFA 37: İŞLETME ONAY / ŞARTLI ONAY BELGESİ & EK-1 PERSONEL İŞLEMLERİ
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-odd">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#8B1313"><span class="sec-band-badge">İŞLEM 2</span><div class="sec-band-title">İŞLETME ONAY & EK-1 PERSONEL İŞLEMLERİ</div></div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#8B1313">1</span> KİMLER ALIR? (Kayıt–Onay Yön. m. 5, 7)</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              <strong>Kesimhaneler, parçalama tesisleri, et/süt/su ürünleri/yumurta işleme tesisleri, hayvansal soğuk hava depoları</strong> ve <strong>yem fabrikaları</strong> Onay Belgesi almadan çalışamaz (Onaysız: 41/1-b: {p_41b_ur} + Faaliyet Durdurma).
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#0A2E52">2</span> GEREKLİ TEKNİK DOSYA & ŞARTLI ONAY SÜRECİ</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              • <strong>Teknik Dosya:</strong> Dilekçe, beyanname, iş akış şeması, tesis yerleşim krokisi, HACCP planı, su analiz raporu, kapasite raporu, <strong>Ek-1 Teknik Personel Sözleşmesi</strong> ve <strong>Döner Sermaye Makbuzu</strong>.<br/>
+              • <strong>Yerinde İnceleme:</strong> Alt yapı uygunsa önce <strong>3 aylık Şartlı Onay (TR-57-...)</strong> verilir (gerekirse +3 ay uzatılır).<br/>
+              • <strong>Kesin Onay:</strong> 3 ay içinde HACCP ve üretim şartları yerinde doğrulanınca Kesin Onay Belgesi düzenlenir.
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#064E3B">3</span> EK-1 ZORUNLU PERSONEL TESCİLİ</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              Çalıştırılacak mühendis/veteriner hekimin diploma sureti, SGK işe giriş bildirgesi ve noter/oda onaylı sözleşmesi dosyaya eklenip GGBS'ye işlenir. Personel ayrılırsa işletme <strong>30 gün içinde</strong> yenisini bildirmek zorundadır (40/1-ı: {p_40i}).
+            </div>
+          </div>
+          <div class="page-foot">Şube İşlemleri — 37 —</div>
+        </section>
+        """,
+        "pill_text": "ŞUBE İŞLEMLERİ • ONAY & EK-1",
+        "pill_rgb": (139, 19, 19),
+        "slide_title": "İşletme Onay Belgesi ve Ek-1 Personel İşlemleri",
+        "hl_label": "KAYIT–ONAY YÖN. m. 5, 7 • 3+3 AY ŞARTLI ONAY",
+        "hl_val": f"TR-57-...  |  Onaysız: {p_41b_ur} + Durd.",
+        "bullets": [
+            "Kesimhane, et/süt/su ürünleri/yumurta işleme, hayvansal soğuk depo ve yem fabrikaları Onay Belgesine tabidir.",
+            "Teknik dosya + HACCP + Ek-1 personel + Döner Sermaye makbuzu sonrası yerinde incelemeyle 3 ay Şartlı Onay verilir.",
+            f"Ek-1 teknik personel ayrılışında 30 gün içinde yeni personel GGBS'ye işlenmelidir (40/1-ı: {p_40i})."
+        ]
+    })
+
+    # SAYFA 38: İTHALAT, İHRACAT, TAKVİYE GIDA, TADAB & YEM İŞLEMLERİ
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-even">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#0A2E52"><span class="sec-band-badge">İŞLEM 3</span><div class="sec-band-title">İTHALAT, TAKVİYE, TADAB & YEM İŞLEMLERİ</div></div>
+
+          <table class="chk-tbl">
+            <thead><tr><th style="width:28%">İşlem Türü</th><th style="width:48%">Yapılacak İşlem & Gerekli Belgeler</th><th style="width:24%">Ücret / Sistem</th></tr></thead>
+            <tbody>
+              <tr><td><b>İthalat / İhracat</b><br/>(Sağlık Sertifikası)</td><td>GGBS ön bildirim, gümrük beyannamesi, analiz raporu ve Bitki/Hayvan Sağlık Sertifikası düzenlenmesi.</td><td>Döner Sermaye<br/>GGBS İthalat/İhr.</td></tr>
+              <tr><td><b>Takviye Edici Gıda</b><br/>(Onay Başvurusu)</td><td>Bileşen listesi, etken madde dozajı, Türkçe etiket örneği ve analiz raporu ile onay numarası verilmesi.</td><td>Döner Sermaye<br/>GGBS Takviye</td></tr>
+              <tr><td><b>Alkol / Tütün / Nargile</b><br/>(TADAB İşlemleri)</td><td>Satış Belgesi / Nargile Sunum Belgesi başvurusu, okul/ibadethane 100 m mesafe tespiti ve süre uzatımı.</td><td>TADAB Tarifesi<br/>İl/İlçe TADAB</td></tr>
+              <tr><td><b>Yem İşletmeleri</b><br/>(Onay / Kayıt / Etiket)</td><td>Yem fabrikası onay, yem bayisi kayıt, karma yem ve yem katkı maddesi etiket/analiz kontrolü.</td><td>Döner Sermaye<br/>GGBS Yem</td></tr>
+              <tr><td><b>Alo 174 / CİMER</b><br/>(Şikâyet Yönetimi)</td><td>İhbarın GGBS'den alınması, gizlilikle yerinde denetim, gerekirse numune ve 15 günde sonuç girişi.</td><td>Ücretsiz<br/>Alo 174 / GGBS</td></tr>
+            </tbody>
+          </table>
+
+          <div class="mini-note"><strong>Döner Sermaye Kuralı:</strong> Tüm belge, sertifika ve analiz ücretleri her yıl Bakanlıkça yayımlanan <em>Döner Sermaye Birim Fiyat Listesi</em> üzerinden İl Müdürlüğü Döner Sermaye Saymanlığına yatırılır; makbuz dosyaya eklenir.</div>
+          <div class="page-foot">Şube İşlemleri — 38 —</div>
+        </section>
+        """,
+        "pill_text": "ŞUBE İŞLEMLERİ • ÖZEL",
+        "pill_rgb": (10, 46, 82),
+        "slide_title": "İthalat, Takviye Gıda, TADAB ve Yem İşlemleri",
+        "hl_label": "GGBS • TADAB • ALO 174 • DÖNER SERMAYE",
+        "hl_val": "5 TEMEL ŞUBE İŞLEM AKIŞI",
+        "bullets": [
+            "İthalat/İhracat ve Takviye Edici Gıda onayları GGBS üzerinden yürütülür; ücretler Döner Sermaye birim fiyatından alınır.",
+            "TADAB işlemlerinde alkol/tütün satış belgesi, nargile sunum belgesi ve 100 m mesafe uygunluğu incelenir.",
+            "Alo 174 ve CİMER ihbarları gizlilikle en geç 15 gün içinde sonuçlandırılıp GGBS'ye işlenir."
+        ]
+    })
+
+    # SAYFA 39: YENİ ATANAN PERSONEL İÇİN GÜNLÜK İŞ AKIŞI & SİSTEMLER
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-odd">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#1E3A8A"><span class="sec-band-badge">YENİ PERSONEL</span><div class="sec-band-title">GÜNLÜK İŞ AKIŞI & SİSTEMLER REHBERİ</div></div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#1E3A8A">1</span> GÖREVE BAŞLAMA & DENETİM ÇANTASI</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              • <strong>Yetkilendirme:</strong> Kontrol Görevlisi Kimlik Kartı ve GGBS kullanıcı yetkisi tanımlanır.<br/>
+              • <strong>Saha Çantası:</strong> Kimlik kartı, kalibreli termometre, kızartma yağı polar cihazı/çubuğu, numune poşeti, mühür/etiket, GGBS/tutanak formları (Resmi Kontrol, Süre, Numune, El Koyma).
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#064E3B">2</span> SAHADA ADIM ADIM DENETİM SIRASI</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              1) İşletmeye girişte <strong>Kontrol Görevlisi Kimliğini</strong> ibraz et.<br/>
+              2) <strong>Kayıt/Onay Belgesi, Karekod</strong> ve varsa <strong>Ek-1 Personel</strong> durumunu kontrol et.<br/>
+              3) Fiziki hijyen, soğuk zincir (+4°C/-18°C), STT/bozulmuş ürün, etiket ve fatura (izlenebilirlik) bak.<br/>
+              4) Uygunsuzluk varsa: Hafifte <strong>Süre Verme</strong>, STT/sağlık riskinde <strong>El Koyma</strong>, şüphede <strong>Numune</strong>, kabahatte <strong>İPC Teklif/Karar</strong> düzenle; tümünü <strong>GGBS</strong>'ye işle.
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#8B1313">3</span> KULLANILAN RESMİ SİSTEMLER</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              • <strong>GGBS:</strong> Gıda Güvenliği Bilgi Sistemi (kayıt/onay, denetim, numune, İPC).<br/>
+              • <strong>KAYSİS (24308110):</strong> Güncel kanun, yönetmelik, tebliğ ve talimatlar.<br/>
+              • <strong>guvenilirgida.tarimorman.gov.tr:</strong> Taklit/tağşiş ifşa ve karekod sorgulama.
+            </div>
+          </div>
+          <div class="page-foot">Yeni Personel — 39 —</div>
+        </section>
+        """,
+        "pill_text": "YENİ PERSONEL • İŞ AKIŞI",
+        "pill_rgb": (30, 58, 138),
+        "slide_title": "Yeni Personel İçin Günlük İş Akışı ve Sistemler",
+        "hl_label": "GGBS • KAYSİS • GÜVENİLİR GIDA • ALO 174",
+        "hl_val": "4 ADIMDA SAHA DENETİM SÜRECİ",
+        "bullets": [
+            "Göreve başlarken Kontrol Görevlisi Kimlik Kartı ve GGBS yetkisi alınır; termometre, mühür, numune poşeti ve tutanaklar hazırlanır.",
+            "Sahada: 1) Kimlik ibrazı, 2) Kayıt/Onay/Karekod/Ek-1, 3) Hijyen/Sıcaklık/STT/Etiket/Fatura, 4) Tutanak + GGBS girişi.",
+            "Tüm güncel mevzuat KAYSİS (24308110) üzerinden, ifşa ve karekod ise guvenilirgida.tarimorman.gov.tr üzerinden takip edilir."
+        ]
+    })
+
+    # SAYFA 40: ARKA KAPAK (HAZIRLAYAN VE DERLEYEN: Bahadır ŞENOĞLU)
     pages.append({
         "is_back": True,
         "html": f"""
@@ -1045,7 +1799,7 @@ def build_pages_and_slides_data(fines, year):
         "hl_label": "HAZIRLAYAN VE DERLEYEN",
         "hl_val": "Bahadır ŞENOĞLU",
         "bullets": [
-            f"Gıda ve Yem Şubesi İdari Para Cezası İşlemleri El Kitabı ({year} — 5996, 4733, 4250, 5977, 5262 SK).",
+            f"Gıda ve Yem Şubesi İdari Para Cezası, Şube İşlemleri ve Saha Denetim El Kitabı ({year} — 40 Sayfa).",
             "YDO güncellendiğinde tüm tutarlar, El Kitabı, Kitapçık ve Sunum tek tıkla yenilenir.",
             "KAYSİS (24308110) • GKGM • TADAB • guvenilirgida.tarimorman.gov.tr"
         ]
@@ -1125,12 +1879,19 @@ def build_pages_and_slides_data(fines, year):
   .ls-code {{ font-size: 5.3pt; font-weight: 900; margin-bottom: 0.3mm; }}
   .ls-txt {{ font-size: 5.15pt; line-height: 1.34; font-weight: 500; color: #0f172a; }}
 
-  .az-tbl {{ width: 100%; border-collapse: collapse; font-size: 4.35pt; }}
-  .az-tbl th {{ background: #115E59; color: #ffffff; padding: 0.65mm 0.8mm; text-align: left; font-weight: 900; }}
-  .az-tbl td {{ padding: 0.42mm 0.8mm; border-bottom: 0.3pt solid #cbd5e1; color: #000000; font-weight: 600; line-height: 1.15; }}
+  .az-tbl {{ width: 100%; border-collapse: collapse; font-size: 4.55pt; }}
+  .az-tbl th {{ background: #115E59; color: #ffffff; padding: 0.7mm 0.85mm; text-align: left; font-weight: 900; }}
+  .az-tbl td {{ padding: 0.52mm 0.85mm; border-bottom: 0.3pt solid #cbd5e1; color: #000000; font-weight: 600; line-height: 1.18; }}
   .az-tbl tr:nth-child(even) {{ background: #f8fafc; }}
   .c-s {{ text-align: center; color: #8B1313; }}
   .c-m {{ font-weight: 900; color: #0A2E52; white-space: nowrap; }}
+
+  .sub-strip {{ font-size: 4.9pt; font-weight: 700; color: #1e293b; background: #f1f5f9; border: 0.5pt solid #cbd5e1; border-radius: 1.2mm; padding: 0.8mm 1.6mm; margin-bottom: 1.5mm; }}
+  .chk-tbl {{ width: 100%; border-collapse: collapse; font-size: 4.75pt; }}
+  .chk-tbl th {{ background: #0f172a; color: #ffffff; padding: 0.8mm 0.9mm; text-align: left; font-weight: 900; }}
+  .chk-tbl td {{ padding: 0.72mm 0.9mm; border-bottom: 0.35pt solid #cbd5e1; color: #0f172a; font-weight: 500; line-height: 1.25; vertical-align: top; }}
+  .chk-tbl tr:nth-child(even) {{ background: #f8fafc; }}
+  .mini-note {{ margin-top: 1.5mm; padding: 1.2mm 1.8mm; background: #fffbeb; border: 0.6pt solid #f59e0b; border-left: 1.4mm solid #b45309; border-radius: 1.2mm; font-size: 4.8pt; line-height: 1.3; color: #0f172a; font-weight: 600; }}
 
   .page-foot {{ position: absolute; bottom: 1.8mm; left: 6mm; right: 6mm; font-size: 5pt; font-weight: 700; color: #0f172a; text-align: center; border-top: 0.45pt solid #94a3b8; padding-top: 0.5mm; }}
 
@@ -1151,6 +1912,18 @@ def build_pages_and_slides_data(fines, year):
 </html>"""
 
     return full_html, pages
+
+
+def build_scaled_single_pdf(single_pdf_path, out_path, page_w, page_h):
+    """Tek sayfalık PDF'i belirtilen hedef boyuta (örn. A6 veya A5 tam sayfa) sıralı olarak ölçekler."""
+    src = fitz.open(single_pdf_path)
+    out = fitz.open()
+    for i in range(len(src)):
+        p = out.new_page(width=page_w, height=page_h)
+        p.show_pdf_page(fitz.Rect(0, 0, page_w, page_h), src, i)
+    out.save(out_path, deflate=True)
+    out.close()
+    src.close()
 
 
 def build_spread_booklet(single_pdf_path, out_path, page_w, page_h):
@@ -1322,6 +2095,19 @@ def build_presentation(a6_pdf_path, pages_meta, out_pptx_path, year):
     shutil.rmtree(tmp_dir, ignore_errors=True)
 
 
+def export_pptx_to_pdf(pptx_path, out_pdf_path):
+    """PowerPoint COM ile .pptx dosyasını birebir 16:9 PDF'e dönüştürür (Ekranda Aç önizlemesi için)."""
+    ps = (
+        f"$ppt = New-Object -ComObject PowerPoint.Application; "
+        f"try {{ "
+        f"$pres = $ppt.Presentations.Open('{os.path.abspath(pptx_path)}', $true, $false, $false); "
+        f"$pres.SaveAs('{os.path.abspath(out_pdf_path)}', 32); "
+        f"$pres.Close(); "
+        f"}} finally {{ $ppt.Quit(); }}"
+    )
+    subprocess.run(["powershell", "-NoProfile", "-Command", ps], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--year", type=int, default=2026)
@@ -1334,15 +2120,20 @@ def main():
     fines = raw.get("TümCezalar", raw) if isinstance(raw, dict) else raw
 
     single_tmp_pdf = os.path.join(DOCS_DIR, "_single_temp.pdf")
-    el_kitabi_pdf = os.path.join(DOCS_DIR, "IPC_El_Kitabi.pdf")      # A5 Yatay -> katlanınca A6
-    kitapcik_pdf = os.path.join(DOCS_DIR, "IPC_Kitapcigi.pdf")       # A4 Yatay -> katlanınca A5
+    el_kitabi_pdf = os.path.join(DOCS_DIR, "IPC_El_Kitabi.pdf")      # A5/2 (A6 dikey 105x148 mm) tek sayfa sıralı
+    kitapcik_pdf = os.path.join(DOCS_DIR, "IPC_Kitapcigi.pdf")       # A5 tam sayfa (148x210 mm) tek sayfa sıralı
     sunum_pptx = os.path.join(DOCS_DIR, "IPC_El_Kitabi_Sunumu.pptx")
+    sunum_pdf = os.path.join(DOCS_DIR, "IPC_El_Kitabi_Sunumu.pdf")
 
     html, pages_meta = build_pages_and_slides_data(fines, year)
     render_html_to_pdf(html, single_tmp_pdf)
-    build_spread_booklet(single_tmp_pdf, el_kitabi_pdf, 595.28, 419.53)  # A5 Yatay (210x148 mm) -> 2xA6
-    build_spread_booklet(single_tmp_pdf, kitapcik_pdf, 841.89, 595.28)   # A4 Yatay (297x210 mm) -> 2xA5
+    build_scaled_single_pdf(single_tmp_pdf, el_kitabi_pdf, 297.64, 419.53)  # A6 (105x148 mm) tek sayfa sirali (36 sayfa)
+    build_spread_booklet(single_tmp_pdf, kitapcik_pdf, 595.28, 419.53)      # A5 Yatay (210x148 mm) 2xA6 tel dikis kitapcik (18 yaprak)
     build_presentation(single_tmp_pdf, pages_meta, sunum_pptx, year)
+    try:
+        export_pptx_to_pdf(sunum_pptx, sunum_pdf)
+    except Exception:
+        pass
     try:
         os.remove(single_tmp_pdf)
     except OSError:

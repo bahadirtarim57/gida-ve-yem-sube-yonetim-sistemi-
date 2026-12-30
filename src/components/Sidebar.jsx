@@ -10,7 +10,7 @@ import { DragDropContext, Droppable, Draggable } from '@hello-pangea/dnd';
 
 
 
-const Sidebar = ({ selectedCity, selectedUnit, currentUser, setCurrentUser, isMobileMenuOpen, setIsMobileMenuOpen }) => {
+const Sidebar = ({ selectedCity, selectedUnitType, selectedUnit, selectedDistrict, canViewAllDocs = true, currentUser, setCurrentUser, isMobileMenuOpen, setIsMobileMenuOpen }) => {
   const { originalAdminUser, stopImpersonating, logout } = useAuth();
   const [isGhostLoginModalOpen, setIsGhostLoginModalOpen] = useState(false);
   const ministryName = getMinistryName();
@@ -136,11 +136,11 @@ const Sidebar = ({ selectedCity, selectedUnit, currentUser, setCurrentUser, isMo
     const savedRoles = JSON.parse(localStorage.getItem('user_roles') || '{}');
     setUserRoles(savedRoles);
 
-    const mData = localStorage.getItem('bsusy_area_permissions') || localStorage.getItem('modulePermissionsData');
+    const mData = localStorage.getItem('gysys_area_permissions');
     if (mData) {
       try { setModulePermissions(JSON.parse(mData)); } catch(e) {}
     }
-    const reloadAreaPerms = () => { const d = localStorage.getItem('bsusy_area_permissions'); if (d) { try { setModulePermissions(JSON.parse(d)); } catch(e) {} } };
+    const reloadAreaPerms = () => { const d = localStorage.getItem('gysys_area_permissions'); if (d) { try { setModulePermissions(JSON.parse(d)); } catch(e) {} } };
     window.addEventListener('permissionsUpdated', reloadAreaPerms);
     window.addEventListener('settingsSynced', reloadAreaPerms);
     if (false) {
@@ -172,18 +172,23 @@ const Sidebar = ({ selectedCity, selectedUnit, currentUser, setCurrentUser, isMo
   const isManager = realRole !== 'Personel';
 
   const hasAccess = (menuId, sectionId) => {
-    if (currentRole === 'Genel Koordinatör') return true;
+    if (currentRole === 'Genel Koordinatör' && !currentUser?.impersonated) return true;
 
-    const pName = currentUser?.originalName || currentUser?.name || currentUser?.adSoyad;
-    const perms = modulePermissions[pName];
-    if (!perms || Object.keys(perms).length === 0) return true;
-    if (perms.tumu) return true;
+    const norm = (s) => String(s || '').replace(/\u00a0/g, ' ').toLocaleLowerCase('tr-TR').replace(/\s+/g, ' ').trim();
+    const pName = norm(currentUser?.originalName || currentUser?.name || currentUser?.adSoyad);
+    const matchedKey = Object.keys(modulePermissions || {}).find((k) => norm(k) === pName);
+    const perms = matchedKey ? modulePermissions[matchedKey] : null;
 
     if (menuId === '/') return true;
+    if (!perms || Object.keys(perms).length === 0) return false;
+    if (perms.tumu) return true;
+
+    if (menuId === '/ipc-kitapcik') return !!perms.kitapcik || !!perms.kitapcik_sunum;
     if (sectionId === 'section-mevzuat') return !!perms.mevzuat;
-    if (sectionId === 'section-ipc') return !!perms.avcilik || !!perms.istatistik;
+    if (menuId === '/raporlar' || menuId === '/arsiv') return !!perms.istatistik;
+    if (sectionId === 'section-ipc') return !!perms.avcilik;
     if (sectionId === 'section-ayarlar') return !!perms.ayarlar;
-    return true;
+    return false;
   };
 
   const handleAdminReset = () => {
@@ -352,7 +357,7 @@ const Sidebar = ({ selectedCity, selectedUnit, currentUser, setCurrentUser, isMo
                                               }}
                                             >
                                               <IconComponent size={18} />
-                                              <span>{item.label}</span>
+                                              <span>{item.id === '/ipc-kitapcik' && !canViewAllDocs ? 'İPC El Kitabı' : item.label}</span>
                                             </NavLink>
                                           </div>
                                         )}
@@ -462,7 +467,13 @@ const Sidebar = ({ selectedCity, selectedUnit, currentUser, setCurrentUser, isMo
         </div>
       </div>
       
-      <GhostLoginModal isOpen={isGhostLoginModalOpen} onClose={() => setIsGhostLoginModalOpen(false)} />
+      <GhostLoginModal
+        isOpen={isGhostLoginModalOpen}
+        onClose={() => setIsGhostLoginModalOpen(false)}
+        selectedUnitType={selectedUnitType}
+        selectedUnit={selectedUnit}
+        selectedDistrict={selectedDistrict}
+      />
     </aside>
   );
 };

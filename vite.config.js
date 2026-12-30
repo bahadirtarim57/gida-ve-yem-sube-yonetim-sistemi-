@@ -45,14 +45,19 @@ const apiPlugin = () => ({
                 res.statusCode = 500;
                 return res.end(JSON.stringify({ success: false, error: stderr || error.message }));
               }
-              try {
-                const parsed = JSON.parse(stdout.trim());
-                res.statusCode = parsed.success ? 200 : 500;
-                res.end(JSON.stringify(parsed));
-              } catch {
-                res.statusCode = 500;
-                res.end(JSON.stringify({ success: false, error: 'Üretim çıktısı okunamadı.' }));
-              }
+              const subeScript = path.resolve('scripts', 'generate_sube_booklets.py');
+              const subeArgs = ['-X', 'utf8', subeScript];
+              if (year) subeArgs.push('--year', String(year));
+              execFile('python', subeArgs, { maxBuffer: 1024 * 1024 * 20 }, () => {
+                try {
+                  const parsed = JSON.parse(stdout.trim());
+                  res.statusCode = parsed.success ? 200 : 500;
+                  res.end(JSON.stringify(parsed));
+                } catch {
+                  res.statusCode = 500;
+                  res.end(JSON.stringify({ success: false, error: 'Üretim çıktısı okunamadı.' }));
+                }
+              });
             });
           } catch (error) {
             res.statusCode = 500;

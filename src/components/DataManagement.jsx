@@ -29,7 +29,7 @@ export default function DataManagement() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `BSUSY_Yedek_${new Date().toISOString().split('T')[0]}.json`;
+      a.download = `GYSYS_Yedek_${new Date().toISOString().split('T')[0]}.json`;
       a.click();
       URL.revokeObjectURL(url);
     } catch (e) {
@@ -48,7 +48,7 @@ export default function DataManagement() {
         XLSX.utils.book_append_sheet(wb, wsCezalar, 'Cezalar');
       }
 
-      const personelRaw = localStorage.getItem('bsusy_personnel_data');
+      const personelRaw = localStorage.getItem('gysys_personnel_data');
       if (personelRaw) {
         const personel = JSON.parse(personelRaw);
         if (Array.isArray(personel) && personel.length > 0) {
@@ -57,7 +57,7 @@ export default function DataManagement() {
         }
       }
 
-      XLSX.writeFile(wb, `BSUSY_Veri_Yedek_${new Date().toISOString().split('T')[0]}.xlsx`);
+      XLSX.writeFile(wb, `GYSYS_Veri_Yedek_${new Date().toISOString().split('T')[0]}.xlsx`);
     } catch (e) {
       alert('Hata: ' + e.message);
     }

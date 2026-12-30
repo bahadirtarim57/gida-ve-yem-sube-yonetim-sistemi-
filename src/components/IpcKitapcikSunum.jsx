@@ -1,12 +1,19 @@
 import React, { useState, useEffect, useMemo } from 'react';
-import { BookOpen, Presentation, Download, ExternalLink, Eye, Printer, RefreshCw } from 'lucide-react';
+import { BookOpen, FileText, Presentation, Download, ExternalLink, Eye, Printer, RefreshCw, Briefcase } from 'lucide-react';
 import { toast } from 'react-hot-toast';
 
-const IpcKitapcikSunum = ({ selectedWorkYear }) => {
+const IpcKitapcikSunum = ({ selectedWorkYear, activeSystemYear, canViewAllDocs = true }) => {
+  const [activeSet, setActiveSet] = useState('ipc'); // 'ipc' | 'sube'
+  const [subeKitapcikFormat, setSubeKitapcikFormat] = useState('A5/2'); // 'A5/2' | 'A6/2'
   const [docMeta, setDocMeta] = useState({ activeYear: 2026, year: 2026, docsYear: 2026, updatedAt: null });
   const [selectedId, setSelectedId] = useState('el-kitabi');
+  const [ipcPptxPdfAvailable, setIpcPptxPdfAvailable] = useState(false);
+  const [subePptxPdfAvailable, setSubePptxPdfAvailable] = useState(false);
   const [isRegenerating, setIsRegenerating] = useState(false);
   const isLocalhost = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+
+  const isArchiveView = Boolean(selectedWorkYear && activeSystemYear && selectedWorkYear !== activeSystemYear);
+  const basePath = isArchiveView ? `/dokumanlar/arsiv/${selectedWorkYear}` : '/dokumanlar';
 
   useEffect(() => {
     fetch(`/dokumanlar/meta.json?t=${Date.now()}`)
@@ -15,56 +22,110 @@ const IpcKitapcikSunum = ({ selectedWorkYear }) => {
         if (data?.year || data?.activeYear) setDocMeta(data);
       })
       .catch(() => {});
-  }, []);
 
-  const versionTag = docMeta.updatedAt ? `?v=${encodeURIComponent(docMeta.updatedAt)}` : `?t=${Date.now()}`;
+    fetch(`${basePath}/IPC_El_Kitabi_Sunumu.pdf`, { method: 'HEAD' })
+      .then((res) => {
+        const ct = res.headers.get('content-type') || '';
+        setIpcPptxPdfAvailable(res.ok && ct.includes('pdf'));
+      })
+      .catch(() => setIpcPptxPdfAvailable(false));
+
+    fetch(`/dokumanlar/Sube_Islemleri_Sunumu.pdf`, { method: 'HEAD' })
+      .then((res) => {
+        const ct = res.headers.get('content-type') || '';
+        setSubePptxPdfAvailable(res.ok && ct.includes('pdf'));
+      })
+      .catch(() => setSubePptxPdfAvailable(false));
+  }, [basePath]);
+
+  const versionTag = docMeta.updatedAt ? `?v=${encodeURIComponent(docMeta.updatedAt)}` : '';
   const activeYear = selectedWorkYear || docMeta.docsYear || docMeta.year || 2026;
 
-  const documents = useMemo(() => [
+  const ipcDocuments = useMemo(() => [
     {
       id: 'el-kitabi',
-      title: `${activeYear} 5996 İPC El Kitabı`,
-      desc: 'A5 yatay kağıda basılıp ortadan katlandığında A6 olan el kitabı (8 yaprak).',
-      iconColor: '#0A2E52',
+      title: `${activeYear} İPC El Kitabı`,
+      iconColor: '#0284c7',
       iconBg: '#e0f2fe',
       icon: BookOpen,
-      previewUrl: `/dokumanlar/IPC_El_Kitabi.pdf${versionTag}`,
-      downloadUrl: `/dokumanlar/IPC_El_Kitabi.pdf${versionTag}`,
-      downloadName: `GYSYS_${activeYear}_5996_IPC_El_Kitabi_A5_to_A6.pdf`,
+      previewUrl: `${basePath}/IPC_El_Kitabi.pdf${versionTag}`,
+      downloadUrl: `${basePath}/IPC_El_Kitabi.pdf${versionTag}`,
+      downloadName: `${activeYear}_IPC_El_Kitabi.pdf`,
     },
     {
       id: 'kitapcik',
-      title: `${activeYear} 5996 İPC Kitapçığı`,
-      desc: 'A4 yatay kağıda basılıp ortadan katlandığında A5 olan kitapçık (8 yaprak).',
-      iconColor: '#064E3B',
+      title: `${activeYear} İPC Kitapçığı`,
+      iconColor: '#059669',
       iconBg: '#d1fae5',
       icon: Printer,
-      previewUrl: `/dokumanlar/IPC_Kitapcigi.pdf${versionTag}`,
-      downloadUrl: `/dokumanlar/IPC_Kitapcigi.pdf${versionTag}`,
-      downloadName: `GYSYS_${activeYear}_5996_IPC_Kitapcigi_A4_to_A5.pdf`,
+      previewUrl: `${basePath}/IPC_Kitapcigi.pdf${versionTag}`,
+      downloadUrl: `${basePath}/IPC_Kitapcigi.pdf${versionTag}`,
+      downloadName: `${activeYear}_IPC_Kitapcigi.pdf`,
     },
     {
       id: 'sunum',
-      title: `${activeYear} 5996 İPC El Kitabı Sunumu`,
-      desc: 'Ceza tutarları, mevzuat özetleri ve El Kitabı sayfalarıyla PowerPoint sunumu.',
-      iconColor: '#9A3412',
+      title: `${activeYear} İPC El Kitabı Sunumu`,
+      iconColor: '#c2410c',
       iconBg: '#ffedd5',
       icon: Presentation,
-      previewUrl: `/dokumanlar/IPC_El_Kitabi.pdf${versionTag}`,
-      downloadUrl: `/dokumanlar/IPC_El_Kitabi_Sunumu.pptx${versionTag}`,
-      downloadName: `GYSYS_${activeYear}_5996_IPC_El_Kitabi_Sunumu.pptx`,
+      previewUrl: `${basePath}/IPC_El_Kitabi_Sunumu.pdf${versionTag}`,
+      downloadUrl: `${basePath}/IPC_El_Kitabi_Sunumu.pptx${versionTag}`,
+      downloadName: `${activeYear}_IPC_El_Kitabi_Sunumu.pptx`,
       isPresentation: true,
     },
-  ], [activeYear, versionTag]);
+  ], [activeYear, basePath, versionTag]);
+
+  const subeDocuments = useMemo(() => [
+    {
+      id: 'el-kitabi',
+      title: 'Şube İşlemleri El Kitabı',
+      iconColor: '#0f766e',
+      iconBg: '#ccfbf1',
+      icon: BookOpen,
+      previewUrl: `/dokumanlar/Sube_Islemleri_El_Kitabi.pdf${versionTag}`,
+      downloadUrl: `/dokumanlar/Sube_Islemleri_El_Kitabi.pdf${versionTag}`,
+      downloadName: `${activeYear}_Sube_Islemleri_El_Kitabi.pdf`,
+    },
+    {
+      id: 'kitapcik',
+      title: 'Şube İşlemleri Kitapçığı',
+      iconColor: '#059669',
+      iconBg: '#d1fae5',
+      icon: Printer,
+      previewUrl: `/dokumanlar/${subeKitapcikFormat === 'A6/2' ? 'Sube_Islemleri_Kitapcigi_A6_2.pdf' : 'Sube_Islemleri_Kitapcigi.pdf'}${versionTag}`,
+      downloadUrl: `/dokumanlar/${subeKitapcikFormat === 'A6/2' ? 'Sube_Islemleri_Kitapcigi_A6_2.pdf' : 'Sube_Islemleri_Kitapcigi.pdf'}${versionTag}`,
+      downloadName: `${activeYear}_Sube_Islemleri_Kitapcigi_${subeKitapcikFormat === 'A6/2' ? 'A6_2' : 'A5_2'}.pdf`,
+    },
+    {
+      id: 'sunum',
+      title: 'Şube İşlemleri El Kitabı Sunumu',
+      iconColor: '#c2410c',
+      iconBg: '#ffedd5',
+      icon: Presentation,
+      previewUrl: `/dokumanlar/Sube_Islemleri_Sunumu.pdf${versionTag}`,
+      downloadUrl: `/dokumanlar/Sube_Islemleri_Sunumu.pptx${versionTag}`,
+      downloadName: `${activeYear}_Sube_Islemleri_Sunumu.pptx`,
+      isPresentation: true,
+    },
+  ], [activeYear, versionTag, subeKitapcikFormat]);
+
+  const activeAllDocs = activeSet === 'ipc' ? ipcDocuments : subeDocuments;
+  const pptxPdfAvailable = activeSet === 'ipc' ? ipcPptxPdfAvailable : subePptxPdfAvailable;
+
+  const documents = useMemo(
+    () => (canViewAllDocs ? activeAllDocs : activeAllDocs.filter((d) => d.id === 'el-kitabi')),
+    [activeAllDocs, canViewAllDocs]
+  );
 
   const selectedDoc = documents.find((d) => d.id === selectedId) || documents[0];
+  const canPreviewSelected = !selectedDoc.isPresentation || pptxPdfAvailable;
 
-  const handleRegenerate = async () => {
-    if (!window.confirm(`${activeYear} yılı güncel 5996 İPC Cetveli ve KAYSİS verilerinden El Kitabı, Baskı Kitapçığı ve PowerPoint Sunumu yeniden üretilecektir. Onaylıyor musunuz?`)) {
+  const handleRegenerateFromData = async () => {
+    if (!window.confirm(`${activeYear} yılı güncel İPC Cetveli kayıtlarından İPC El Kitabı, İPC Kitapçığı ve Sunum yeniden üretilecek. Onaylıyor musunuz?`)) {
       return;
     }
     setIsRegenerating(true);
-    const tId = toast.loading('Matbaa kalitesinde El Kitabı, Kitapçık ve Sunum üretiliyor...');
+    const tId = toast.loading('Kitapçıklar ve sunum güncel verilerden üretiliyor...');
     try {
       const res = await fetch('/api/regenerate-booklets', {
         method: 'POST',
@@ -74,7 +135,7 @@ const IpcKitapcikSunum = ({ selectedWorkYear }) => {
       const data = await res.json();
       if (data.success) {
         setDocMeta((prev) => ({ ...prev, updatedAt: new Date().toISOString() }));
-        toast.success(`Tamamlandı! ${data.recordCount} 5996 ihlali ile El Kitabı, Kitapçık ve Sunum yenilendi.`, { id: tId });
+        toast.success(`Tamamlandı! ${data.recordCount} kayıtla kitapçıklar ve sunum yenilendi.`, { id: tId });
       } else {
         toast.error('Üretim hatası: ' + (data.error || 'Bilinmeyen hata'), { id: tId });
       }
@@ -87,111 +148,213 @@ const IpcKitapcikSunum = ({ selectedWorkYear }) => {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '1440px', margin: '0 auto' }}>
-      <div style={{ background: 'white', borderRadius: '16px', padding: '18px 24px', border: '1px solid #e2e8f0', boxShadow: '0 2px 6px rgba(0,0,0,0.04)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-          <div style={{ width: '42px', height: '42px', borderRadius: '12px', background: '#ecfdf5', color: '#059669', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-            <BookOpen size={21} />
-          </div>
-          <div>
-            <h2 style={{ margin: 0, fontSize: '20px', color: '#0f172a' }}>{activeYear} GYSYS — 5996 İPC El Kitabı, Baskı Kitapçığı ve Sunum</h2>
-            <p style={{ margin: '2px 0 0', fontSize: '12.5px', color: '#64748b' }}>
-              Sinop İl Tarım ve Orman Müdürlüğü • Gıda ve Yem Şube Müdürlüğü Kurumsal Yayın Seti
-            </p>
-          </div>
+      {/* Üst Sekmeler (BSÜSY ile birebir aynı) */}
+      <div style={{ background: 'white', borderRadius: '16px', padding: '14px 20px', border: '1px solid #e2e8f0', boxShadow: '0 2px 6px rgba(0,0,0,0.04)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+          <button
+            onClick={() => { setActiveSet('ipc'); setSelectedId('el-kitabi'); }}
+            style={{
+              display: 'inline-flex', alignItems: 'center', gap: '8px',
+              padding: '10px 18px', borderRadius: '10px', border: activeSet === 'ipc' ? 'none' : '1px solid #e2e8f0',
+              background: activeSet === 'ipc' ? '#1d4ed8' : '#f8fafc',
+              color: activeSet === 'ipc' ? 'white' : '#334155',
+              fontWeight: '700', fontSize: '13.5px', cursor: 'pointer'
+            }}
+          >
+            <BookOpen size={16} />
+            {canViewAllDocs ? `${activeYear} İPC El Kitabı ve Sunum` : `${activeYear} İPC El Kitabı`}
+          </button>
+
+          <button
+            onClick={() => { setActiveSet('sube'); setSelectedId('el-kitabi'); }}
+            style={{
+              display: 'inline-flex', alignItems: 'center', gap: '8px',
+              padding: '10px 18px', borderRadius: '10px', border: activeSet === 'sube' ? 'none' : '1px solid #e2e8f0',
+              background: activeSet === 'sube' ? '#1d4ed8' : '#f8fafc',
+              color: activeSet === 'sube' ? 'white' : '#334155',
+              fontWeight: '700', fontSize: '13.5px', cursor: 'pointer'
+            }}
+          >
+            <Briefcase size={16} />
+            {canViewAllDocs ? 'Şube İşlemleri El Kitabı ve Sunum' : 'Şube İşlemleri El Kitabı'}
+          </button>
         </div>
 
-        {isLocalhost && (
+        {canViewAllDocs && isLocalhost && !isArchiveView && activeSet === 'ipc' && (
           <button
-            onClick={handleRegenerate}
+            onClick={handleRegenerateFromData}
             disabled={isRegenerating}
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '8px',
-              padding: '9px 16px', borderRadius: '10px', border: '1px solid #a7f3d0',
-              background: isRegenerating ? '#f1f5f9' : '#ecfdf5',
-              color: '#047857', fontWeight: '700', fontSize: '13px',
+              padding: '9px 16px', borderRadius: '10px', border: '1px solid #bfdbfe',
+              background: isRegenerating ? '#f1f5f9' : '#eff6ff',
+              color: '#1d4ed8', fontWeight: '600', fontSize: '13px',
               cursor: isRegenerating ? 'wait' : 'pointer'
             }}
           >
-            <RefreshCw size={15} /> {isRegenerating ? 'Üretiliyor...' : 'Güncel Verilerden Yeniden Üret'}
+            <RefreshCw size={15} />
+            {isRegenerating ? 'Üretiliyor...' : 'Güncel Veriden Yeniden Üret'}
           </button>
         )}
       </div>
 
-      {/* 3 Belge Kartı */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '16px' }}>
-        {documents.map((doc) => {
-          const Icon = doc.icon;
-          const active = selectedId === doc.id;
-          return (
-            <div
-              key={doc.id}
-              onClick={() => setSelectedId(doc.id)}
-              style={{
-                background: 'white', borderRadius: '16px', padding: '20px', cursor: 'pointer',
-                border: active ? `2px solid ${doc.iconColor}` : '1px solid #e2e8f0',
-                boxShadow: active ? '0 8px 20px rgba(15,23,42,0.08)' : '0 2px 6px rgba(0,0,0,0.03)',
-                display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: '14px'
-              }}
-            >
-              <div>
-                <div style={{ width: '44px', height: '44px', borderRadius: '12px', background: doc.iconBg, color: doc.iconColor, display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '12px' }}>
-                  <Icon size={22} />
+      {/* 3 Sade Kart (sadece tüm belgelere yetkisi olanlara) */}
+      {canViewAllDocs && (
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '16px' }}>
+          {documents.map((doc) => {
+            const IconComp = doc.icon;
+            const isSelected = selectedDoc.id === doc.id;
+            return (
+              <div
+                key={doc.id}
+                onClick={() => setSelectedId(doc.id)}
+                style={{
+                  background: 'white',
+                  borderRadius: '14px',
+                  padding: '18px 20px',
+                  border: isSelected ? '2px solid #2563eb' : '1px solid #e2e8f0',
+                  boxShadow: isSelected ? '0 8px 20px rgba(37, 99, 235, 0.12)' : '0 2px 6px rgba(0,0,0,0.04)',
+                  cursor: 'pointer',
+                  transition: 'all 0.2s',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '14px',
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                  <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: doc.iconBg, color: doc.iconColor, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+                    <IconComp size={20} />
+                  </div>
+                  <h3 style={{ margin: 0, fontSize: '15.5px', color: '#0f172a', flex: 1 }}>{doc.title}</h3>
+                  {activeSet === 'sube' && doc.id === 'kitapcik' && (
+                    <div
+                      onClick={(e) => e.stopPropagation()}
+                      style={{ display: 'inline-flex', background: '#f1f5f9', borderRadius: '8px', padding: '2px', border: '1px solid #cbd5e1', gap: '2px' }}
+                    >
+                      {['A5/2', 'A6/2'].map((fmt) => (
+                        <button
+                          key={fmt}
+                          type="button"
+                          onClick={() => {
+                            setSubeKitapcikFormat(fmt);
+                            setSelectedId('kitapcik');
+                          }}
+                          style={{
+                            padding: '4px 8px',
+                            borderRadius: '6px',
+                            border: 'none',
+                            fontSize: '11.5px',
+                            fontWeight: '700',
+                            cursor: 'pointer',
+                            background: subeKitapcikFormat === fmt ? '#059669' : 'transparent',
+                            color: subeKitapcikFormat === fmt ? 'white' : '#475569',
+                          }}
+                        >
+                          {fmt}
+                        </button>
+                      ))}
+                    </div>
+                  )}
                 </div>
-                <h3 style={{ margin: '0 0 6px', fontSize: '16px', color: '#0f172a' }}>{doc.title}</h3>
-                <p style={{ margin: 0, fontSize: '12.5px', color: '#64748b', lineHeight: '1.5' }}>{doc.desc}</p>
-              </div>
-              <div style={{ display: 'flex', gap: '8px' }}>
-                <a
-                  href={doc.downloadUrl}
-                  download={doc.downloadName}
-                  onClick={(e) => e.stopPropagation()}
-                  style={{
-                    flex: 1, padding: '9px 12px', borderRadius: '9px', background: doc.iconColor,
-                    color: 'white', textDecoration: 'none', fontWeight: '600', fontSize: '13px',
-                    display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '6px'
-                  }}
-                >
-                  <Download size={15} /> İndir
-                </a>
-                {!doc.isPresentation && (
+
+                <div style={{ display: 'flex', gap: '8px' }} onClick={(e) => e.stopPropagation()}>
+                  {(!doc.isPresentation || pptxPdfAvailable) && (
+                    <button
+                      onClick={() => setSelectedId(doc.id)}
+                      style={{
+                        flex: 1, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '6px',
+                        padding: '8px 12px', borderRadius: '8px', border: 'none',
+                        background: isSelected ? '#2563eb' : '#eff6ff',
+                        color: isSelected ? 'white' : '#1d4ed8',
+                        fontWeight: '600', fontSize: '13px', cursor: 'pointer'
+                      }}
+                    >
+                      <Eye size={14} /> Ekranda Aç
+                    </button>
+                  )}
+
                   <a
-                    href={doc.previewUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    onClick={(e) => e.stopPropagation()}
+                    href={doc.downloadUrl}
+                    download={doc.downloadName}
                     style={{
-                      padding: '9px 12px', borderRadius: '9px', background: '#f1f5f9',
-                      color: '#334155', textDecoration: 'none', fontWeight: '600', fontSize: '13px',
-                      display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '5px'
+                      flex: 1, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '6px',
+                      padding: '8px 12px', borderRadius: '8px',
+                      background: '#f8fafc',
+                      border: '1px solid #cbd5e1',
+                      color: '#334155',
+                      fontWeight: '600', fontSize: '13px', textDecoration: 'none'
                     }}
                   >
-                    <ExternalLink size={15} /> Yeni Sekme
+                    <Download size={14} /> İndir
                   </a>
-                )}
+                </div>
               </div>
-            </div>
-          );
-        })}
-      </div>
-
-      {/* Canlı Gömülü PDF Önizleme */}
-      <div style={{ background: 'white', borderRadius: '16px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
-        <div style={{ padding: '14px 20px', borderBottom: '1px solid #e2e8f0', background: '#f8fafc', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '700', color: '#0f172a', fontSize: '14px' }}>
-            <Eye size={17} color="#059669" /> Canlı Önizleme: {selectedDoc.title}
-          </div>
-          {selectedDoc.isPresentation && (
-            <span style={{ fontSize: '12px', color: '#c2410c', fontWeight: '600' }}>
-              PowerPoint dosyasını (.pptx) yukarıdaki İndir butonundan indirip açabilirsiniz; aşağıda sunumda kullanılan El Kitabı sayfaları gösterilmektedir.
-            </span>
-          )}
+            );
+          })}
         </div>
-        <iframe
-          key={selectedDoc.previewUrl}
-          src={selectedDoc.previewUrl}
-          title={selectedDoc.title}
-          style={{ width: '100%', height: '760px', border: 'none', display: 'block', background: '#e2e8f0' }}
-        />
+      )}
+
+      {/* Gömülü Görüntüleyici */}
+      <div style={{ background: 'white', borderRadius: '16px', border: '1px solid #e2e8f0', boxShadow: '0 4px 12px rgba(0,0,0,0.05)', overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
+        <div style={{ padding: '14px 20px', background: '#f8fafc', borderBottom: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontWeight: '700', fontSize: '14px', color: '#1e293b' }}>
+            <FileText size={16} color="#2563eb" />
+            {selectedDoc.title}
+          </div>
+          <div style={{ display: 'flex', gap: '8px' }}>
+            {canPreviewSelected && (
+              <a
+                href={selectedDoc.previewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'inline-flex', alignItems: 'center', gap: '6px',
+                  padding: '7px 12px', borderRadius: '8px', background: 'white',
+                  border: '1px solid #cbd5e1', color: '#334155', fontSize: '12.5px',
+                  fontWeight: '600', textDecoration: 'none'
+                }}
+              >
+                <ExternalLink size={14} /> Tam Ekran / Yeni Sekme
+              </a>
+            )}
+            <a
+              href={selectedDoc.downloadUrl}
+              download={selectedDoc.downloadName}
+              style={{
+                display: 'inline-flex', alignItems: 'center', gap: '6px',
+                padding: '7px 14px', borderRadius: '8px', background: '#2563eb',
+                color: 'white', fontSize: '12.5px', fontWeight: '600', textDecoration: 'none'
+              }}
+            >
+              <Download size={14} /> İndir
+            </a>
+          </div>
+        </div>
+
+        {canPreviewSelected ? (
+          <iframe
+            key={selectedDoc.previewUrl}
+            src={selectedDoc.previewUrl}
+            title={selectedDoc.title}
+            style={{ width: '100%', height: 'calc(100vh - 300px)', minHeight: '620px', border: 'none', background: '#525659' }}
+          />
+        ) : (
+          <div style={{ padding: '60px 24px', textAlign: 'center', color: '#475569' }}>
+            <Presentation size={48} color="#ea580c" style={{ marginBottom: '12px' }} />
+            <h3 style={{ margin: '0 0 16px', color: '#0f172a' }}>{selectedDoc.title}</h3>
+            <a
+              href={selectedDoc.downloadUrl}
+              download={selectedDoc.downloadName}
+              style={{
+                display: 'inline-flex', alignItems: 'center', gap: '8px',
+                padding: '12px 24px', borderRadius: '10px', background: '#2563eb',
+                color: 'white', fontWeight: '700', fontSize: '14px', textDecoration: 'none'
+              }}
+            >
+              <Download size={18} /> İndir
+            </a>
+          </div>
+        )}
       </div>
     </div>
   );

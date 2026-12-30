@@ -203,6 +203,10 @@ body {
 
 .sidebar {
   width: 280px;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow-y: auto;
+  flex-shrink: 0;
   background: rgba(255, 255, 255, 0.6);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);

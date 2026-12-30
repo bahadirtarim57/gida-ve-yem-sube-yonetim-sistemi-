@@ -21,8 +21,8 @@ export default function GhostLoginModal({ isOpen, onClose, selectedUnitType, sel
       return;
     }
     try {
-      const saved = JSON.parse(localStorage.getItem('bsusy_personnel_data') || '[]');
-      if (Array.isArray(saved)) {
+      const saved = JSON.parse(localStorage.getItem('gysys_personnel_data') || '[]');
+      if (Array.isArray(saved) && saved.length > 0) {
         const norm = (s) => String(s || '').replace(/\u00a0/g, ' ').toLocaleLowerCase('tr-TR').replace(/\s+/g, ' ').trim();
         const targetNorm = norm(activeTargetUnit);
         const targetShort = targetNorm
@@ -34,7 +34,7 @@ export default function GhostLoginModal({ isOpen, onClose, selectedUnitType, sel
           const u = norm(p.birim || p.unit || '');
           if (!u) return false;
           if (u === targetNorm || u.includes(targetNorm) || targetNorm.includes(u)) return true;
-          if (targetShort && targetShort.length >= 3 && u.includes(targetShort)) return true;
+          if (selectedUnitType === 'İlçe' && targetShort.length >= 3 && u.includes(targetShort)) return true;
           return false;
         });
         setGhostPersonnelList(sortPersonnelByHierarchy(unitMatched));
