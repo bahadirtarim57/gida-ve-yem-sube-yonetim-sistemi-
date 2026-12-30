@@ -161,6 +161,9 @@ def build_sube_pages(fines, year):
               • <strong>guvenilirgida.tarimorman.gov.tr:</strong> Taklit/tağşiş kamuoyu duyuruları ve Karekod doğrulama.
             </div>
           </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 31/3 uyarınca işletmeci kolaylık ve ücretsiz numune vermek zorundadır. <strong>Form:</strong> GGBS Resmi Kontrol Raporu; engellemede 2 görevli + kollukla Engelleme Tutanağı (41/1-ç).
+          </div>
           <div class="page-foot">Bölüm 1 — 3 —</div>
         </section>
         """,
@@ -201,6 +204,9 @@ def build_sube_pages(fines, year):
               3) <strong>Belge &amp; Denetim:</strong> Evrak tamamsa GGBS'den Kayıt Belgesi kesilir; en geç <strong>3 ay içinde</strong> ilk Resmi Kontrol Raporu tutulur.
             </div>
           </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 30/1 ve Kayıt–Onay Yön. m. 5–6 uyarınca Kayıt Belgesi olmadan çalışılamaz. <strong>Form:</strong> Kayıt Başvuru Formu, İşletme Kayıt Belgesi, belgesizde İPC Kararı (41/1-c).
+          </div>
           <div class="page-foot">Bölüm 1 — 4 —</div>
         </section>
         """,
@@ -240,6 +246,9 @@ def build_sube_pages(fines, year):
               2) <strong>Yerinde İnceleme:</strong> Resmi Kontrol Raporuyla alt yapı uygunsa <strong>3 ay Şartlı Onay (TR-57-...)</strong> verilir (+3 ay uzatılabilir); HACCP doğrulanınca <strong>Kesin Onay</strong> düzenlenir.
             </div>
           </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 30/1 ve Kayıt–Onay Yön. m. 5, 7 uyarınca onaya tabi tesisler Onay Belgesi almadan çalışamaz. <strong>Form:</strong> Onay Başvuru Formu, Yerinde İnceleme Formu, onaysızda Mühürleme + El Koyma Tutanağı (41/1-b).
+          </div>
           <div class="page-foot">Bölüm 1 — 5 —</div>
         </section>
         """,
@@ -276,6 +285,9 @@ def build_sube_pages(fines, year):
               Diploma sureti, SGK işe giriş bildirgesi ve noter/oda onaylı sözleşme GGBS'ye işlenir. Personel ayrılırsa işletme <strong>30 gün içinde</strong> yenisini bildirmek zorundadır; bildirilmezse <strong>5996 m. 40/1-ı (Zorunlu teknik personel çalıştırmama cezası: {p_40i})</strong> uygulanır.
             </div>
           </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 22/7 ve Ek-1 gereği zorunlu teknik personel istihdam edilir. <strong>Form:</strong> Ek-1 Sözleşme + SGK + Diploma GGBS tescili; eksikte İPC Kararı (40/1-ı: {p_40i}).
+          </div>
           <div class="page-foot">Bölüm 1 — 6 —</div>
         </section>
         """,
@@ -310,6 +322,9 @@ def build_sube_pages(fines, year):
               • İşletmeci sonucun tebliğinden itibaren <strong>7 gün içinde</strong> (ücreti kendisine ait) şahit numune analizi isteyebilir.<br/>
               • Yemek fabrikası/otel/okul yemekhanesinde her öğün <strong>250 g / 72 saat</strong> şahit numune saklanır.
             </div>
+          </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> Resmi Kontroller Yön. m. 19–28 uyarınca numune 2 takım alınır; 7 gün itirazda şahit UGRL'ye gider. <strong>Form:</strong> Alo 174 Formu, Numune Alma Tutanağı, Mühürlü Etiket.
           </div>
           <div class="page-foot">Bölüm 2 — 7 —</div>
         </section>
@@ -350,6 +365,9 @@ def build_sube_pages(fines, year):
               Sınırda reddedilen veya RASFF bildirimi alan ürünler gümrükte resmi kontrole alınır; analiz uygunsuz çıkarsa ürün <strong>imha edilir</strong> veya mevzuata uygunsa <strong>yem olarak değerlendirilir</strong> (40/1-m: {p_40m} • 41/1-ı: {p_41i_ith}).
             </div>
           </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 34 ve İhracat Yön. uyarınca ön bildirim ve analiz sonrası sertifika düzenlenir. <strong>Form:</strong> İhracat Sağlık Sertifikası; geri dönen üründe Resmi Kontrol + İmha/Yem Tutanağı.
+          </div>
           <div class="page-foot">Bölüm 2 — 8 —</div>
         </section>
         """,
@@ -388,6 +406,9 @@ def build_sube_pages(fines, year):
             <div class="p-tekerrur" style="margin-top:0">
               Kayıt, onay, sertifika ve analiz ücretleri yıllık <strong>Döner Sermaye Birim Fiyat Listesi</strong> üzerinden İl Müdürlüğü Döner Sermaye Saymanlığına yatırılır.
             </div>
+          </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 34 (ithalat) ve m. 28/1 (takviye gıda onayı) gereği onaysız ürün arz edilemez. <strong>Form:</strong> İthalat Ön Bildirim, Takviye Onay Formu; ihlalde El Koyma + İPC (41/1-ı / 40/1-ğ).
           </div>
           <div class="page-foot">Bölüm 2 — 9 —</div>
         </section>
@@ -431,6 +452,9 @@ def build_sube_pages(fines, year):
             <div class="p-tekerrur" style="margin-top:0">
               Yetkili Kontrol ve Sertifikasyon Kuruluşu (KSK) sertifikası olmadan bir ürünü "organik", "ekolojik" veya "biyolojik" adıyla satan, reklamını yapan ya da piyasaya sürenlere <strong>5262 sayılı Organik Tarım Kanunu'nun 12. maddesi (İdari Cezalar)</strong> uyarınca idari para cezası (<strong>{p_5262_org}</strong>) uygulanır; para cezasıyla yetinilmeyip mevzuata aykırı ürünlerin derhal satıştan men edilerek piyasadan toplatılması (etiket/ambalajının düzeltilmesi ya da imhası) işlemi de birlikte yapılır. Onaysız GDO'lu yem veya gıdada ise <strong>5977 sayılı Kanun</strong> gereği ürüne el konulur ve Cumhuriyet Savcılığına suç duyurusunda bulunulur.
             </div>
+          </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> 4733 &amp; 4250 SK (alkol/tütün), 5977 SK (GDO), 5262 SK (organik) hükümleri uygulanır. <strong>Form:</strong> TADAB Tespit + El Koyma Tutanağı, İPC Kararı (4733: İdare Mah. / 4250: Sulh Ceza), Savcılık Suç Duyurusu.
           </div>
           <div class="page-foot">Bölüm 2 — 10 —</div>
         </section>
@@ -710,6 +734,9 @@ def build_sube_pages(fines, year):
             <div class="p-tekerrur" style="margin-top:0">
               <b>TRGM</b> ve TÜRKPATENT koordinasyonunda tescilli coğrafi işaretli ürünlerin (menşe/mahreç) tescil belgesindeki coğrafi sınır, hammadde ve üretim metoduna uygunluğu denetim komisyonlarınca denetlenir; aykırılıkta <b>5996 m. 40/1-l</b> ve 6769 SK yaptırımları uygulanır.
             </div>
+          </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5262 m. 12 (organik) ve 6769 SMK m. 49 (coğrafi işaret) uyarınca sertifika ve tescil şartı aranır. <strong>Form:</strong> Resmi Kontrol Raporu, Piyasadan Toplatma Tutanağı, İPC Kararı (5262 m. 12 / 40/1-l).
           </div>
           <div class="page-foot">Organik &amp; Coğrafi İşaret — 23 —</div>
         </section>
