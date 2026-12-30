@@ -372,13 +372,13 @@ def build_sube_pages(fines, year):
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#9A3412">1</span> İTHALAT RESMİ KONTROLÜ (5996 m. 34 &amp; 41/1-ı)</div>
             <div class="p-tekerrur" style="margin-top:0">
-              GGBS ön bildirim, gümrük beyannamesi ve analiz raporu incelenir. Kaçak veya uygunsuz ithal ürünü piyasadan toplamama: <strong>41/1-ı ({p_41i_ith})</strong> + mahrecine iade/imha.
+              5996 m. 34 gereği ithalatta GGBS ön bildirim, gümrük beyannamesi ve analiz raporu incelenir; uygunsuz veya kaçak ithal ürünü piyasadan toplamayanlara <strong>41/1-ı ({p_41i_ith})</strong> idari para cezası uygulanır ve ürün mahrecine iade edilir veya imha edilir.
             </div>
           </div>
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#0A2E52">2</span> TAKVİYE EDİCİ GIDA ONAYI (5996 m. 28/1)</div>
             <div class="p-tekerrur" style="margin-top:0">
-              Bileşen listesi, etken madde dozajı ve Türkçe etiketle GGBS'den onay numarası alınır. Onaysız arz: <strong>40/1-ğ ({p_40g_onay})</strong> + el koyma.
+              5996 m. 28/1 gereği takviye edici gıdalar bileşen listesi, etken madde dozajı ve Türkçe etiketle GGBS'den onay numarası alınmadan piyasaya sürülemez; onaysız arzda <strong>40/1-ğ ({p_40g_onay})</strong> idari para cezası uygulanır ve ürünlere el konulur.
             </div>
           </div>
           <div class="ref-card">
@@ -427,7 +427,7 @@ def build_sube_pages(fines, year):
               <div class="tier-box"><div class="tier-lbl">Organik (5262 m. 12)</div><div class="tier-val" style="color:#064E3B">{p_5262_org}</div></div>
             </div>
             <div class="p-tekerrur" style="margin-top:0">
-              Yetkili kuruluş (KSK) sertifikası olmadan ürünü "organik/ekolojik" adıyla satanlara <strong>5262 sayılı Organik Tarım Kanunu m. 12</strong> uyarınca idari para cezası (<strong>{p_5262_org}</strong>) uygulanır ve ürünler piyasadan toplatılır; onaysız GDO'lu yem veya gıdada ise <strong>5977 sayılı Kanun</strong> gereği ürüne el konulur ve Cumhuriyet Savcılığına suç duyurusunda bulunulur.
+              Yetkili Kontrol ve Sertifikasyon Kuruluşu (KSK) sertifikası olmadan bir ürünü "organik", "ekolojik" veya "biyolojik" adıyla satan, reklamını yapan ya da piyasaya sürenlere <strong>5262 sayılı Organik Tarım Kanunu'nun 12. maddesi (İdari Cezalar)</strong> uyarınca idari para cezası (<strong>{p_5262_org}</strong>) uygulanır; para cezasıyla yetinilmeyip mevzuata aykırı ürünlerin derhal satıştan men edilerek piyasadan toplatılması (etiket/ambalajının düzeltilmesi ya da imhası) işlemi de birlikte yapılır. Onaysız GDO'lu yem veya gıdada ise <strong>5977 sayılı Kanun</strong> gereği ürüne el konulur ve Cumhuriyet Savcılığına suç duyurusunda bulunulur.
             </div>
           </div>
           <div class="page-foot">Bölüm 2 — 10 —</div>
