@@ -623,7 +623,142 @@ def build_sube_pages(fines, year):
         f"Yem fabrikalarında Onay (41/1-b: {p_41b_ur}), Ek-1 ({p_40i}), zararlı yem ({p_40b}) ve GDO (5977) denetlenir."
     ]))
 
-    # SAYFA 21: ÇİZELGE A — KRİTİK SAHA LİMİTLERİ
+    # SAYFA 21: LABORATUVAR SEVK & NUMUNE SÜREÇLERİ
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-odd">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#0F766E"><span class="sec-band-badge">BÖLÜM 4</span><div class="sec-band-title">LABORATUVAR SEVK &amp; ANALİZ SÜREÇLERİ</div></div>
+          <table class="chk-tbl">
+            <thead><tr><th style="width:32%">Laboratuvar</th><th style="width:42%">Gönderilen Numuneler</th><th style="width:26%">Sevk / Dayanak</th></tr></thead>
+            <tbody>
+              <tr><td><b>İl Gıda Kontrol Lab.</b></td><td>Rutin resmi kontrol, Alo 174, ithalat/ihracat, yem, kalıntı</td><td>GGBS + Numune Tutanağı</td></tr>
+              <tr><td><b>Ulusal Ref. Lab. (UGRL)</b></td><td>7 gün itirazlı <b>şahit numune</b>, GDO, ileri kalıntı/tağşiş</td><td>Resmi Kont. Yön. m. 28</td></tr>
+              <tr><td><b>Veteriner Kont. Enst.</b></td><td>Hayvansal hastalık, patoloji/viroloji, et tür/mikrobiyoloji</td><td>Soğuk zincir (3±2°C / -18°C)</td></tr>
+              <tr><td><b>Yetkili Özel Lab.</b></td><td>Özel istek / otokontrol / ihracat ön analizleri</td><td>Döner Sermaye / Dekont</td></tr>
+            </tbody>
+          </table>
+          <div class="mini-note">
+            <strong>Sevk Kuralı:</strong> Numune 2 takım (asıl + şahit) mühürlü alınır; 3±2°C soğutmalı veya ≤ -18°C donmuş kapta, hafta sonu/tatil öncesi kargoda beklemeyecek şekilde tutanakla sevk edilir.
+          </div>
+          <div class="page-foot">Laboratuvar &amp; Analiz — 21 —</div>
+        </section>
+        """,
+        "pill_text": "BÖLÜM 4 • LABORATUVAR SEVK",
+        "pill_rgb": (15, 118, 110),
+        "slide_title": "Laboratuvar Sevk ve Analiz Süreçleri",
+        "hl_label": "RESMİ KONT. YÖN. m. 19–28 • GGBS",
+        "hl_val": "İL GIDA LAB  |  UGRL (ŞAHİT)  |  VKE",
+        "bullets": [
+            "Rutin, Alo 174, yem ve ithalat/ihracat numuneleri İl Gıda Kontrol Laboratuvarına gönderilir.",
+            "7 gün itiraz edilen şahit numuneler ve ileri GDO/kalıntı analizleri Ulusal Gıda Referans Laboratuvarına (UGRL) sevk edilir.",
+            "Soğuk zincir (3±2°C / -18°C) ve mühür bütünlüğü bozulan numuneler laboratuvarca reddedilir."
+        ]
+    })
+
+    # SAYFA 22: KATKI MADDELERİ, YAN ÜRÜNLER & TAĞŞİŞ LİMİTLERİ
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-even">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#8B1313"><span class="sec-band-badge">BÖLÜM 4</span><div class="sec-band-title">KATKI, YAN ÜRÜN &amp; TAĞŞİŞ LİMİTLERİ (TGK)</div></div>
+          <table class="chk-tbl">
+            <thead><tr><th style="width:28%">Ürün / Katkı</th><th style="width:46%">Yasal Oran / Yan Ürün Kuralı</th><th style="width:26%">Tebliğ / İhlal</th></tr></thead>
+            <tbody>
+              <tr><td><b>Nitrit (E249–250)</b></td><td>Et ürünlerinde max <b>150 mg/kg</b>; hazır kıymada yasak</td><td>Katkı Yön. • 40/1-j ({p_40j})</td></tr>
+              <tr><td><b>Sorbat / Benzoat</b></td><td>E200/202 &amp; E210/211 sos/içecekte <b>200–2000 mg/kg</b></td><td>Katkı Yön. • 40/1-j ({p_40j})</td></tr>
+              <tr><td><b>Sülfit (E220–228)</b></td><td>Kuru meyvede <b>500–2000 mg/kg</b>; ette yasak</td><td>Katkı Yön. • 40/1-a/j</td></tr>
+              <tr><td><b>Et / Sucuk / Salam</b></td><td>MAE, soya, nişasta, tek tırnaklı/kanatlı karıştırma yasak</td><td>Et Teb. • 40/1-l ({p_40l_ur_alt}+)</td></tr>
+              <tr><td><b>Süt / Peynir / Yağ</b></td><td>Bitkisel yağ, nişasta, jelatin katma yasak</td><td>Süt Teb. • 40/1-l ({p_40l_ur_alt}+)</td></tr>
+              <tr><td><b>Ekmek / Salça / Bal</b></td><td>Ekmek tuz ≤ %1,5; salçada boya/nişasta, balda C4 yasak</td><td>40/1-j ({p_40j}) / 40/1-l</td></tr>
+            </tbody>
+          </table>
+          <div class="mini-note">
+            <strong>Kamuoyu İfşası:</strong> 40/1-l kapsamındaki tüm taklit ve tağşiş tespitleri analiz kesinleşince <b>guvenilirgida.tarimorman.gov.tr</b> adresinde ilan edilir ve %1 ciro İPC uygulanır.
+          </div>
+          <div class="page-foot">Katkı &amp; Tağşiş — 22 —</div>
+        </section>
+        """,
+        "pill_text": "BÖLÜM 4 • KATKI & TAĞŞİŞ",
+        "pill_rgb": (139, 19, 19),
+        "slide_title": "Katkı Maddeleri, Yan Ürünler ve Tağşiş Limitleri",
+        "hl_label": "TGK KATKI MADDELERİ YÖN. • 5996 m. 40/1-l",
+        "hl_val": f"NİTRİT 150 mg/kg  |  40/1-j: {p_40j}  |  40/1-l: %1 CİRO",
+        "bullets": [
+            f"Nitrit (150 mg/kg), sorbat/benzoat (200–2000 mg/kg) ve sülfit limitleri TGK Katkı Yönetmeliği Ek-II'ye göre denetlenir (40/1-j: {p_40j}).",
+            f"Ette MAE/soya/tür, sütte bitkisel yağ, balda C4 şurubu ve zeytinyağında tohum yağı 40/1-l (%1 ciro, Alt: {p_40l_ur_alt}) + ifşadır.",
+            "Etiket ve alerjen (gluten, süt, fındık vb.) bildirimleri TGK Etiketleme Yönetmeliğine göre kontrol edilir."
+        ]
+    })
+
+    # SAYFA 23: ORGANİK TARIM, COĞRAFİ İŞARET & TRGM
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-odd">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#064E3B"><span class="sec-band-badge">BÖLÜM 4</span><div class="sec-band-title">ORGANİK (5262), COĞRAFİ İŞARET (6769) &amp; TRGM</div></div>
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#064E3B">1</span> ORGANİK TARIM DENETİMİ (5262 SK • TRGM / GKGM)</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              Organik ürünlerde Bakanlıkça yetkilendirilmiş <b>Kontrol ve Sertifikasyon Kuruluşu (KSK)</b> sertifikası, TR-OT kodu ve organik logosu zorunludur. Sertifikasız ürünü "organik/ekolojik" adıyla satana <b>5262 m. 12 ({p_5262_org})</b> + ürün toplatma uygulanır.
+            </div>
+          </div>
+          <div class="ref-card">
+            <div class="ref-h"><span class="nb" style="background:#1E3A8A">2</span> COĞRAFİ İŞARET &amp; GELENEKSEL ÜRÜN ADI (6769 SK)</div>
+            <div class="p-tekerrur" style="margin-top:0">
+              <b>TRGM</b> ve TÜRKPATENT koordinasyonunda tescilli coğrafi işaretli ürünlerin (menşe/mahreç) tescil belgesindeki coğrafi sınır, hammadde ve üretim metoduna uygunluğu denetim komisyonlarınca denetlenir; aykırılıkta <b>5996 m. 40/1-l</b> ve 6769 SK yaptırımları uygulanır.
+            </div>
+          </div>
+          <div class="page-foot">Organik &amp; Coğrafi İşaret — 23 —</div>
+        </section>
+        """,
+        "pill_text": "BÖLÜM 4 • ORGANİK & COĞRAFİ İŞARET",
+        "pill_rgb": (6, 78, 59),
+        "slide_title": "Organik Tarım (5262), Coğrafi İşaret (6769) ve TRGM",
+        "hl_label": "5262 SK • 6769 SMK m. 49 • TRGM KOORDİNASYONU",
+        "hl_val": f"ORGANİK: {p_5262_org}  |  COĞRAFİ İŞARET: 6769 & 40/1-l",
+        "bullets": [
+            f"Organik ürünlerde KSK sertifikası ve organik logo şarttır; sertifikasız satışta 5262 m. 12 ({p_5262_org}) + toplatma uygulanır.",
+            "Coğrafi işaretli (menşe/mahreç) ürünlerde TRGM–TÜRKPATENT tescil şartlarına uygunluk denetlenir.",
+            "Sahte coğrafi işaret veya hammadde tağşişi 6769 SK ve 5996 m. 40/1-l kapsamındadır."
+        ]
+    })
+
+    # SAYFA 24: ŞUBE İDARİ, MALİ İŞLEYİŞ & YAZIŞMA SÜRELERİ
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-even">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#0A2E52"><span class="sec-band-badge">BÖLÜM 4</span><div class="sec-band-title">ŞUBE İDARİ, MALİ İŞLEYİŞ &amp; SÜRELER</div></div>
+          <table class="chk-tbl">
+            <thead><tr><th style="width:32%">İşlem / Süreç</th><th style="width:42%">Yasal Süre / Usul</th><th style="width:26%">Dayanak / Sistem</th></tr></thead>
+            <tbody>
+              <tr><td><b>Alo 174 &amp; CİMER</b></td><td>Alo 174 ≤ <b>15 gün</b> • CİMER ≤ <b>15–30 gün</b></td><td>EBYS • GGBS</td></tr>
+              <tr><td><b>Risk Esaslı Plan</b></td><td>Yıllık program + numune hedefi GGBS'den takip</td><td>GKGM Yıllık Plan</td></tr>
+              <tr><td><b>İPC Tebligat &amp; İndirim</b></td><td>7201 SK tebliğ • 15 gün itiraz • Peşin <b>1/4 indirim</b></td><td>5326 SK m. 17, 27</td></tr>
+              <tr><td><b>Kesinleşme &amp; Tahsilat</b></td><td>Ödenmeyen İPC kesinleşince <b>Vergi Dairesine</b> bildirim</td><td>6183 SK • EBYS</td></tr>
+              <tr><td><b>İmha / Tasfiye</b></td><td>Mülkiyetin Kamuya Geçirilmesi + İmha Komisyonu</td><td>5996 m. 42 • Tutanağı</td></tr>
+            </tbody>
+          </table>
+          <div class="mini-note">
+            <strong>Memur Sorumluluğu:</strong> Kontrol görevlisi 657 DMK ve 5996 m. 31 uyarınca tarafsızdır; tutanak, fotoğraf, 7201 tebligat mazbatası ve GGBS kaydını eksiksiz dosyalar.
+          </div>
+          <div class="page-foot">İdari &amp; Mali İşleyiş — 24 —</div>
+        </section>
+        """,
+        "pill_text": "BÖLÜM 4 • İDARİ & MALİ İŞLEYİŞ",
+        "pill_rgb": (10, 46, 82),
+        "slide_title": "Şube İdari, Mali İşleyiş ve Yazışma Süreleri",
+        "hl_label": "7201 TEBLİGAT • 5326 KABAHATLER • 6183 TAHSİLAT",
+        "hl_val": "ALO 174: 15 GÜN  |  PEŞİN: 1/4 İNDİRİM  |  VERGİ DAİRESİ",
+        "bullets": [
+            "Alo 174 ihbarları 15 gün içinde sonuçlandırılıp GGBS ve EBYS'ye işlenir.",
+            "İPC kararları 7201 SK'ya göre tebliğ edilir; 15 gün içinde peşin ödemede 1/4 indirim uygulanır (5326 SK m. 17).",
+            "Kesinleşen ve ödenmeyen İPC'ler 6183 SK kapsamında tahsil için Vergi Dairesine bildirilir."
+        ]
+    })
+
+    # SAYFA 25: ÇİZELGE A — KRİTİK SAHA LİMİTLERİ
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
@@ -642,7 +777,7 @@ def build_sube_pages(fines, year):
               <tr><td><b>Alo 174 / İtiraz Süresi</b></td><td>İhbar ≤ 15 gün • Şahit analiz itirazı 7 gün</td><td>Resmi Kont. Yön.</td></tr>
             </tbody>
           </table>
-          <div class="page-foot">Çizelge A — 21 —</div>
+          <div class="page-foot">Çizelge A — 25 —</div>
         </section>
         """,
         "pill_text": "ÇİZELGE A • LİMİTLER",
@@ -676,7 +811,7 @@ def build_sube_pages(fines, year):
               <tr><td><b>Alkol / Tütün (4733 SK)</b></td><td>Tespit + El Koyma + İPC (İdare Mah.)</td><td>Kolluk tutanağı + Mülk. Kamuya</td></tr>
             </tbody>
           </table>
-          <div class="page-foot">Çizelge B — 22 —</div>
+          <div class="page-foot">Çizelge B — 26 —</div>
         </section>
         """,
         "pill_text": "ÇİZELGE B • TUTANAK MATRİSİ",
@@ -691,7 +826,7 @@ def build_sube_pages(fines, year):
         ]
     })
 
-    # SAYFA 23: HIZLI FİHRİST
+    # SAYFA 27: HIZLI FİHRİST
     pages.append({
         "html": f"""
         <section class="page inner-page p-odd">
@@ -710,16 +845,20 @@ def build_sube_pages(fines, year):
               <tr><td>Resmi Kontrol Formları, Tutanaklar &amp; Ekleri</td><td class="c-s"><b>11</b></td><td>GGBS • 7201 SK Tebligat</td></tr>
               <tr><td>Saha Denetim Rehberleri (9 Sektör)</td><td class="c-s"><b>12–20</b></td><td>Süt, Et, İmalat, Fırın, Lokanta, Market, Kantin, Depo, Alkol/Yem</td></tr>
               <tr><td>TADAB (4733/4250), Yem, GDO &amp; Organik</td><td class="c-s"><b>10</b></td><td>4733, 4250, 5977, 5262 SK</td></tr>
+              <tr><td>Laboratuvar Sevk &amp; Analiz Süreçleri</td><td class="c-s"><b>21</b></td><td>İl Lab • UGRL • VKE</td></tr>
+              <tr><td>Katkı, Yan Ürün &amp; Tağşiş Limitleri</td><td class="c-s"><b>22</b></td><td>TGK Katkı Yön. • 40/1-j,l</td></tr>
+              <tr><td>Organik (5262), Coğrafi İşaret &amp; TRGM</td><td class="c-s"><b>23</b></td><td>5262 SK • 6769 SMK</td></tr>
+              <tr><td>Şube İdari, Mali İşleyiş &amp; Süreler</td><td class="c-s"><b>24</b></td><td>7201, 5326, 6183 SK</td></tr>
             </tbody>
           </table>
-          <div class="page-foot">Fihrist — 23 —</div>
+          <div class="page-foot">Fihrist — 27 —</div>
         </section>
         """,
         "pill_text": "FİHRİST",
         "pill_rgb": (17, 94, 89),
         "slide_title": "Şube İşlemleri Hızlı Fihristi",
         "hl_label": "KAYSİS: 24308110 • GGBS",
-        "hl_val": "24 SAYFA  |  TÜM ŞUBE İŞLEMLERİ",
+        "hl_val": "28 SAYFA  |  TÜM ŞUBE İŞLEMLERİ",
         "bullets": [
             "Yeni atanan personelin tüm şube işlemlerine ve 9 sektör saha denetimine tek sayfadan hızlı erişimi.",
             "YDO güncellendiğinde bu kitapçıktaki tüm İPC tutarları otomatik olarak yenilenir.",
@@ -727,7 +866,7 @@ def build_sube_pages(fines, year):
         ]
     })
 
-    # SAYFA 24: ARKA KAPAK
+    # SAYFA 28: ARKA KAPAK
     pages.append({
         "is_back": True,
         "html": f"""
