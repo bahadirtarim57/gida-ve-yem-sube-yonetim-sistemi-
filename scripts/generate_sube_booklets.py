@@ -427,7 +427,7 @@ def build_sube_pages(fines, year):
               <div class="tier-box"><div class="tier-lbl">Organik (5262 m. 12)</div><div class="tier-val" style="color:#064E3B">{p_5262_org}</div></div>
             </div>
             <div class="p-tekerrur" style="margin-top:0">
-              Sertifikasız ürünü 'organik/ekolojik' diye satanlarda 5262 m. 12 + toplatma; onaysız GDO yem/gıdada el koyma + Savcılık suç duyurusu yapılır.
+              Yetkili kuruluş (KSK) sertifikası olmadan ürünü "organik/ekolojik" adıyla satanlara <strong>5262 sayılı Organik Tarım Kanunu m. 12</strong> uyarınca idari para cezası (<strong>{p_5262_org}</strong>) uygulanır ve ürünler piyasadan toplatılır; onaysız GDO'lu yem veya gıdada ise <strong>5977 sayılı Kanun</strong> gereği ürüne el konulur ve Cumhuriyet Savcılığına suç duyurusunda bulunulur.
             </div>
           </div>
           <div class="page-foot">Bölüm 2 — 10 —</div>
@@ -639,7 +639,7 @@ def build_sube_pages(fines, year):
             </tbody>
           </table>
           <div class="mini-note">
-            <strong>Sevk Kuralı:</strong> Numune 2 takım (asıl + şahit) mühürlü alınır; 3±2°C soğutmalı veya ≤ -18°C donmuş kapta, hafta sonu/tatil öncesi kargoda beklemeyecek şekilde tutanakla sevk edilir.
+            <strong>Sevk Kuralı:</strong> Numune 2 takım (asıl ve şahit) olarak mühürlü alınır; 3±2°C soğutmalı veya ≤ -18°C donmuş kaplarda, hafta sonu veya resmî tatil öncesi kargoda beklemeyecek şekilde Numune Alma Tutanağı ile laboratuvara sevk edilir.
           </div>
           <div class="page-foot">Laboratuvar &amp; Analiz — 21 —</div>
         </section>
@@ -674,7 +674,7 @@ def build_sube_pages(fines, year):
             </tbody>
           </table>
           <div class="mini-note">
-            <strong>Kamuoyu İfşası:</strong> 40/1-l kapsamındaki tüm taklit ve tağşiş tespitleri analiz kesinleşince <b>guvenilirgida.tarimorman.gov.tr</b> adresinde ilan edilir ve %1 ciro İPC uygulanır.
+            <strong>Kamuoyu İfşası:</strong> 5996 m. 40/1-l kapsamındaki tüm taklit ve tağşiş tespitleri laboratuvar analizi kesinleşince <b>guvenilirgida.tarimorman.gov.tr</b> adresinde kamuoyuna ilan edilir ve işletmeye yıllık gayrisafi gelirinin %1'i oranında İPC uygulanır.
           </div>
           <div class="page-foot">Katkı &amp; Tağşiş — 22 —</div>
         </section>
@@ -741,7 +741,7 @@ def build_sube_pages(fines, year):
             </tbody>
           </table>
           <div class="mini-note">
-            <strong>Memur Sorumluluğu:</strong> Kontrol görevlisi 657 DMK ve 5996 m. 31 uyarınca tarafsızdır; tutanak, fotoğraf, 7201 tebligat mazbatası ve GGBS kaydını eksiksiz dosyalar.
+            <strong>Memur Sorumluluğu:</strong> Kontrol görevlisi 657 sayılı Devlet Memurları Kanunu ve 5996 m. 31 uyarınca tarafsız hareket eder; tutanak, fotoğraf, 7201 sayılı Kanuna göre tebligat mazbatası ve GGBS kaydını eksiksiz dosyalar.
           </div>
           <div class="page-foot">İdari &amp; Mali İşleyiş — 24 —</div>
         </section>
