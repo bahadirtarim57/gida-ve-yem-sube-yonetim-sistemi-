@@ -144,7 +144,7 @@ def build_sube_pages(fines, year):
               <div class="tier-box tier-red"><div class="tier-lbl">Engelleme (41/1-ç)</div><div class="tier-val" style="color:#8B1313">{p_41c_eng}</div></div>
             </div>
             <div class="p-tekerrur" style="margin-top:0">
-              <strong>5996 m. 31/3:</strong> İşletmeci resmi kontrollerde gerekli kolaylığı göstermek, bina, depo, nakil aracı ve bilgisayar kayıtlarını açmak ve ücretsiz numune vermek zorundadır. Engelleme veya tehditte kolluk kuvveti çağrılır, en az 2 görevliyle <strong>Engelleme Tutanağı</strong> tutulur (<strong>41/1-ç: {p_41c_eng}</strong>).
+              <strong>5996 m. 31/3:</strong> İşletmeci resmi kontrollerde gerekli kolaylığı göstermek, bina, depo, nakil aracı ve bilgisayar kayıtlarını açmak ve ücretsiz numune vermek zorundadır. Engelleme veya tehditte kolluk kuvveti çağrılır, en az 2 görevliyle <strong>Engelleme Tutanağı</strong> tutulur (<strong>41/1-ç — Resmi kontrolü engelleme veya bilgi-belge/numune vermeme cezası: {p_41c_eng}</strong>).
             </div>
           </div>
           <div class="ref-card">
@@ -162,7 +162,7 @@ def build_sube_pages(fines, year):
             </div>
           </div>
           <div class="mini-note">
-            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 31/3 uyarınca işletmeci kolaylık ve ücretsiz numune vermek zorundadır. <strong>Form:</strong> GGBS Resmi Kontrol Raporu; engellemede 2 görevli + kollukla Engelleme Tutanağı (41/1-ç).
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 31/3 uyarınca işletmeci kolaylık ve ücretsiz numune vermek zorundadır. <strong>Form:</strong> GGBS Resmi Kontrol Raporu; engellemede 2 görevli + kollukla Engelleme Tutanağı (41/1-ç: Resmi kontrolü engelleme cezası {p_41c_eng}).
           </div>
           <div class="page-foot">Bölüm 1 — 3 —</div>
         </section>
@@ -205,7 +205,7 @@ def build_sube_pages(fines, year):
             </div>
           </div>
           <div class="mini-note">
-            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 30/1 ve Kayıt–Onay Yön. m. 5–6 uyarınca Kayıt Belgesi olmadan çalışılamaz. <strong>Form:</strong> Kayıt Başvuru Formu, İşletme Kayıt Belgesi, belgesizde İPC Kararı (41/1-c).
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 30/1 ve Kayıt–Onay Yön. m. 5–6 uyarınca Kayıt Belgesi olmadan çalışılamaz. <strong>Form:</strong> Kayıt Başvuru Formu, İşletme Kayıt Belgesi; belgesiz çalışmada İPC Kararı (41/1-c: Kayıt Belgesi almadan çalışma cezası).
           </div>
           <div class="page-foot">Bölüm 1 — 4 —</div>
         </section>
@@ -247,7 +247,7 @@ def build_sube_pages(fines, year):
             </div>
           </div>
           <div class="mini-note">
-            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 30/1 ve Kayıt–Onay Yön. m. 5, 7 uyarınca onaya tabi tesisler Onay Belgesi almadan çalışamaz. <strong>Form:</strong> Onay Başvuru Formu, Yerinde İnceleme Formu, onaysızda Mühürleme + El Koyma Tutanağı (41/1-b).
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 30/1 ve Kayıt–Onay Yön. m. 5, 7 uyarınca onaya tabi tesisler Onay Belgesi almadan çalışamaz. <strong>Form:</strong> Onay Başvuru Formu, Yerinde İnceleme Formu; onaysız çalışmada Mühürleme + El Koyma Tutanağı (41/1-b: Onay Belgesi almadan çalışma cezası).
           </div>
           <div class="page-foot">Bölüm 1 — 5 —</div>
         </section>
@@ -408,7 +408,7 @@ def build_sube_pages(fines, year):
             </div>
           </div>
           <div class="mini-note">
-            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 34 (ithalat) ve m. 28/1 (takviye gıda onayı) gereği onaysız ürün arz edilemez. <strong>Form:</strong> İthalat Ön Bildirim, Takviye Onay Formu; ihlalde El Koyma + İPC (41/1-ı / 40/1-ğ).
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5996 m. 34 (ithalat resmi kontrolü) ve m. 28/1 (takviye gıda onayı) gereği onaysız ürün arz edilemez. <strong>Form:</strong> İthalat Ön Bildirim, Takviye Onay Formu; ihlalde El Koyma + İPC (41/1-ı: İthal ürünü toplamama / 40/1-ğ: Onaysız takviye gıda arzı cezası).
           </div>
           <div class="page-foot">Bölüm 2 — 9 —</div>
         </section>
@@ -736,7 +736,7 @@ def build_sube_pages(fines, year):
             </div>
           </div>
           <div class="mini-note">
-            <strong>İlgili Mevzuat &amp; Form:</strong> 5262 m. 12 (organik) ve 6769 SMK m. 49 (coğrafi işaret) uyarınca sertifika ve tescil şartı aranır. <strong>Form:</strong> Resmi Kontrol Raporu, Piyasadan Toplatma Tutanağı, İPC Kararı (5262 m. 12 / 40/1-l).
+            <strong>İlgili Mevzuat &amp; Form:</strong> 5262 m. 12 (sertifikasız organik satış cezası) ve 6769 SMK m. 49 (coğrafi işaret denetimi) uyarınca sertifika ve tescil şartı aranır. <strong>Form:</strong> Resmi Kontrol Raporu, Piyasadan Toplatma Tutanağı, İPC Kararı (5262 m. 12: {p_5262_org} / 40/1-l: Taklit-tağşiş %1 ciro cezası).
           </div>
           <div class="page-foot">Organik &amp; Coğrafi İşaret — 23 —</div>
         </section>
