@@ -265,13 +265,13 @@ def build_sube_pages(fines, year):
             <div class="ref-h"><span class="nb" style="background:#8B1313">1</span> HANGİ İŞLETMELERDE ZORUNLU? (5996 m. 22/7 &amp; Ek-1)</div>
             <div class="p-tekerrur" style="margin-top:0">
               • <strong>Kapasiteden Bağımsız:</strong> Kesimhane, et/süt/su ürünleri işleme, yemek fabrikası, takviye gıda, bebek maması, yem fabrikası.<br/>
-              • <strong>≥ 30 HP veya ≥ 10 Çalışan:</strong> Un, ekmek/unlu mamul, yağ, bal/şekerleme, içecek, meyve-sebze işleme tesisleri (Eksikliği 40/1-ı: {p_40i}).
+              • <strong>≥ 30 HP (Beygir Gücü) kurulu motor gücü veya ≥ 10 Çalışan:</strong> Un, ekmek/unlu mamul, yağ, bal/şekerleme, içecek, meyve-sebze işleme tesislerinde zorunlu teknik personel (Gıda/Ziraat/Kimya Müh., Vet. Hekim) bulundurulur (<strong>5996 m. 40/1-ı — Zorunlu teknik personel çalıştırmama cezası: {p_40i}</strong>).
             </div>
           </div>
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#064E3B">2</span> TESCİL EVRAKLARI &amp; 30 GÜN KURALI</div>
             <div class="p-tekerrur" style="margin-top:0">
-              Diploma sureti, SGK işe giriş bildirgesi ve noter/oda onaylı sözleşme GGBS'ye işlenir. Personel ayrılırsa işletme <strong>30 gün içinde</strong> yenisini bildirmek zorundadır.
+              Diploma sureti, SGK işe giriş bildirgesi ve noter/oda onaylı sözleşme GGBS'ye işlenir. Personel ayrılırsa işletme <strong>30 gün içinde</strong> yenisini bildirmek zorundadır; bildirilmezse <strong>5996 m. 40/1-ı (Zorunlu teknik personel çalıştırmama cezası: {p_40i})</strong> uygulanır.
             </div>
           </div>
           <div class="page-foot">Bölüm 1 — 6 —</div>
@@ -372,13 +372,13 @@ def build_sube_pages(fines, year):
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#9A3412">1</span> İTHALAT RESMİ KONTROLÜ (5996 m. 34 &amp; 41/1-ı)</div>
             <div class="p-tekerrur" style="margin-top:0">
-              5996 m. 34 gereği ithalatta GGBS ön bildirim, gümrük beyannamesi ve analiz raporu incelenir; uygunsuz veya kaçak ithal ürünü piyasadan toplamayanlara <strong>41/1-ı ({p_41i_ith})</strong> idari para cezası uygulanır ve ürün mahrecine iade edilir veya imha edilir.
+              <strong>5996 m. 34 (İthalatta resmi kontrol ve uygunsuz ürünü toplama zorunluluğu)</strong> gereği GGBS ön bildirim, gümrük beyannamesi ve analiz raporu incelenir; uygunsuz veya kaçak ithal ürünü piyasadan toplamayanlara <strong>41/1-ı (İthal ürünü toplamama cezası: {p_41i_ith})</strong> uygulanır ve ürün mahrecine iade edilir veya imha edilir.
             </div>
           </div>
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#0A2E52">2</span> TAKVİYE EDİCİ GIDA ONAYI (5996 m. 28/1)</div>
             <div class="p-tekerrur" style="margin-top:0">
-              5996 m. 28/1 gereği takviye edici gıdalar bileşen listesi, etken madde dozajı ve Türkçe etiketle GGBS'den onay numarası alınmadan piyasaya sürülemez; onaysız arzda <strong>40/1-ğ ({p_40g_onay})</strong> idari para cezası uygulanır ve ürünlere el konulur.
+              <strong>5996 m. 28/1 (Takviye edici gıda onay zorunluluğu)</strong> gereği takviye edici gıdalar bileşen listesi, etken madde dozajı ve Türkçe etiketle GGBS'den onay numarası alınmadan piyasaya sürülemez; onaysız arzda <strong>40/1-ğ (Onaysız takviye edici gıda arzı cezası: {p_40g_onay})</strong> uygulanır ve ürünlere el konulur.
             </div>
           </div>
           <div class="ref-card">
@@ -416,7 +416,7 @@ def build_sube_pages(fines, year):
               <div class="tier-box tier-red"><div class="tier-lbl">Gece (4250 m. 6/5)</div><div class="tier-val" style="color:#8B1313">{p_4250_gec}+</div></div>
             </div>
             <div class="p-tekerrur" style="margin-top:0">
-              TADAB satış/nargile belgesi (4733 8/5-ı: {p_4733_nar}) ve okul/ibadethane 100 m mesafe kontrol edilir. <strong>4733 SK itiraz:</strong> 15 gün <strong>İdare Mahkemesi</strong>; <strong>4250 SK itiraz:</strong> 15 gün <strong>Sulh Ceza</strong> (18 yaş altında TCK m. 194 Savcılık).
+              TADAB satış/nargile belgesi (<strong>4733 8/5-ı — Sunum Uygunluk Belgesiz nargile cezası: {p_4733_nar}</strong>) ve okul/ibadethane 100 m mesafe kontrol edilir. <strong>4733 SK itiraz:</strong> 15 gün <strong>İdare Mahkemesi</strong>; <strong>4250 SK (22:00–06:00 gece alkol yasağı) itiraz:</strong> 15 gün <strong>Sulh Ceza</strong> (18 yaş altında TCK m. 194 Savcılık).
             </div>
           </div>
           <div class="ref-card">
