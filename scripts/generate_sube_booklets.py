@@ -279,16 +279,14 @@ def build_sube_pages(fines, year):
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#8B1313">1</span> HANGİ İŞLETMELERDE ZORUNLU? (5996 m. 22/7 &amp; Ek-1)</div>
             <div class="p-tekerrur" style="margin-top:0">
-              <strong>5996 m. 22/7 &amp; Ek-1:</strong> Gıda ve yem işletmeleri, faaliyet alanlarına göre Kanun Ek-1'de belirtilen meslek mensuplarını (Gıda/Ziraat/Kimya Müh., Veteriner Hekim) istihdam etmek zorundadır.<br/>
               • <strong>Kapasiteden Bağımsız:</strong> Kesimhane, et/süt/su ürünleri işleme, yemek fabrikası, takviye gıda, bebek maması, yem fabrikası.<br/>
-              • <strong>≥ 30 HP (Beygir Gücü) kurulu motor gücü veya ≥ 10 Çalışan:</strong> Un, ekmek/unlu mamul, yağ, bal/şekerleme, içecek, meyve-sebze işleme tesisleri.<br/>
-              <strong>5996 m. 40/1-ı:</strong> Ek-1'de belirtilen zorunlu teknik personeli çalıştırmayan işletmelere <strong>{p_40i}</strong> idari para cezası uygulanır.
+              • <strong>≥ 30 HP (Beygir Gücü) kurulu motor gücü veya ≥ 10 Çalışan:</strong> Un, ekmek/unlu mamul, yağ, bal/şekerleme, içecek, meyve-sebze işleme tesisleri.
             </div>
           </div>
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#064E3B">2</span> TESCİL EVRAKLARI &amp; 30 GÜN KURALI</div>
             <div class="p-tekerrur" style="margin-top:0">
-              Diploma sureti, SGK işe giriş bildirgesi ve noter/oda onaylı sözleşme GGBS'ye işlenir. Personel ayrılırsa işletme <strong>30 gün içinde</strong> yenisini bildirmek zorundadır; bildirilmezse <strong>5996 m. 40/1-ı (Zorunlu teknik personel çalıştırmama cezası: {p_40i})</strong> uygulanır.
+              Diploma sureti, SGK işe giriş bildirgesi ve noter/oda onaylı sözleşme GGBS'ye işlenir. Personel ayrılırsa işletme <strong>30 gün içinde</strong> yenisini bildirmek zorundadır.
             </div>
           </div>
           <div class="mini-note">
@@ -334,7 +332,12 @@ def build_sube_pages(fines, year):
           <div class="mini-note">
             <strong>İlgili Mevzuat:</strong> Resmi Kontroller Yön. m. 19–28: Numune 2 takım alınır; analiz sonucuna 7 gün içinde itiraz edilirse şahit numune UGRL'ye gönderilir.<br/>
             <strong>Form:</strong> Alo 174 Formu, Numune Alma Tutanağı, Mühürlü Etiket.<br/>
-            <strong>7201 SK &amp; İPC:</strong> 7201 SK (imza/PTT/KEP tebliğ) ile; 41/1-a (Hijyen: {p_41a_per}–{p_41a_ur}), 40/1-j (Kodeks: {p_40j}), 40/1-d (Kalıntı: {p_40d_ur}), 40/1-l (Tağşiş: %1 Ciro), 40/1-a (Zararlı: 1–5 Yıl Hapis).
+            <strong>7201 SK:</strong> İPC kararının imza/PTT/KEP ile resmî tebliği.<br/>
+            <strong>41/1-a:</strong> Hijyen/mikrobiyolojik ihlal cezası: <strong>{p_41a_per}–{p_41a_ur}</strong><br/>
+            <strong>40/1-j:</strong> Kodeks/katkı aykırılığı cezası: <strong>{p_40j}</strong><br/>
+            <strong>40/1-d:</strong> Kalıntı/bulaşan cezası: <strong>{p_40d_ur}</strong><br/>
+            <strong>40/1-l:</strong> Taklit/tağşiş cezası: <strong>%1 Ciro (Alt {p_40l_ur_alt}+)</strong><br/>
+            <strong>40/1-a:</strong> Sağlığa zararlı gıda: <strong>1–5 Yıl Hapis</strong>
           </div>
           <div class="page-foot">Bölüm 2 — 7 —</div>
         </section>
@@ -372,12 +375,14 @@ def build_sube_pages(fines, year):
           <div class="ref-card">
             <div class="ref-h"><span class="nb" style="background:#8B1313">2</span> İHRACATTAN GERİ DÖNEN ÜRÜNLER &amp; RASFF</div>
             <div class="p-tekerrur" style="margin-top:0">
-              Sınırda reddedilen veya RASFF bildirimi alan ürünler gümrükte resmi kontrole alınır; analiz uygunsuz çıkarsa ürün <strong>imha edilir</strong> veya mevzuata uygunsa <strong>yem olarak değerlendirilir</strong> (40/1-m: {p_40m} • 41/1-ı: {p_41i_ith}).
+              Sınırda reddedilen veya RASFF bildirimi alan ürünler gümrükte resmi kontrole alınır; analiz uygunsuz çıkarsa ürün <strong>imha edilir</strong> veya mevzuata uygunsa <strong>yem olarak değerlendirilir</strong>.
             </div>
           </div>
           <div class="mini-note">
             <strong>İlgili Mevzuat:</strong> 5996 m. 34 ve İhracat Yön.: GGBS ön bildirimi, alıcı ülke/Türk mevzuatı kontrolü ve analiz sonrası sertifika düzenlenir.<br/>
-            <strong>Form:</strong> İhracat Sağlık Sertifikası (mühür + hologram); geri dönen üründe Resmi Kontrol + İmha/Yem Tutanağı tutulur.
+            <strong>Form:</strong> İhracat Sağlık Sertifikası (mühür + hologram); geri dönen üründe Resmi Kontrol + İmha/Yem Tutanağı tutulur.<br/>
+            <strong>40/1-m:</strong> Acil toplatma / RASFF kararına uymama cezası: <strong>{p_40m}</strong><br/>
+            <strong>41/1-ı:</strong> Uygunsuz ürünü toplamama cezası: <strong>{p_41i_ith}</strong>
           </div>
           <div class="page-foot">Bölüm 2 — 8 —</div>
         </section>
@@ -453,7 +458,7 @@ def build_sube_pages(fines, year):
               <div class="tier-box tier-red"><div class="tier-lbl">Gece (4250 m. 6/5)</div><div class="tier-val" style="color:#8B1313">{p_4250_gec}+</div></div>
             </div>
             <div class="p-tekerrur" style="margin-top:0">
-              TADAB satış/nargile belgesi (<strong>4733 8/5-ı — Sunum Uygunluk Belgesiz nargile cezası: {p_4733_nar}</strong>) ve okul/ibadethane 100 m mesafe kontrol edilir. <strong>4733 SK itiraz:</strong> 15 gün <strong>İdare Mahkemesi</strong>; <strong>4250 SK (22:00–06:00 gece alkol yasağı) itiraz:</strong> 15 gün <strong>Sulh Ceza</strong> (18 yaş altında TCK m. 194 Savcılık).
+              TADAB satış/nargile belgesi ve okul/ibadethane 100 m mesafe kontrol edilir. <strong>4733 SK itiraz:</strong> 15 gün <strong>İdare Mahkemesi</strong>; <strong>4250 SK itiraz:</strong> 15 gün <strong>Sulh Ceza</strong> (18 yaş altında TCK m. 194 Savcılık).
             </div>
           </div>
           <div class="ref-card">
@@ -464,13 +469,16 @@ def build_sube_pages(fines, year):
               <div class="tier-box"><div class="tier-lbl">Organik (5262 m. 12)</div><div class="tier-val" style="color:#064E3B">{p_5262_org}</div></div>
             </div>
             <div class="p-tekerrur" style="margin-top:0">
-              Yetkili Kontrol ve Sertifikasyon Kuruluşu (KSK) sertifikası olmadan bir ürünü "organik", "ekolojik" veya "biyolojik" adıyla satan, reklamını yapan ya da piyasaya sürenlere <strong>5262 sayılı Organik Tarım Kanunu m. 12/1</strong> uyarınca idari para cezası (<strong>{p_5262_org}</strong>) uygulanır ve ürünler piyasadan toplatılır. Onaysız GDO'lu yem veya gıdada ise <strong>5977 sayılı Kanun</strong> gereği ürüne el konulur ve Cumhuriyet Savcılığına suç duyurusunda bulunulur.
+              Yetkili Kontrol ve Sertifikasyon Kuruluşu (KSK) sertifikası olmadan bir ürünü "organik", "ekolojik" veya "biyolojik" adıyla satanlar hakkında ürün toplatma ve İPC uygulanır. Onaysız GDO'lu yem veya gıdada ise ürüne el konulur ve Cumhuriyet Savcılığına suç duyurusunda bulunulur.
             </div>
           </div>
           <div class="mini-note">
             <strong>İlgili Mevzuat:</strong> 4733 &amp; 4250 SK (alkol/tütün), 5977 SK (GDO), 5262 m. 12/1 (organik) hükümleri uygulanır.<br/>
             <strong>Form:</strong> TADAB Tespit + El Koyma Tutanağı, İPC Kararı, Savcılık Suç Duyurusu.<br/>
-            <strong>İtiraz &amp; Ceza:</strong> 4733 SK (15 gün İdare Mah.), 4250 &amp; 5996 SK (15 gün Sulh Ceza); 5262 m. 12/1 ({p_5262_org}).
+            <strong>4733 8/5-ı:</strong> Sunum Uygunluk Belgesiz nargile cezası: <strong>{p_4733_nar}</strong><br/>
+            <strong>4250 m. 6/5:</strong> 22:00–06:00 gece alkol satışı cezası: <strong>{p_4250_gec}+</strong><br/>
+            <strong>5262 m. 12/1:</strong> Sertifikasız organik satış cezası: <strong>{p_5262_org}</strong> + toplatma<br/>
+            <strong>5977 m. 15:</strong> Onaysız GDO yem/gıda: <strong>5–12 Yıl Hapis</strong> + el koyma + Savcılık
           </div>
           <div class="page-foot">Bölüm 2 — 10 —</div>
         </section>
@@ -555,7 +563,7 @@ def build_sube_pages(fines, year):
         ("Pastörizasyon/HACCP", "72°C/15 sn, fosfataz ve HACCP kayıtları.", f"41/1-a: {p_41a_haccp}"),
         ("Antibiyotik / M1", "Antibiyotik, Aflatoksin M1, su katma kontrolü.", f"40/1-d: {p_40d_ur}"),
         ("Bitkisel Yağ/Nişasta", "Peynir/tereyağında bitkisel yağ veya nişasta tağşişi.", f"40/1-l: {p_40l_ur_alt}+"),
-    ], f"<strong>Formlar:</strong> GGBS Üretim Formu + Numune Tutanağı + Ağır ihlalde Mühürleme.<br/><strong>Maddeler:</strong> 41/1-b: Onaysız çalışma ({p_41b_ur}) • 40/1-ı: Ek-1 personel eksikliği ({p_40i}) • 41/1-a: Hijyen/HACCP ({p_41a_ur}) • 40/1-d: Kalıntı/bulaşan ({p_40d_ur}) • 40/1-l: Tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+).", "Süt, Mandıra ve Süt Toplama Denetimi", "ONAY • SOĞUK ZİNCİR • TAĞŞİŞ", f"{p_41a_ur} | {p_41b_ur} | %1 Ciro", [
+    ], f"<strong>Formlar:</strong> GGBS Üretim Formu + Numune Tutanağı + Ağır ihlalde Mühürleme.<br/><strong>41/1-b:</strong> Onaysız çalışma ({p_41b_ur})<br/><strong>40/1-ı:</strong> Ek-1 personel eksikliği ({p_40i})<br/><strong>41/1-a:</strong> Hijyen/HACCP ({p_41a_ur})<br/><strong>40/1-d:</strong> Kalıntı/bulaşan ({p_40d_ur})<br/><strong>40/1-l:</strong> Tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+)", "Süt, Mandıra ve Süt Toplama Denetimi", "ONAY • SOĞUK ZİNCİR • TAĞŞİŞ", f"{p_41a_ur} | {p_41b_ur} | %1 Ciro", [
         f"Onay Belgesi (41/1-b: {p_41b_ur}) ve Ek-1 Personel (40/1-ı: {p_40i}) ilk kontrol noktasıdır.",
         "Çiğ süt ≤ +4°C/+6°C, pastörizasyon (72°C/15 sn), antibiyotik ve Aflatoksin M1 kontrol edilir.",
         f"Peynir/tereyağında bitkisel yağ/nişasta tespiti 40/1-l (%1 ciro, Alt: {p_40l_ur_alt}) + ifşadır."
@@ -568,7 +576,7 @@ def build_sube_pages(fines, year):
         ("Tür Tespiti & MAE", "Tek tırnaklı/kanatlı/MAE/soya tağşişi.", f"40/1-l: {p_40l_ur_alt}+"),
         ("Soğuk Zincir", "Kırmızı ≤ +7°C, kanatlı ≤ +4°C, kıyma ≤ +2°C, balık 0/+2°C.", f"41/1-a: {p_41a_per}/{p_41a_ur}"),
         ("Bozulmuş / Kaçak", "Kokuşmuş veya menşesiz et/balığa derhal el konulur.", f"41/1-d: {p_41d_stt}"),
-    ], f"<strong>Formlar:</strong> Resmi Kontrol + Tür/MAE Numune + El Koyma/İmha Tutanağı.<br/><strong>Maddeler:</strong> 41/1-b,c: Onaysız/Kayıtsız ({p_41c_per}–{p_41b_ur}) • 40/1-j: Kodeks/hazır kıyma ({p_40j}) • 40/1-ğ: İzlenebilirlik ({p_40g_izl}) • 40/1-l: Tür tağşişi (%1 Ciro) • 41/1-d: Bozulmuş gıda ({p_41d_stt}).", "Kasap, Et İşleme, Kesimhane ve Balık Denetimi", "HAZIR KIYMA • DAMGA • TÜR TAĞŞİŞİ", f"{p_40j} | {p_41b_ur} | %1 Ciro", [
+    ], f"<strong>Formlar:</strong> Resmi Kontrol + Tür/MAE Numune + El Koyma/İmha Tutanağı.<br/><strong>41/1-b,c:</strong> Onaysız/Kayıtsız ({p_41c_per}–{p_41b_ur})<br/><strong>40/1-j:</strong> Kodeks/hazır kıyma ({p_40j})<br/><strong>40/1-ğ:</strong> İzlenebilirlik ({p_40g_izl})<br/><strong>40/1-l:</strong> Tür tağşişi (%1 Ciro)<br/><strong>41/1-d:</strong> Bozulmuş gıda ({p_41d_stt})", "Kasap, Et İşleme, Kesimhane ve Balık Denetimi", "HAZIR KIYMA • DAMGA • TÜR TAĞŞİŞİ", f"{p_40j} | {p_41b_ur} | %1 Ciro", [
         f"Kasapta hazır kıyma (40/1-j: {p_40j}) ve kesimhane sağlık damgası/fatura (40/1-ğ: {p_40g_izl}) aranır.",
         f"Et/sucukta tür karıştırma veya MAE tespiti 40/1-l (%1 ciro, Alt: {p_40l_ur_alt}) + ifşadır.",
         f"Taze balık 0/+2°C buzlu olmalı; kokuşmuş ürüne el konulur (41/1-d: {p_41d_stt})."
@@ -581,7 +589,7 @@ def build_sube_pages(fines, year):
         ("Baklava / Çikolata", "Bezelye/yer fıstığı, margarin, ilaç etken maddesi.", f"40/1-l: {p_40l_ur_alt}+ / 40/1-a: Adli"),
         ("Baharat / Çay", "Sudan boyası/gıda boyası, aflatoksin, ağır metal.", f"40/1-a: 1–5 Yıl / 40/1-l: {p_40l_ur_alt}+"),
         ("Ek-1 & HACCP", "≥ 30 HP veya ≥ 10 çalışanda Ek-1 + Kayıt + HACCP.", f"40/1-ı: {p_40i}"),
-    ], f"<strong>Formlar:</strong> GGBS Üretim Formu + Numune + Yasaklı boya/ilaçta Savcılık Suç Duyurusu.<br/><strong>Maddeler:</strong> 40/1-l: Taklit/tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+) • 40/1-d: Kalıntı/aflatoksin ({p_40d_ur}) • 40/1-j: Kodeks ({p_40j}) • 40/1-a: Sağlığa zararlı (1–5 Yıl Hapis) • 40/1-ı: Ek-1 ({p_40i}).", "Gıda İmalathaneleri Saha Denetim Rehberi", "YAĞ • BAL • TAHİN • TATLI • BAHARAT", f"{p_40j} | {p_40l_ur_alt}+ | Adli", [
+    ], f"<strong>Formlar:</strong> GGBS Üretim Formu + Numune + Yasaklı boya/ilaçta Savcılık Suç Duyurusu.<br/><strong>40/1-l:</strong> Taklit/tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+)<br/><strong>40/1-d:</strong> Kalıntı/aflatoksin ({p_40d_ur})<br/><strong>40/1-j:</strong> Kodeks ({p_40j})<br/><strong>40/1-a:</strong> Sağlığa zararlı (1–5 Yıl Hapis)<br/><strong>40/1-ı:</strong> Ek-1 ({p_40i})", "Gıda İmalathaneleri Saha Denetim Rehberi", "YAĞ • BAL • TAHİN • TATLI • BAHARAT", f"{p_40j} | {p_40l_ur_alt}+ | Adli", [
         "Zeytinyağında tohum yağı, balda C4/şurup, tahinde yabancı yağ, baharatta boya öncelikli tağşiş alanlarıdır.",
         "İlaç etken maddesi (sildenafil vb.) veya Sudan boyası tespitinde 40/1-a (1–5 yıl hapis + Savcılık) uygulanır.",
         f"≥ 30 HP veya ≥ 10 çalışanlı imalathanede Ek-1 (40/1-ı: {p_40i}) ve HACCP (41/1-a: {p_41a_haccp}) şarttır."
@@ -594,7 +602,7 @@ def build_sube_pages(fines, year):
         ("Pasta Soğuk Zincir", "Yaş pasta/sütlü tatlı ≤ +4°C dolapta tutulmalı.", f"41/1-a: {p_41a_ur}"),
         ("Kızartma Yağı", "Lokma/tulumba yağında polar madde ≤ %25.", f"41/1-a: {p_41a_ur}"),
         ("Karekod & Alerjen", "Karekod görünür; gluten/süt/fındık alerjen bilgisi.", f"41/1-e: {p_41e_qr}"),
-    ], f"<strong>Formlar:</strong> GGBS Üretim/Satış Formu + Süre Verme + Ağır hamurhanede Durdurma.<br/><strong>Maddeler:</strong> 41/1-c: Kayıtsız ({p_41c_ur}) • 40/1-ı: Ek-1 ({p_40i}) • 41/1-a: Hijyen/soğuk zincir ({p_41a_per}–{p_41a_ur}) • 40/1-j: Ekmek tuz/kodeks ({p_40j}) • 41/1-e: Karekod ({p_41e_qr}).", "Fırın, Pastane ve Unlu Mamuller Denetimi", "EKMEK TEB. (2012/2) • POLAR %25", f"{p_41a_per} | {p_41a_ur} | {p_40i}", [
+    ], f"<strong>Formlar:</strong> GGBS Üretim/Satış Formu + Süre Verme + Ağır hamurhanede Durdurma.<br/><strong>41/1-c:</strong> Kayıtsız ({p_41c_ur})<br/><strong>40/1-ı:</strong> Ek-1 ({p_40i})<br/><strong>41/1-a:</strong> Hijyen/soğuk zincir ({p_41a_per}–{p_41a_ur})<br/><strong>40/1-j:</strong> Ekmek tuz/kodeks ({p_40j})<br/><strong>41/1-e:</strong> Karekod ({p_41e_qr})", "Fırın, Pastane ve Unlu Mamuller Denetimi", "EKMEK TEB. (2012/2) • POLAR %25", f"{p_41a_per} | {p_41a_ur} | {p_40i}", [
         f"Ambalajsız ekmek kapalı dolap ve maşa/eldivenle satılmalı, tuz ≤ %1,5 olmalı (40/1-j: {p_40j}).",
         f"Kremalı pasta ≤ +4°C, kızartma yağı polar madde ≤ %25 olmalıdır (41/1-a: {p_41a_ur}).",
         f"≥ 30 HP veya ≥ 10 çalışanda Ek-1 personel (40/1-ı: {p_40i}) ve Karekod (41/1-e: {p_41e_qr}) kontrol edilir."
@@ -607,7 +615,7 @@ def build_sube_pages(fines, year):
         ("Kızartma Yağı", "Fritöz yağında polar madde ≤ %25.", f"41/1-a: {p_41a_ur}"),
         ("Menü / Tağşiş", "Menüdeki et/tereyağı ile sunulan ürün uyumlu olmalı.", f"40/1-l: {p_40l_pr_alt}+"),
         ("Yemek Fab. Ek-1", "Yemek fabrikalarında kapasiteden bağımsız Ek-1 + HACCP.", f"40/1-ı: {p_40i}"),
-    ], f"<strong>Formlar:</strong> GGBS Toplu Tüketim Formu + 72 saat şahit numune + STT'de El Koyma.<br/><strong>Maddeler:</strong> 41/1-c,e: Kayıt &amp; Karekod ({p_41e_qr}) • 41/1-a: Şahit/sıcaklık/polar ({p_41a_ur}) • 40/1-l: Menü tağşişi (%1 Ciro, Alt {p_40l_pr_alt}+) • 40/1-ı: Ek-1 ({p_40i}).", "Lokanta, Otel, Kafe ve Yemek Fabrikaları Denetimi", "72 SAAT ŞAHİT • ≥ +63°C / ≤ +4°C", f"{p_41e_qr} | {p_41a_ur} | {p_40i}", [
+    ], f"<strong>Formlar:</strong> GGBS Toplu Tüketim Formu + 72 saat şahit numune + STT'de El Koyma.<br/><strong>41/1-c,e:</strong> Kayıt &amp; Karekod ({p_41e_qr})<br/><strong>41/1-a:</strong> Şahit/sıcaklık/polar ({p_41a_ur})<br/><strong>40/1-l:</strong> Menü tağşişi (%1 Ciro, Alt {p_40l_pr_alt}+)<br/><strong>40/1-ı:</strong> Ek-1 ({p_40i})", "Lokanta, Otel, Kafe ve Yemek Fabrikaları Denetimi", "72 SAAT ŞAHİT • ≥ +63°C / ≤ +4°C", f"{p_41e_qr} | {p_41a_ur} | {p_40i}", [
         "Otel ve yemek fabrikalarında 72 saat şahit numune, sıcak ≥ +63°C, soğuk ≤ +4°C ve ≤ %25 polar şarttır.",
         f"Yemek fabrikalarında kapasiteden bağımsız Ek-1 (40/1-ı: {p_40i}) ve HACCP (41/1-a: {p_41a_haccp}) zorunludur.",
         f"Karekod (41/1-e: {p_41e_qr}) görünür olmalı; menü-ürün uyumsuzluğu 40/1-l tağşiş kapsamındadır."
@@ -620,7 +628,7 @@ def build_sube_pages(fines, year):
         ("Yumurta (2014/55)", "Yetiştirme kodu (0–3) + işletme no damgası ve 28 gün.", f"40/1-j: {p_40j}"),
         ("Manav & Pazar", "Pestisit kalıntısı; pazarda ambalajsız süt/et yasak.", f"40/1-d: {p_40d_ur} / 41/1-a: {p_41a_per}"),
         ("Organik & Fatura", "Sertifikasız 'organik' yasak; alış faturası ibrazı şart.", f"5262: {p_5262_org} / 40/1-ğ: {p_40g_izl}"),
-    ], f"<strong>Formlar:</strong> GGBS Satış Formu + STT'de El Koyma/İmha + Mülkiyetin Kamuya Geçirilmesi.<br/><strong>Maddeler:</strong> 41/1-c,e: Karekod ({p_41e_qr}) • 41/1-d: STT/bozulmuş ({p_41d_stt}) • 41/1-a: Hijyen ({p_41a_per}) • 40/1-j: Yumurta ({p_40j}) • 40/1-d: Kalıntı ({p_40d_ur}) • 5262 m. 12/1 ({p_5262_org}).", "Market, Bakkal, Manav, Şarküteri ve Semt Pazarı", "STT • KAREKOD • YUMURTA 28 GÜN", f"{p_41d_stt} | {p_41a_per} | {p_40g_izl}", [
+    ], f"<strong>Formlar:</strong> GGBS Satış Formu + STT'de El Koyma/İmha + Mülkiyetin Kamuya Geçirilmesi.<br/><strong>41/1-c,e:</strong> Karekod ({p_41e_qr})<br/><strong>41/1-d:</strong> STT/bozulmuş ({p_41d_stt})<br/><strong>41/1-a:</strong> Hijyen ({p_41a_per})<br/><strong>40/1-j:</strong> Yumurta ({p_40j})<br/><strong>40/1-d:</strong> Kalıntı ({p_40d_ur})<br/><strong>5262 m. 12/1:</strong> Organik ({p_5262_org})", "Market, Bakkal, Manav, Şarküteri ve Semt Pazarı", "STT • KAREKOD • YUMURTA 28 GÜN", f"{p_41d_stt} | {p_41a_per} | {p_40g_izl}", [
         f"STT geçmiş/bozulmuş üründe 41/1-d ({p_41d_stt}) + el koyma, mülkiyetin kamuya geçirilmesi ve imha uygulanır.",
         f"Yumurtada 0–3 yetiştirme kodu damgası ve 28 gün raf ömrü; alış faturası (40/1-ğ: {p_40g_izl}) kontrol edilir.",
         f"Sertifikasız ürünü 'organik' diye satana 5262 m. 12 ({p_5262_org}) + toplatma uygulanır."
@@ -633,7 +641,7 @@ def build_sube_pages(fines, year):
         ("Sağlık Beyanı", "'Zayıflatır, kansere/şekere iyi gelir' beyanı yasak.", f"40/1-k: {p_40k_tan}"),
         ("İlaç Etken Madde", "Macun/çay/kahvede sildenafil vb. tespiti adli suçtur.", f"40/1-a: 1–5 Yıl"),
         ("E-Ticaret Satışı", "İnternet/sosyal medya gıda satıcısı Kayıt Belgesi alır.", f"41/1-c: {p_41c_per} / 4733: {p_4733_bel}+"),
-    ], f"<strong>Formlar:</strong> Okul Kantini Formu + Onaysız takviyede El Koyma + E-Ticaret ekran görüntüsü.<br/><strong>Maddeler:</strong> 41/1-a: Kantin/hijyen ({p_41a_per}) • 41/1-e: Karekod ({p_41e_qr}) • 40/1-ğ: Onaysız takviye ({p_40g_onay}) • 40/1-k: Sağlık beyanı ({p_40k_tan}) • 40/1-a: İlaç etken (1–5 Yıl Hapis).", "Okul Kantinleri, Aktarlar ve E-Ticaret Denetimi", "KANTİN • TAKVİYE ONAY • SAĞLIK BEYANI", f"{p_41a_per} | {p_40g_onay} | {p_40k_tan}", [
+    ], f"<strong>Formlar:</strong> Okul Kantini Formu + Onaysız takviyede El Koyma + E-Ticaret ekran görüntüsü.<br/><strong>41/1-a:</strong> Kantin/hijyen ({p_41a_per})<br/><strong>41/1-e:</strong> Karekod ({p_41e_qr})<br/><strong>40/1-ğ:</strong> Onaysız takviye ({p_40g_onay})<br/><strong>40/1-k:</strong> Sağlık beyanı ({p_40k_tan})<br/><strong>40/1-a:</strong> İlaç etken (1–5 Yıl Hapis)", "Okul Kantinleri, Aktarlar ve E-Ticaret Denetimi", "KANTİN • TAKVİYE ONAY • SAĞLIK BEYANI", f"{p_41a_per} | {p_40g_onay} | {p_40k_tan}", [
         f"Okul kantinlerinde yasaklı gıda ve eğitim eksikliği 41/1-a ({p_41a_per}); Karekod (41/1-e: {p_41e_qr}) zorunludur.",
         f"Onaysız takviye edici gıda satışı 40/1-ğ ({p_40g_onay}) + el koymadır.",
         f"Hastalık tedavi beyanı 40/1-k ({p_40k_tan}); ilaç etken maddesi 40/1-a (1–5 yıl hapis + Savcılık) kapsamındadır."
@@ -646,7 +654,7 @@ def build_sube_pages(fines, year):
         ("Gıda Nakil Araçları", "Frigorifik kasa, sıcaklık ve sevk irsaliyesi (yol).", f"41/1-a: {p_41a_ur} / 40/1-ğ: {p_40g_izl}"),
         ("İthalat / Geri Dönen", "Kaçak/uygunsuz ithal ürünü toplamama (m. 34).", f"41/1-ı: {p_41i_ith}"),
         ("RASFF / Acil Durum", "Hızlı uyarı ve acil toplatma kararına uymama.", f"40/1-m: {p_40m}"),
-    ], f"<strong>Formlar:</strong> Depo/Nakil Formu + Kolluk destekli yol tutanağı + İade/İmha Tutanağı.<br/><strong>Maddeler:</strong> 41/1-b: Onaysız depo ({p_41b_dep}) • 41/1-a: Termograf/istif ({p_41a_ur}) • 40/1-ğ: İzlenebilirlik ({p_40g_izl}) • 41/1-ı: İthalat ({p_41i_ith}) • 40/1-m: Acil toplatma ({p_40m}).", "Soğuk Hava Depoları, Nakil ve İthalat/İhracat", "ONAY • TERMOGRAF • YOL DENETİMİ", f"{p_41a_ur} | {p_41b_dep} | {p_41i_ith}", [
+    ], f"<strong>Formlar:</strong> Depo/Nakil Formu + Kolluk destekli yol tutanağı + İade/İmha Tutanağı.<br/><strong>41/1-b:</strong> Onaysız depo ({p_41b_dep})<br/><strong>41/1-a:</strong> Termograf/istif ({p_41a_ur})<br/><strong>40/1-ğ:</strong> İzlenebilirlik ({p_40g_izl})<br/><strong>41/1-ı:</strong> İthalat ({p_41i_ith})<br/><strong>40/1-m:</strong> Acil toplatma ({p_40m})", "Soğuk Hava Depoları, Nakil ve İthalat/İhracat", "ONAY • TERMOGRAF • YOL DENETİMİ", f"{p_41a_ur} | {p_41b_dep} | {p_41i_ith}", [
         f"Hayvansal soğuk hava depoları Onay Belgesine tabidir (41/1-b: {p_41b_dep}); +4°C/-18°C termograf kayıtları incelenir.",
         f"Nakil araçlarında frigorifik kasa, sıcaklık ve sevk irsaliyesi kontrol edilir (41/1-a: {p_41a_ur} • 40/1-ğ: {p_40g_izl}).",
         f"Kaçak/uygunsuz ithal ürünü toplamayanlara 41/1-ı ({p_41i_ith}) + mahrecine iade veya imha uygulanır."
@@ -659,7 +667,7 @@ def build_sube_pages(fines, year):
         ("Yem Fab. Onay/Ek-1", "Yem fabrikası Onay, HACCP ve Ek-1 Ziraat/Vet. şart.", f"41/1-b: {p_41b_ur} / 40/1-ı: {p_40i}"),
         ("Yem Bayisi & Etiket", "Kayıt Belgesi, onay no, SKT ve protein/kül beyanı.", f"41/1-c: {p_41c_per} / 40/1-k: {p_40k_tan}"),
         ("Zararlı Yem & GDO", "Aflatoksin B1/zararlı yem (40/1-b); onaysız GDO (5977).", f"{p_40b} / 5–12 Yıl"),
-    ], f"<strong>İtiraz Farkı:</strong> 4733 SK → <strong>15 gün İdare Mahkemesi</strong>; 4250 &amp; 5996 SK → <strong>15 gün Sulh Ceza</strong>.<br/><strong>Maddeler:</strong> 4733: Belgesiz/nargile ({p_4733_bel}+ / {p_4733_nar}) • 4250: Gece alkol ({p_4250_gec}+) • 41/1-b,c: Yem Onay/Kayıt ({p_41b_ur} / {p_41c_per}) • 40/1-b: Zararlı yem ({p_40b}) • 5977: GDO (5–12 Yıl).", "Alkol–Tütün–Nargile ve Yem İşletmeleri Denetimi", "TADAB (4733/4250) • YEM • GDO (5977)", f"{p_4733_bel}+ | {p_4250_gec} | {p_40b}", [
+    ], f"<strong>İtiraz Farkı:</strong> 4733 SK → <strong>15 gün İdare Mahkemesi</strong>; 4250 &amp; 5996 SK → <strong>15 gün Sulh Ceza</strong>.<br/><strong>4733:</strong> Belgesiz/nargile ({p_4733_bel}+ / {p_4733_nar})<br/><strong>4250:</strong> Gece alkol ({p_4250_gec}+)<br/><strong>41/1-b,c:</strong> Yem Onay/Kayıt ({p_41b_ur} / {p_41c_per})<br/><strong>40/1-b:</strong> Zararlı yem ({p_40b})<br/><strong>5977 m. 15:</strong> GDO (5–12 Yıl Hapis)", "Alkol–Tütün–Nargile ve Yem İşletmeleri Denetimi", "TADAB (4733/4250) • YEM • GDO (5977)", f"{p_4733_bel}+ | {p_4250_gec} | {p_40b}", [
         f"TADAB belgesiz satış ({p_4733_bel}+) ve nargile ({p_4733_nar}) cezalarına itiraz 15 gün İdare Mahkemesidir.",
         f"22:00–06:00 alkol satışı ({p_4250_gec}+) ve 18 yaş altı satış (TCK 194) Sulh Ceza / Savcılık kapsamındadır.",
         f"Yem fabrikalarında Onay (41/1-b: {p_41b_ur}), Ek-1 ({p_40i}), zararlı yem ({p_40b}) ve GDO (5977) denetlenir."
@@ -681,7 +689,8 @@ def build_sube_pages(fines, year):
             </tbody>
           </table>
           <div class="mini-note">
-            <strong>Sevk Kuralı:</strong> Numune 2 takım (asıl ve şahit) olarak mühürlü alınır; 3±2°C soğutmalı veya ≤ -18°C donmuş kaplarda, hafta sonu veya resmî tatil öncesi kargoda beklemeyecek şekilde Numune Alma Tutanağı ile laboratuvara sevk edilir.
+            <strong>Sevk Kuralı:</strong> Numune 2 takım (asıl + şahit) mühürlü alınır; 3±2°C soğutmalı veya ≤ -18°C donmuş kaplarda tutanakla sevk edilir.<br/>
+            <strong>Resmi Kont. Yön. m. 28:</strong> İşletmeci analiz sonucunun tebliğinden itibaren <strong>7 gün içinde</strong> (ücreti kendisine ait) şahit numuneye itiraz edebilir; numune UGRL'ye gider ve UGRL sonucu kesindir.
           </div>
           <div class="page-foot">Laboratuvar &amp; Analiz — 21 —</div>
         </section>
@@ -716,7 +725,10 @@ def build_sube_pages(fines, year):
             </tbody>
           </table>
           <div class="mini-note">
-            <strong>Kamuoyu İfşası:</strong> 5996 m. 40/1-l kapsamındaki tüm taklit ve tağşiş tespitleri laboratuvar analizi kesinleşince <b>guvenilirgida.tarimorman.gov.tr</b> adresinde kamuoyuna ilan edilir ve işletmeye yıllık gayrisafi gelirinin %1'i oranında İPC uygulanır.
+            <strong>Kamuoyu İfşası:</strong> 40/1-l tespitleri analiz kesinleşince <b>guvenilirgida.tarimorman.gov.tr</b> adresinde ilan edilir.<br/>
+            <strong>40/1-j:</strong> Kodeks/katkı limitine aykırılık cezası: <strong>{p_40j}</strong><br/>
+            <strong>40/1-a:</strong> Sağlığa zararlı gıda/katkı: <strong>1–5 Yıl Hapis</strong><br/>
+            <strong>40/1-l:</strong> Taklit/tağşiş cezası: <strong>%1 Ciro (Alt {p_40l_ur_alt}+)</strong>
           </div>
           <div class="page-foot">Katkı &amp; Tağşiş — 22 —</div>
         </section>
@@ -752,9 +764,10 @@ def build_sube_pages(fines, year):
             </div>
           </div>
           <div class="mini-note">
-            <strong>İlgili Mevzuat:</strong> 5262 m. 12/1 (sertifikasız organik satışta toplatma + İPC) ve 6769 SMK m. 49 (coğrafi işaret denetimi) uygulanır.<br/>
+            <strong>İlgili Mevzuat:</strong> Sertifikasız organik satışta toplatma + İPC; coğrafi işaret denetim komisyonu.<br/>
             <strong>Form:</strong> Resmi Kontrol Raporu, Piyasadan Toplatma Tutanağı, İPC Kararı.<br/>
-            <strong>Ceza:</strong> 5262 m. 12/1 ({p_5262_org}) / 40/1-l (Taklit-tağşiş %1 ciro, Alt {p_40l_ur_alt}+).
+            <strong>5262 m. 12/1:</strong> Sertifikasız organik satış cezası: <strong>{p_5262_org}</strong><br/>
+            <strong>6769 m. 49 &amp; 40/1-l:</strong> Coğrafi işaret/tağşiş cezası: <strong>%1 Ciro (Alt {p_40l_ur_alt}+)</strong>
           </div>
           <div class="page-foot">Organik &amp; Coğrafi İşaret — 23 —</div>
         </section>
@@ -788,7 +801,10 @@ def build_sube_pages(fines, year):
             </tbody>
           </table>
           <div class="mini-note">
-            <strong>Memur Sorumluluğu:</strong> Kontrol görevlisi 657 sayılı Devlet Memurları Kanunu ve 5996 m. 31 uyarınca tarafsız hareket eder; tutanak, fotoğraf, 7201 sayılı Kanuna göre tebligat mazbatası ve GGBS kaydını eksiksiz dosyalar.
+            <strong>5996 m. 31:</strong> Kontrol görevlisi tarafsızdır; bilgi-belge ve ücretsiz numune alır.<br/>
+            <strong>5326 SK m. 17, 27:</strong> 15 gün itiraz süresi; peşin ödemede 1/4 indirim uygulanır.<br/>
+            <strong>6183 SK:</strong> Kesinleşip ödenmeyen İPC'ler tahsil için Vergi Dairesine bildirilir.<br/>
+            <strong>5996 m. 42:</strong> Mülkiyetin kamuya geçirilmesi ve İmha Komisyonu kararı.
           </div>
           <div class="page-foot">İdari &amp; Mali İşleyiş — 24 —</div>
         </section>
@@ -824,6 +840,11 @@ def build_sube_pages(fines, year):
               <tr><td><b>Alo 174 / İtiraz Süresi</b></td><td>İhbar ≤ 15 gün • Şahit analiz itirazı 7 gün</td><td>Resmi Kont. Yön.</td></tr>
             </tbody>
           </table>
+          <div class="mini-note">
+            <strong>41/1-a:</strong> Hijyen, sıcaklık, polar ve şahit numune ihlali: <strong>{p_41a_per}–{p_41a_ur}</strong><br/>
+            <strong>40/1-j:</strong> Yumurta 28 gün, ekmek tuzu, enerji içeceği kodeks ihlali: <strong>{p_40j}</strong><br/>
+            <strong>4250 m. 6–7:</strong> Gece alkol satışı ({p_4250_gec}+) ve 100 m mesafe kuralı.
+          </div>
           <div class="page-foot">Çizelge A — 25 —</div>
         </section>
         """,
@@ -858,6 +879,11 @@ def build_sube_pages(fines, year):
               <tr><td><b>Alkol / Tütün (4733 SK)</b></td><td>Tespit + El Koyma + İPC (İdare Mah.)</td><td>Kolluk tutanağı + Mülk. Kamuya</td></tr>
             </tbody>
           </table>
+          <div class="mini-note">
+            <strong>40/1-a:</strong> Sağlığa zararlı gıda (<strong>1–5 Yıl Hapis</strong>) • <strong>40/1-l:</strong> Tağşiş (<strong>%1 Ciro, Alt {p_40l_ur_alt}+</strong>)<br/>
+            <strong>41/1-a:</strong> Hijyen (<strong>{p_41a_per}–{p_41a_ur}</strong>) • <strong>41/1-b:</strong> Onaysız (<strong>{p_41b_ur}</strong>)<br/>
+            <strong>41/1-c,e:</strong> Kayıtsız/Karekod (<strong>{p_41c_per}</strong>) • <strong>41/1-d:</strong> STT (<strong>{p_41d_stt}</strong>) • <strong>41/1-ç:</strong> Engelleme (<strong>{p_41c_eng}</strong>)
+          </div>
           <div class="page-foot">Çizelge B — 26 —</div>
         </section>
         """,
