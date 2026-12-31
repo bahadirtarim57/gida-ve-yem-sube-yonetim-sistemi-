@@ -732,9 +732,9 @@ def build_sube_pages(fines, year):
           </table>
           <div class="mini-note">
             <strong>Kamuoyu İfşası:</strong> 40/1-l tespitleri analiz kesinleşince <b>guvenilirgida.tarimorman.gov.tr</b> adresinde ilan edilir.<br/>
-            <strong>40/1-j:</strong> Kodeks/katkı limitine aykırılık cezası: <strong>{p_40j}</strong><br/>
-            <strong>40/1-a:</strong> Sağlığa zararlı gıda/katkı: <strong>1–5 Yıl Hapis</strong><br/>
-            <strong>40/1-l:</strong> Taklit/tağşiş cezası: <strong>%1 Ciro (Alt {p_40l_ur_alt}+)</strong>
+            <strong>40/1-j:</strong> Türk Gıda Kodeksi ve katkı maddesi limitine aykırılık cezası: <strong>{p_40j}</strong><br/>
+            <strong>40/1-a:</strong> İnsan sağlığına zararlı gıda/katkı üretimi ve satışı: <strong>1–5 Yıl Hapis + Savcılık</strong><br/>
+            <strong>40/1-l:</strong> Taklit/tağşiş (hileli madde katma/özellik değiştirme): <strong>%1 Ciro (Alt {p_40l_ur_alt}+) + İfşa</strong>
           </div>
           <div class="page-foot">Katkı &amp; Tağşiş — 22 —</div>
         </section>
@@ -886,9 +886,10 @@ def build_sube_pages(fines, year):
             </tbody>
           </table>
           <div class="mini-note">
-            <strong>40/1-a:</strong> Sağlığa zararlı gıda (<strong>1–5 Yıl Hapis</strong>) • <strong>40/1-l:</strong> Tağşiş (<strong>%1 Ciro, Alt {p_40l_ur_alt}+</strong>)<br/>
-            <strong>41/1-a:</strong> Hijyen (<strong>{p_41a_per}–{p_41a_ur}</strong>) • <strong>41/1-b:</strong> Onaysız (<strong>{p_41b_ur}</strong>)<br/>
-            <strong>41/1-c,e:</strong> Kayıtsız/Karekod (<strong>{p_41c_per}</strong>) • <strong>41/1-d:</strong> STT (<strong>{p_41d_stt}</strong>) • <strong>41/1-ç:</strong> Engelleme (<strong>{p_41c_eng}</strong>)
+            <strong>40/1-a:</strong> Sağlığa zararlı gıda üretimi/satışı (<strong>1–5 Yıl Hapis + Savcılık</strong>)<br/>
+            <strong>40/1-l:</strong> Taklit/tağşiş — ürüne hileli madde katma (<strong>%1 Ciro, Alt {p_40l_ur_alt}+ + İfşa</strong>)<br/>
+            <strong>41/1-a:</strong> Hijyen/sıcaklık/HACCP ihlali (<strong>{p_41a_per}–{p_41a_ur}</strong>) • <strong>41/1-b:</strong> Onaysız çalışma (<strong>{p_41b_ur}</strong>)<br/>
+            <strong>41/1-c,e:</strong> Kayıtsız/Karekod (<strong>{p_41c_per}</strong>) • <strong>41/1-d:</strong> STT/bozulmuş gıda (<strong>{p_41d_stt}</strong>) • <strong>41/1-ç:</strong> Kontrolü engelleme (<strong>{p_41c_eng}</strong>)
           </div>
           <div class="page-foot">Çizelge B — 26 —</div>
         </section>
