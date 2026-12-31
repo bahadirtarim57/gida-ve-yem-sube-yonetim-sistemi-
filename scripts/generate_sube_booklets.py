@@ -514,7 +514,13 @@ def build_sube_pages(fines, year):
               <tr><td><b>8. Savcılık Suç Duyurusu</b></td><td>40/1-a, 42/1, 5977 GDO, 18 yaş altı (TCK 194)</td><td>Tutanak, rapor, kolluk</td></tr>
             </tbody>
           </table>
-          <div class="mini-note"><strong>İmza İmtina:</strong> İşletmeci imzalamazsa <em>"İmzadan imtina etmiştir"</em> şerhiyle en az 2 görevli imzalar ve 7201 SK uyarınca tebliğ edilir.</div>
+          <div class="mini-note">
+            <strong>İmza İmtina:</strong> İşletmeci imzalamazsa <em>"İmzadan imtina etmiştir"</em> şerhiyle en az 2 görevli imzalar ve 7201 SK uyarınca tebliğ edilir.<br/>
+            <strong>m. 19–28:</strong> Numune 2 takım alınır; 7 gün itirazda şahit UGRL'ye gider.<br/>
+            <strong>41/1-a / 41/1-b:</strong> Ağır hijyen ({p_41a_per}–{p_41a_ur}) / Onaysız çalışma ({p_41b_ur}) + Mühürleme.<br/>
+            <strong>41/1-d / 40/1-l:</strong> STT/bozulmuş ({p_41d_stt}) / Tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+) + El Koyma.<br/>
+            <strong>40/1-a / 42/1 / 5977 / TCK 194:</strong> Sağlığa zararlı, sahte evrak, GDO, 18 yaş altı alkol → Savcılık Suç Duyurusu.
+          </div>
           <div class="page-foot">Bölüm 2 — 11 —</div>
         </section>
         """,
@@ -563,7 +569,7 @@ def build_sube_pages(fines, year):
         ("Pastörizasyon/HACCP", "72°C/15 sn, fosfataz ve HACCP kayıtları.", f"41/1-a: {p_41a_haccp}"),
         ("Antibiyotik / M1", "Antibiyotik, Aflatoksin M1, su katma kontrolü.", f"40/1-d: {p_40d_ur}"),
         ("Bitkisel Yağ/Nişasta", "Peynir/tereyağında bitkisel yağ veya nişasta tağşişi.", f"40/1-l: {p_40l_ur_alt}+"),
-    ], f"<strong>Formlar:</strong> GGBS Üretim Formu + Numune Tutanağı + Ağır ihlalde Mühürleme.<br/><strong>41/1-b:</strong> Onaysız çalışma ({p_41b_ur})<br/><strong>40/1-ı:</strong> Ek-1 personel eksikliği ({p_40i})<br/><strong>41/1-a:</strong> Hijyen/HACCP ({p_41a_ur})<br/><strong>40/1-d:</strong> Kalıntı/bulaşan ({p_40d_ur})<br/><strong>40/1-l:</strong> Tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+)", "Süt, Mandıra ve Süt Toplama Denetimi", "ONAY • SOĞUK ZİNCİR • TAĞŞİŞ", f"{p_41a_ur} | {p_41b_ur} | %1 Ciro", [
+    ], f"<strong>Formlar:</strong> GGBS Üretim Formu + Numune Tutanağı + Ağır ihlalde Mühürleme.<br/><strong>41/1-b:</strong> Onay Belgesi almadan süt/mandıra işletme cezası ({p_41b_ur})<br/><strong>40/1-ı:</strong> Ek-1 zorunlu teknik personel çalıştırmama cezası ({p_40i})<br/><strong>41/1-a:</strong> Çiğ süt/hijyen ihlali (Üretim {p_41a_ur}) • HACCP/kayıt ihlali ({p_41a_haccp})<br/><strong>40/1-d:</strong> Antibiyotik/Aflatoksin M1 kalıntı ve bulaşan cezası ({p_40d_ur})<br/><strong>40/1-l:</strong> Bitkisel yağ/nişasta tağşişi (%1 Ciro, Alt {p_40l_ur_alt}+) + İfşa", "Süt, Mandıra ve Süt Toplama Denetimi", "ONAY • SOĞUK ZİNCİR • TAĞŞİŞ", f"{p_41a_ur} | {p_41b_ur} | %1 Ciro", [
         f"Onay Belgesi (41/1-b: {p_41b_ur}) ve Ek-1 Personel (40/1-ı: {p_40i}) ilk kontrol noktasıdır.",
         "Çiğ süt ≤ +4°C/+6°C, pastörizasyon (72°C/15 sn), antibiyotik ve Aflatoksin M1 kontrol edilir.",
         f"Peynir/tereyağında bitkisel yağ/nişasta tespiti 40/1-l (%1 ciro, Alt: {p_40l_ur_alt}) + ifşadır."
@@ -576,7 +582,7 @@ def build_sube_pages(fines, year):
         ("Tür Tespiti & MAE", "Tek tırnaklı/kanatlı/MAE/soya tağşişi.", f"40/1-l: {p_40l_ur_alt}+"),
         ("Soğuk Zincir", "Kırmızı ≤ +7°C, kanatlı ≤ +4°C, kıyma ≤ +2°C, balık 0/+2°C.", f"41/1-a: {p_41a_per}/{p_41a_ur}"),
         ("Bozulmuş / Kaçak", "Kokuşmuş veya menşesiz et/balığa derhal el konulur.", f"41/1-d: {p_41d_stt}"),
-    ], f"<strong>Formlar:</strong> Resmi Kontrol + Tür/MAE Numune + El Koyma/İmha Tutanağı.<br/><strong>41/1-b,c:</strong> Onaysız/Kayıtsız ({p_41c_per}–{p_41b_ur})<br/><strong>40/1-j:</strong> Kodeks/hazır kıyma ({p_40j})<br/><strong>40/1-ğ:</strong> İzlenebilirlik ({p_40g_izl})<br/><strong>40/1-l:</strong> Tür tağşişi (%1 Ciro)<br/><strong>41/1-d:</strong> Bozulmuş gıda ({p_41d_stt})", "Kasap, Et İşleme, Kesimhane ve Balık Denetimi", "HAZIR KIYMA • DAMGA • TÜR TAĞŞİŞİ", f"{p_40j} | {p_41b_ur} | %1 Ciro", [
+    ], f"<strong>Formlar:</strong> Resmi Kontrol + Tür/MAE Numune + El Koyma/İmha Tutanağı.<br/><strong>41/1-b,c:</strong> Onaysız kesimhane ({p_41b_ur}) / Kayıtsız kasap-balıkçı ({p_41c_per})<br/><strong>40/1-j:</strong> Hazır kıyma ve et kodeksi aykırılığı ({p_40j})<br/><strong>40/1-ğ:</strong> Sağlık damgası ve fatura/izlenebilirlik eksikliği ({p_40g_izl})<br/><strong>40/1-l:</strong> Tür karıştırma/MAE tağşişi (%1 Ciro, Alt {p_40l_ur_alt}+)<br/><strong>41/1-a:</strong> Soğuk zincir/hijyen ihlali (Perakende {p_41a_per} / Üretim {p_41a_ur})<br/><strong>41/1-d:</strong> Kokuşmuş/bozulmuş et ve balık satışı ({p_41d_stt}) + El Koyma", "Kasap, Et İşleme, Kesimhane ve Balık Denetimi", "HAZIR KIYMA • DAMGA • TÜR TAĞŞİŞİ", f"{p_40j} | {p_41b_ur} | %1 Ciro", [
         f"Kasapta hazır kıyma (40/1-j: {p_40j}) ve kesimhane sağlık damgası/fatura (40/1-ğ: {p_40g_izl}) aranır.",
         f"Et/sucukta tür karıştırma veya MAE tespiti 40/1-l (%1 ciro, Alt: {p_40l_ur_alt}) + ifşadır.",
         f"Taze balık 0/+2°C buzlu olmalı; kokuşmuş ürüne el konulur (41/1-d: {p_41d_stt})."
@@ -641,7 +647,7 @@ def build_sube_pages(fines, year):
         ("Sağlık Beyanı", "'Zayıflatır, kansere/şekere iyi gelir' beyanı yasak.", f"40/1-k: {p_40k_tan}"),
         ("İlaç Etken Madde", "Macun/çay/kahvede sildenafil vb. tespiti adli suçtur.", f"40/1-a: 1–5 Yıl"),
         ("E-Ticaret Satışı", "İnternet/sosyal medya gıda satıcısı Kayıt Belgesi alır.", f"41/1-c: {p_41c_per} / 4733: {p_4733_bel}+"),
-    ], f"<strong>Formlar:</strong> Okul Kantini Formu + Onaysız takviyede El Koyma + E-Ticaret ekran görüntüsü.<br/><strong>41/1-a:</strong> Kantin/hijyen ({p_41a_per})<br/><strong>41/1-e:</strong> Karekod ({p_41e_qr})<br/><strong>40/1-ğ:</strong> Onaysız takviye ({p_40g_onay})<br/><strong>40/1-k:</strong> Sağlık beyanı ({p_40k_tan})<br/><strong>40/1-a:</strong> İlaç etken (1–5 Yıl Hapis)", "Okul Kantinleri, Aktarlar ve E-Ticaret Denetimi", "KANTİN • TAKVİYE ONAY • SAĞLIK BEYANI", f"{p_41a_per} | {p_40g_onay} | {p_40k_tan}", [
+    ], f"<strong>Formlar:</strong> Okul Kantini Formu + Onaysız takviyede El Koyma + E-Ticaret ekran görüntüsü.<br/><strong>41/1-a:</strong> Kantinde yasaklı gıda/hijyen ({p_41a_per})<br/><strong>41/1-c,e:</strong> Kayıtsız e-ticaret/kantin &amp; Karekod eksikliği ({p_41c_per})<br/><strong>40/1-ğ:</strong> Onay numarasız takviye edici gıda satışı ({p_40g_onay})<br/><strong>40/1-k:</strong> Hastalık tedavi/sağlık beyanı yasağı ({p_40k_tan})<br/><strong>40/1-a / 4733:</strong> İlaç etken maddesi (1–5 Yıl Hapis) / İnternet alkol-tütün ({p_4733_bel}+)", "Okul Kantinleri, Aktarlar ve E-Ticaret Denetimi", "KANTİN • TAKVİYE ONAY • SAĞLIK BEYANI", f"{p_41a_per} | {p_40g_onay} | {p_40k_tan}", [
         f"Okul kantinlerinde yasaklı gıda ve eğitim eksikliği 41/1-a ({p_41a_per}); Karekod (41/1-e: {p_41e_qr}) zorunludur.",
         f"Onaysız takviye edici gıda satışı 40/1-ğ ({p_40g_onay}) + el koymadır.",
         f"Hastalık tedavi beyanı 40/1-k ({p_40k_tan}); ilaç etken maddesi 40/1-a (1–5 yıl hapis + Savcılık) kapsamındadır."
