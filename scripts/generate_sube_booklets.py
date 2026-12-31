@@ -324,7 +324,7 @@ def build_sube_pages(fines, year):
             </div>
           </div>
           <div class="mini-note">
-            <strong>İlgili Mevzuat:</strong> Resmi Kontroller Yön. m. 19–28: Numune 2 takım alınır; analiz sonucuna 7 gün içinde itiraz edilirse şahit numune UGRL'ye gönderilir. • <strong>Form:</strong> Alo 174 Formu, Numune Alma Tutanağı, Mühürlü Etiket. • <strong>İşlem:</strong> Uygunsuzlukta İPC Kararı + 7201 Tebligat uygulanır.
+            <strong>İlgili Mevzuat:</strong> Resmi Kontroller Yön. m. 19–28: Numune 2 takım alınır; analiz sonucuna 7 gün içinde itiraz edilirse şahit numune UGRL'ye gönderilir. • <strong>Form:</strong> Alo 174 Formu, Numune Alma Tutanağı, Mühürlü Etiket. • <strong>İşlem &amp; İPC (7201 SK imza/PTT/KEP ile tebliğ):</strong> Hijyen/mikrobiyolojik (41/1-a: {p_41a_per}–{p_41a_ur}), Kodeks/katkı (40/1-j: {p_40j}), Kalıntı/bulaşan (40/1-d: {p_40d_ur}), Taklit/tağşiş (40/1-l: %1 Ciro, Alt {p_40l_ur_alt}+), Sağlığa zararlı (40/1-a: 1–5 Yıl Hapis).
           </div>
           <div class="page-foot">Bölüm 2 — 7 —</div>
         </section>
