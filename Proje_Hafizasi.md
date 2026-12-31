@@ -19,3 +19,9 @@
   - `public/dokumanlar/IPC_El_Kitabi_Sunumu.pptx`: 12 slaytlÄ±k koyu lacivert + altÄ±n Ã§erÃ§eveli, dev tutar vurgu kutulu ve ilerleme Ã§ubuklu PowerPoint sunumu.
   - `public/dokumanlar/IPC_Mevzuat_Kitapcigi.pdf`: 10 sayfalÄ±k tek cilt, fihristli **5996 Ä°PC Dayanak Mevzuat KitapÃ§Ä±ÄŸÄ±** (Kanun + YÃ¶netmelikler + TGK TebliÄŸleri + 2025 Talimatlar + Aâ€“Z Fihrist).
 - **Vercel Deployment Storage TemizliÄŸi:** 4 projede en gÃ¼ncel 3'er canlÄ± sÃ¼rÃ¼m korunarak toplam 51 eski deploy gÃ¼venle temizlendi.
+
+## 2026-12-31 — Şube İşlemleri El Kitabı (28 Sayfa), A5/2 & A6/2 Kitapçık ve GitHub Bağlantısı
+- **28 Sayfa Şube İşlemleri Seti:** scripts/generate_sube_booklets.py ile Sube_Islemleri_El_Kitabi.pdf (28 sayfa), Sube_Islemleri_Kitapcigi.pdf (A5/2, 14 yaprak), Sube_Islemleri_Kitapcigi_A6_2.pdf (A6/2, 14 yaprak) ve Sube_Islemleri_Sunumu.pptx/.pdf (28 slayt) üretildi; IpcKitapcikSunum.jsx içine tercihli **A5/2 | A6/2** seçimi eklendi.
+- **İçerik & Mevzuat Düzeni:** Sayfa 3–26 alt kutuları **İlgili Mevzuat › Form › Madde/Ceza** alt alta sıralı (YDO uyumlu) standartına alındı; Laboratuvar Sevk (s.21), Katkı/Yan Ürün/Tağşiş (s.22), Organik 5262/Coğrafi İşaret 6769/TRGM (s.23) ve İdari/Mali İşleyiş (s.24) eklendi.
+- **GitHub & Canlı Yayın:** https://github.com/bahadirtarim57/gida-ve-yem-sube-yonetim-sistemi-.git (main) bağlandı ve https://gida-ve-yem-sube-yonetim-sistemi.vercel.app canlıya alındı.
+

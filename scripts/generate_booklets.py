@@ -448,7 +448,9 @@ def build_pages_and_slides_data(fines, year):
           {law_box([
               ("5996 m. 21/1 (40/1-a)", "Güvenilir olmayan, insan sağlığına zararlı veya tüketime uygun olmayan gıda piyasaya arz edilemez. Tespitinde İPC yerine masrafları sorumlusuna ait olmak üzere piyasadan toplatma, mülkiyetin kamuya geçirilerek imhası ve Cumhuriyet Savcılığına suç duyurusu yapılır."),
               ("Mikrobiyolojik Kriterler Yön. m. 5 (RG 13.02.2025)", "Gıdalarda Salmonella, Listeria monocytogenes, Stafilokok enterotoksinleri, E. coli vb. patojenlerin yasal limitleri aşması insan sağlığına zararlı gıda kapsamında işlem görür."),
-              ("5996 m. 21/2 & Yem Arzı Yön. m. 5 (40/1-b)", "Hayvan sağlığı için tehlike oluşturan, bozulmuş veya Aflatoksin B1 / ağır metal limitini aşan yemler arz edilemez; toplatılır, imha edilir ve İPC kesilir (3 yıl tekrarda 2×)."),
+              ("5996 m. 21/2", "Hayvan sağlığı için tehlike oluşturan, bozulmuş veya bulaşan limitini aşan yemler piyasaya arz edilemez."),
+              ("Yem Arzı Yön. m. 5", "Aflatoksin B1 ve ağır metal limitini aşan yemler toplatılır ve imha edilir."),
+              ("5996 m. 40/1-b", f"Zararlı yem arzında {p_40b} İPC uygulanır (3 yıl tekrarda 2×)."),
           ], "#0A2E52")}
           <div class="page-foot">Bölüm 1 — 6 —</div>
         </section>
@@ -489,7 +491,9 @@ def build_pages_and_slides_data(fines, year):
           )}
 
           {law_box([
-              ("5996 m. 21/3 & TGK Temas Malz. Yön. m. 5 (40/1-c)", "Ambalaj, kap, ekipman ve gıda ile temas eden plastik/metal/seramik malzemeler insan sağlığını tehlikeye atacak miktarda madde geçişine (migrasyon) yol açamaz, gıdanın tadını/kokusunu/bileşimini bozamaz."),
+              ("5996 m. 21/3", "Gıda ile temas eden madde ve malzemeler insan sağlığını tehlikeye atamaz."),
+              ("TGK Temas Malz. Yön. m. 5", "Plastik/metal/seramik kaplar gıdaya migrasyon yapamaz, tadını/kokusunu bozamaz."),
+              ("5996 m. 40/1-c", f"Uygunsuz temas malzemesi arzında {p_40c} İPC uygulanır."),
               ("5996 m. 21/5 (40/1-d)", "Pestisit, veteriner ilacı kalıntısı veya bulaşan maksimum limitlerini aşan gıda/yem piyasaya arz edilemez. Aykırılık sadece şekli etiket bilgisindeyse alt kademe ceza uygulanır."),
               ("Bulaşanlar (2023) & Pestisit MRL (2021) m. 5", "Aflatoksin, okratoksin, kurşun, kadmiyum, cıva veya MRL üstü pestisit tespitinde (Talimat 23128520 / 18400054) hasat geciktirme, toplatma, imha ve İPC uygulanır."),
           ], "#0A2E52")}
@@ -531,8 +535,12 @@ def build_pages_and_slides_data(fines, year):
           )}
 
           {law_box([
-              ("5996 m. 28/1 & Takviye Edici Gıdalar Yön. m. 5, 12 (40/1-ğ)", "Takviye edici gıdalar (vitamin, mineral, bitkisel kapsül/tablet vb.) ile özel tıbbi amaçlı/bebek beslenme ürünleri Bakanlıktan onay numarası alınmadan üretilemez, ithal edilemez ve satılamaz. Onaysız ürünlere el konulur."),
-              ("5996 m. 22/7 & Kanun Ek-1 Listesi (40/1-ı)", "Et/süt/su ürünleri işleme, kesimhane, yemek fabrikası, 30 HP üzeri veya 10+ çalışanlı un/ekmek/yağ/şekerli mamul/içecek tesisleri ile yem fabrikaları; işin nev'ine göre Gıda/Ziraat/Su Ürünleri/Kimya Mühendisi veya Veteriner Hekim istihdam etmek zorundadır."),
+              ("5996 m. 28/1", "Takviye edici gıdalar ile özel tıbbi amaçlı/bebek beslenme ürünleri Bakanlıktan onay almadan üretilemez, ithal edilemez ve satılamaz."),
+              ("Takviye Edici Gıdalar Yön. m. 5, 12", "Her ürün için GGBS üzerinden onay numarası alınması zorunludur."),
+              ("5996 m. 40/1-ğ", f"Onaysız takviye gıda arzında {p_40g_onay} İPC uygulanır ve ürünlere el konulur."),
+              ("5996 m. 22/7", "Gıda ve yem işletmeleri, faaliyet alanlarına göre zorunlu meslek mensubu çalıştırmak zorundadır."),
+              ("Kanun Ek-1 Listesi", "Kesimhane, et/süt/su ürünleri, yemek/yem fabrikası ile ≥30 HP veya ≥10 çalışanlı tesislerde Gıda/Ziraat/Kimya Müh. veya Vet. Hekim şarttır."),
+              ("5996 m. 40/1-ı", f"Zorunlu teknik personel çalıştırmayana {p_40i} İPC uygulanır."),
               ("Tekerrür", "Her iki fiilin 3 yıl içinde tekrarında ceza 2 katı uygulanır."),
           ], "#0A2E52")}
           <div class="page-foot">Bölüm 1 — 8 —</div>
@@ -574,7 +582,9 @@ def build_pages_and_slides_data(fines, year):
           )}
 
           {law_box([
-              ("5996 m. 23/1 & TGK Katkı Maddeleri Yön. m. 5 (40/1-j)", "Gıda, katkı maddesi ve aroma vericiler Türk Gıda Kodeksi Yönetmeliği ile ilgili ürün tebliğlerindeki (tuz, nem, yağ, protein, katkı üst limiti, raf ömrü) kriterlere uymak zorundadır."),
+              ("5996 m. 23/1", "Gıda, katkı maddesi ve aroma vericiler Türk Gıda Kodeksi ve ilgili ürün tebliğlerindeki kriterlere uymak zorundadır."),
+              ("TGK Katkı Maddeleri Yön. m. 5", "Katkı maddeleri yalnızca izin verilen gıdalarda ve belirlenen üst limitlerde kullanılabilir."),
+              ("5996 m. 40/1-j", f"Kodeks ve katkı limitine aykırı üretim/arzda {p_40j} İPC uygulanır."),
               ("5996 m. 21/6 (40/1-e)", "Bakanlık tarafından insan, hayvan veya bitki sağlığı gerekçesiyle belirli ürün/bölgeler için getirilen geçici kısıtlama veya yasaklamalara aykırı hareket edilemez."),
               ("5996 m. 25/2 (40/1-m)", "Ulusal veya uluslararası Hızlı Uyarı Sistemi (RASFF) bildirimine istinaden Bakanlıkça verilen acil geri çağırma ve toplatma talimatlarına derhal uyulur."),
           ], "#0A2E52")}
@@ -654,7 +664,9 @@ def build_pages_and_slides_data(fines, year):
           )}
 
           {law_box([
-              ("5996 m. 24/3 & Taklit–Tağşiş Yön. m. 5–7 (RG 16.04.2021)", "Ürünü şeklen başka ürüne benzetmek (taklit) veya değerini düşürecek yabancı madde katmak / öz unsurunu eksiltmek (tağşiş) yasaktır. Ceza = fiilden bir önceki mali yıl gayri safi geliri × %1. Yeni işletmede veya gelir tespit edilemezse doğrudan Alt Sınır kesilir."),
+              ("5996 m. 24/3", "Ürünü şeklen başka ürüne benzetmek (taklit) veya hileli madde katmak/öz unsurunu eksiltmek (tağşiş) yasaktır."),
+              ("Taklit–Tağşiş Yön. m. 5–7", "Kesinleşen taklit ve tağşiş tespitleri Bakanlıkça kamuoyuna ifşa edilir."),
+              ("5996 m. 40/1-l", f"Ceza = önceki yıl gayrisafi geliri × %1 (Alt sınır: {p_40l_ur_alt}+)."),
               ("Tekerrür ve Kamuoyu İfşası", "3 yıl içinde 1. tekrarda alt ve üst sınır 2 katına çıkar; 2. tekrarda 1–5 yıl hapis + sektörden men uygulanır. Kesinleşen firmalar guvenilirgida.tarimorman.gov.tr'de ifşa edilir."),
               ("Başlıca Tebliğ İhlalleri", "Et Teb. m. 5 (tek tırnaklı/kanatlı/MAE karıştırma, kasapta hazır kıyma) • Peynir 2015/6 m. 5 (bitkisel yağ/nişasta) • Zeytinyağı 2017/26 m. 5 (tohum yağı) • Bal Teb. m. 5 (C4/şeker şurubu) • Çay/Baharat (Sudan/gıda boyası)."),
           ], "#8B1313")}
@@ -734,8 +746,11 @@ def build_pages_and_slides_data(fines, year):
           )}
 
           {law_box([
-              ("5996 m. 29/2 & Gıda Hijyeni Yön. m. 5–6 (RG 17.12.2011)", "İşletmeci üretim, işleme, depolama ve satışın her aşamasında zemin-duvar-ekipman temizliği, içilebilir su, haşere mücadelesi, atık yönetimi, soğuk zincir sıcaklığı ve personel hijyenini sağlamak zorundadır. Ağır hijyen ihlalinde faaliyet durdurulur."),
-              ("5996 m. 29/3 & Gıda Hijyeni Yön. m. 7", "Birincil üretim hariç tüm gıda ve yem işletmecileri HACCP (Tehlike Analizi ve Kritik Kontrol Noktaları) prosedürlerini kurar, uygular ve kayıtlarını denetime hazır tutar."),
+              ("5996 m. 29/2", "İşletmeci üretim, depolama ve satışın her aşamasında genel ve özel hijyen esaslarını sağlamak zorundadır."),
+              ("Gıda Hijyeni Yön. m. 5–6", "Temizlik, içilebilir su, haşere mücadelesi, atık yönetimi ve soğuk zincir şarttır; ağır ihlalde faaliyet durdurulur."),
+              ("5996 m. 41/1-a", f"Hijyen ihlalinde {p_41a_per}–{p_41a_ur} İPC uygulanır."),
+              ("5996 m. 29/3", "Birincil üretim hariç tüm gıda ve yem işletmecileri HACCP ilkelerine dayalı prosedürleri uygulamak zorundadır."),
+              ("Gıda Hijyeni Yön. m. 7", "HACCP kayıtları güncel tutulur ve resmi kontrolde ibraz edilir."),
               ("Özel Hijyen Yönetmelikleri", "Hayvansal Gıdalar Özel Hijyen m. 5 (et/süt soğuk zincir) • Okul Kantinleri Yön. m. 5–6 (yasaklı gıda ve hijyen eğitimi) • Kızartma Yağları Yön. m. 5 (%25 polar madde üst sınırı)."),
           ], "#0B4F71")}
           <div class="page-foot">Bölüm 3 — 13 —</div>
@@ -778,7 +793,9 @@ def build_pages_and_slides_data(fines, year):
           )}
 
           {law_box([
-              ("Onaya Tabi Tesisler (5996 m. 30/1 & Kayıt–Onay Yön. m. 5, 7)", "Kesimhaneler, parçalama tesisleri, et/kıyma/süt/yumurta/su ürünleri işleme tesisleri, soğuk hava depoları ve yem fabrikaları faaliyete geçmeden önce Bakanlıktan Şartlı Onay / İşletme Onay Belgesi almak zorundadır. Onaysız çalışmada faaliyet derhal durdurulur, ürünlere el konulur."),
+              ("5996 m. 30/1 (Onay)", "Kesimhane, et/süt/yumurta/su ürünleri işleme, soğuk depo ve yem fabrikaları Onay Belgesi almadan çalışamaz."),
+              ("Kayıt–Onay Yön. m. 5, 7", "Önce 3 ay Şartlı Onay, HACCP doğrulanınca Kesin Onay verilir."),
+              ("5996 m. 41/1-b", f"Onaysız çalışmada {p_41b_ur} İPC + faaliyet durdurma + el koyma uygulanır."),
               ("Kayda Tabi İşletmeler (5996 m. 30/1 & Kayıt–Onay Yön. m. 5, 6)", "Onay kapsamı dışındaki tüm market, bakkal, kasap, manav, fırın, pastane, lokanta, restoran, kafe, kantin, yemekhane, depo ve bitkisel üretim/paketleme yerleri İl/İlçe Müdürlüğünden İşletme Kayıt Belgesi almadan çalışamaz."),
           ], "#9A3412")}
           <div class="page-foot">Bölüm 4 — 14 —</div>
