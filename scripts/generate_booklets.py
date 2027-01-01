@@ -327,8 +327,9 @@ def build_pages_and_slides_data(fines, year):
             <strong>İlgili Mevzuat:</strong> 5326 SK (Kabahatler Kanunu) m. 17, 27 • 5996 SK m. 42/2 • 4733 SK • 6183 SK.<br/>
             <strong>5326 SK m. 17, 27:</strong> 15 gün itiraz süresi; peşin ödemede %25 (1/4) indirim uygulanır.<br/>
             <strong>5996 SK m. 42/2:</strong> İPC yetkisi İl Müdürüne (yazılı devirle İlçe Müdürüne) aittir.<br/>
-            <strong>6183 SK:</strong> 30 gün içinde ödenmeyen kesinleşmiş İPC'ler tahsil için Vergi Dairesine bildirilir.<br/>
-            <strong>40/1-l:</strong> Taklit/tağşiş cezası: önceki yıl gayrisafi geliri × %1 (Alt {p_40l_ur_alt}, Üst {p_40l_ust}).
+            <strong>4733 SK (Tütün/Alkol):</strong> Belgesiz veya açık tütün/alkol İPC'lerine itiraz 15 gün içinde İdare Mahkemesine yapılır.<br/>
+            <strong>6183 SK (Tahsilat):</strong> 30 gün içinde ödenmeyen kesinleşmiş İPC'ler tahsil için Vergi Dairesine bildirilir.<br/>
+            <strong>40/1-l (Taklit/Tağşiş):</strong> Önceki yıl gayrisafi geliri × %1 (Alt {p_40l_ur_alt}, Üst {p_40l_ust}).
           </div>
           <div class="page-foot">— 3 —</div>
         </section>
@@ -382,7 +383,8 @@ def build_pages_and_slides_data(fines, year):
             <strong>Form:</strong> Resmî Kontrol Raporu + Numune Alma Tutanağı + Uygunsuzlukta İPC Kararı (7201 SK ile tebliğ).<br/>
             <strong>5996 m. 31/3:</strong> İşletmeci resmi kontrollerde kolaylık ve ücretsiz numune vermek zorundadır.<br/>
             <strong>41/1-ç:</strong> Kontrolü engelleme veya bilgi-belge/numune vermeme cezası: <strong>{p_41c_eng}</strong>.<br/>
-            <strong>m. 19–28 (7 Gün İtiraz):</strong> Numune 2 takım alınır; 7 gün itirazda şahit UGRL'ye gider.
+            <strong>Resmi Kont. Yön. m. 19–28:</strong> Numune 2 takım alınır; 7 gün itirazda şahit numune UGRL'ye gider.<br/>
+            <strong>7201 SK (Tebligat Kanunu):</strong> İPC kararının ve analiz raporunun imza, PTT veya KEP ile resmî tebliğ usulü.
           </div>
           <div class="page-foot">— 4 —</div>
         </section>
@@ -422,10 +424,11 @@ def build_pages_and_slides_data(fines, year):
 
           <div class="mini-note">
             <strong>İlgili Mevzuat:</strong> 5996 SK • Resmi Kontroller Yön. • 4733 SK • 5977 SK • 7201 SK.<br/>
-            <strong>İmza İmtina Kuralı:</strong> İşletmeci imzadan kaçınırsa tutanağa <em>"İmzadan imtina etmiştir"</em> şerhi düşülüp en az 2 kontrol görevlisi imzalar ve 7201 SK uyarınca tebliğ edilir.<br/>
-            <strong>41/1-a / 41/1-b:</strong> Ağır hijyen ({p_41a_per}–{p_41a_ur}) / Onaysız çalışma ({p_41b_ur}) + Mühürleme.<br/>
-            <strong>41/1-d / 40/1-l:</strong> STT/bozulmuş ({p_41d_stt}) / Tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+) + El Koyma.<br/>
-            <strong>40/1-a / 42/1 / 5977 / TCK 194:</strong> Sağlığa zararlı, sahte evrak, GDO, 18 yaş altı alkol → Savcılık Suç Duyurusu.
+            <strong>İmza İmtina & 7201 SK:</strong> İşletmeci imzadan kaçınırsa tutanağa <em>"İmzadan imtina etmiştir"</em> şerhi düşülüp en az 2 görevli imzalar ve 7201 SK (Tebligat Kanunu) ile tebliğ edilir.<br/>
+            <strong>41/1-a (Hijyen):</strong> Hijyen/HACCP ihlali ({p_41a_per}–{p_41a_ur}); ağır ihlalde mühürleme.<br/>
+            <strong>41/1-b (Onaysız):</strong> Onay Belgesiz çalışma ({p_41b_ur}) + Faaliyet Durdurma.<br/>
+            <strong>41/1-d (STT) & 40/1-l (Tağşiş):</strong> Bozulmuş/STT geçmiş ({p_41d_stt}) / Tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+) + El Koyma.<br/>
+            <strong>40/1-a • 42/1 • 5977 • TCK 194:</strong> Zararlı gıda, sahte evrak, GDO, 18 yaş altı alkol → Savcılık Suç Duyurusu.
           </div>
           <div class="page-foot">— 5 —</div>
         </section>
@@ -1369,9 +1372,10 @@ def build_pages_and_slides_data(fines, year):
           </table>
           <div class="mini-note">
             <strong>İlgili Mevzuat:</strong> 5996 SK • Gıda Hijyeni Yön. • Özel Hijyen Yön. • 4250 SK • Resmi Kont. Yön.<br/>
-            <strong>41/1-a:</strong> Sıcaklık, polar (%25) ve şahit numune ihlali: Perakende {p_41a_per} / Üretim {p_41a_ur}.<br/>
-            <strong>40/1-j:</strong> Yumurta 28 gün, ekmek tuzu (≤ %1,5) ve enerji içeceği kodeks ihlali: {p_40j}.<br/>
-            <strong>4250 m. 6–7:</strong> Gece alkol satışı ({p_4250_gec}) ve 100 m mesafe kuralı.
+            <strong>Gıda & Özel Hijyen Yön. (41/1-a):</strong> Sıcaklık, polar (%25) ve şahit numune ihlali: Perakende {p_41a_per} / Üretim {p_41a_ur}.<br/>
+            <strong>5996 m. 40/1-j (Kodeks):</strong> Yumurta 28 gün, ekmek tuzu (≤ %1,5) ve enerji içeceği kafein/yaş ihlali: {p_40j}.<br/>
+            <strong>4250 SK m. 6–7:</strong> 22:00–06:00 gece alkol satışı ({p_4250_gec}) ve okul/camii 100 m mesafe kuralı.<br/>
+            <strong>Resmi Kont. Yön.:</strong> Alo 174 ihbar incelemesi en geç 15 gün; şahit numune itirazı 7 gün içinde yapılır.
           </div>
           <div class="page-foot">Çizelge A — 30 —</div>
         </section>
@@ -1425,9 +1429,10 @@ def build_pages_and_slides_data(fines, year):
           </div>
           <div class="mini-note">
             <strong>İlgili Mevzuat:</strong> 5996 m. 30/1 • m. 22/7 • Kayıt–Onay Yön. m. 5, 6, 7 • Kanun Ek-1.<br/>
-            <strong>41/1-b:</strong> Onay Belgesi almadan çalışma cezası: Üretim {p_41b_ur} / Depo-Satış {p_41b_dep} + Mühürleme.<br/>
-            <strong>41/1-c:</strong> Kayıt Belgesi almadan çalışma cezası: Perakende {p_41c_per} / Üretim {p_41c_ur}.<br/>
-            <strong>40/1-ı:</strong> Zorunlu teknik personel (Ek-1) çalıştırmama cezası: {p_40i}.
+            <strong>5996 m. 30/1 & Kayıt-Onay m. 5–7:</strong> İşletmeler faaliyete geçmeden Onay veya Kayıt Belgesi almak zorundadır.<br/>
+            <strong>41/1-b (Onaysız):</strong> Onay Belgesi almadan çalışma cezası: Üretim {p_41b_ur} / Depo-Satış {p_41b_dep} + Mühürleme.<br/>
+            <strong>41/1-c (Kayıtsız):</strong> Kayıt Belgesi almadan çalışma cezası: Perakende {p_41c_per} / Üretim {p_41c_ur}.<br/>
+            <strong>5996 m. 22/7 & Ek-1 (40/1-ı):</strong> Zorunlu teknik personel (Ek-1) çalıştırmama cezası: {p_40i}.
           </div>
           <div class="page-foot">Çizelge B — 31 —</div>
         </section>
@@ -1470,9 +1475,11 @@ def build_pages_and_slides_data(fines, year):
           </table>
           <div class="mini-note">
             <strong>İlgili Mevzuat:</strong> 5996 SK • 4733 SK • 4250 SK • 5977 SK • 5262 SK • 7201 SK.<br/>
-            <strong>40/1-a / 40/1-l:</strong> Sağlığa zararlı (1–5 Yıl Hapis) / Taklit-tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+ + İfşa).<br/>
-            <strong>41/1-a,b,c,d,ç:</strong> Hijyen ({p_41a_per}–{p_41a_ur}), Onaysız ({p_41b_ur}), Kayıtsız ({p_41c_per}), STT ({p_41d_stt}), Engelleme ({p_41c_eng}).<br/>
-            <strong>4733 / 4250 / 5977 / 5262:</strong> TADAB ({p_4733_bel}+), Gece alkol ({p_4250_gec}), GDO (5–12 Yıl), Organik ({p_5262_org}).
+            <strong>5996 SK (40/1-a, 40/1-l):</strong> Sağlığa zararlı (1–5 Yıl Hapis + Savcılık) • Taklit-tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+ + İfşa).<br/>
+            <strong>5996 SK (41/1-a,b,c,d,ç):</strong> Hijyen ({p_41a_per}–{p_41a_ur}), Onaysız ({p_41b_ur}), Kayıtsız ({p_41c_per}), STT ({p_41d_stt}), Engelleme ({p_41c_eng}).<br/>
+            <strong>4733 SK (TADAB) & 4250 SK (Alkol):</strong> Belgesiz tütün/alkol ({p_4733_bel}+, İdare Mah.) • Gece alkol ({p_4250_gec}, Sulh Ceza).<br/>
+            <strong>5977 SK (GDO) & 5262 SK (Organik):</strong> İzinsiz GDO (5–12 Yıl Hapis) • Sertifikasız organik ({p_5262_org} + Toplatma).<br/>
+            <strong>7201 SK (Tebligat):</strong> Tüm İPC kararları imza, PTT veya KEP ile resmî olarak tebliğ edilir.
           </div>
           <div class="page-foot">Çizelge C — 32 —</div>
         </section>
@@ -1639,9 +1646,11 @@ def build_pages_and_slides_data(fines, year):
           </table>
           <div class="mini-note">
             <strong>İlgili Mevzuat:</strong> 5996 SK • 4733 SK • 4250 SK • 5977 SK • 5262 SK • 5326 SK • 7201 SK.<br/>
-            <strong>40/1-a..o:</strong> Sağlığa zararlı (1–5 Yıl Hapis), zararlı yem/temas/kalıntı ({p_40b}), kodeks ({p_40j}), taklit-tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+).<br/>
-            <strong>41/1-a..ı:</strong> Hijyen ({p_41a_bir}/{p_41a_per}/{p_41a_ur}), onaysız ({p_41b_dep}/{p_41b_ur}), kayıtsız ({p_41c_per}/{p_41c_ur}), engelleme/ithalat ({p_41c_eng}), STT ({p_41d_stt}).<br/>
-            <strong>4733 / 4250 / 5977 / 5262:</strong> TADAB ({p_4733_bel}+), gece alkol ({p_4250_gec}), GDO (5–12 Yıl), organik ({p_5262_org}).
+            <strong>5996 SK (40/1-a..o):</strong> Sağlığa zararlı (1–5 Yıl Hapis), zararlı yem/temas/kalıntı ({p_40b}), kodeks ({p_40j}), taklit-tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+).<br/>
+            <strong>5996 SK (41/1-a..ı):</strong> Hijyen ({p_41a_bir}/{p_41a_per}/{p_41a_ur}), onaysız ({p_41b_dep}/{p_41b_ur}), kayıtsız ({p_41c_per}/{p_41c_ur}), engelleme ({p_41c_eng}), STT ({p_41d_stt}).<br/>
+            <strong>4733 SK (TADAB) & 4250 SK (Alkol):</strong> Belgesiz satış ({p_4733_bel}+) • Gece alkol ({p_4250_gec}).<br/>
+            <strong>5977 SK (GDO) & 5262 SK (Organik):</strong> İzinsiz GDO (5–12 Yıl) • Sertifikasız organik ({p_5262_org}).<br/>
+            <strong>5326 SK & 7201 SK:</strong> 15 gün itiraz / %25 peşin indirim (5326 SK) ve resmî tebligat usulü (7201 SK).
           </div>
           <div class="page-foot">Çizelge D — 35 —</div>
         </section>
