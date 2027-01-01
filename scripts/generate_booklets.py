@@ -377,6 +377,13 @@ def build_pages_and_slides_data(fines, year):
               Uygunsuz analiz raporu işletmeye tebliğ edilir. İşletmeci tebliğden itibaren <strong>7 gün içinde</strong> (ücreti kendisine ait olmak üzere) şahit numunenin referans/yetkili laboratuvarda incelenmesini isteyebilir. Şahit analiz sonucu kesindir; uygunsuz çıkarsa İPC + toplatma/imha uygulanır.
             </div>
           </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5996 m. 31/3 • 41/1-ç • Resmi Kontroller Yön. m. 19–28 • 7201 SK.<br/>
+            <strong>Form:</strong> Resmî Kontrol Raporu + Numune Alma Tutanağı + Uygunsuzlukta İPC Kararı (7201 SK ile tebliğ).<br/>
+            <strong>5996 m. 31/3:</strong> İşletmeci resmi kontrollerde kolaylık ve ücretsiz numune vermek zorundadır.<br/>
+            <strong>41/1-ç:</strong> Kontrolü engelleme veya bilgi-belge/numune vermeme cezası: <strong>{p_41c_eng}</strong>.<br/>
+            <strong>m. 19–28 (7 Gün İtiraz):</strong> Numune 2 takım alınır; 7 gün itirazda şahit UGRL'ye gider.
+          </div>
           <div class="page-foot">— 4 —</div>
         </section>
         """,
