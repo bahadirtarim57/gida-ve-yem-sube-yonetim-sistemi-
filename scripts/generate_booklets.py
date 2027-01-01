@@ -1822,6 +1822,9 @@ def build_pages_and_slides_data(fines, year):
         ]
     })
 
+    import re as _re_foot
+    for _p in pages:
+        _p["html"] = _re_foot.sub(r'<div class="page-foot">[^<]*?(— \d+ —)</div>', r'<div class="page-foot">\1</div>', _p["html"])
     full_html = f"""<!doctype html>
 <html lang="tr">
 <head>

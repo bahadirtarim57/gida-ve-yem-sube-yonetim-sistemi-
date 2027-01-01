@@ -1060,7 +1060,7 @@ def build_sube_pages(fines, year):
         del pages[26:len(pages)-2]
     for _idx in range(2, len(pages) - 2):
         _pnum = _idx - 1
-        pages[_idx]["html"] = _re.sub(r"— \d+ —", f"— {_pnum} —", pages[_idx]["html"])
+        pages[_idx]["html"] = _re.sub(r'<div class="page-foot">[^<]*— \d+ —</div>', f'<div class="page-foot">— {_pnum} —</div>', pages[_idx]["html"])
 
     full_html = f"""<!doctype html>
 <html lang="tr">
