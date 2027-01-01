@@ -980,25 +980,24 @@ def build_sube_pages(fines, year):
         ]
     })
 
-    # NOTLAR (3 sayfa — Arka kapak içi dahil 32 sayfa / 4'ün katı)
-    for _n in range(3):
-        pages.append({
-            "html": f"""
-            <section class="page inner-page {'p-even' if _n % 2 == 0 else 'p-odd'}">
-              <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
-              <div class="sec-band" style="background:#334155"><span class="sec-band-badge">NOTLAR</span><div class="sec-band-title">ŞUBE &amp; SAHA NOTLARI</div></div>
-              <div style="flex:1;border:0.35mm dashed #cbd5e1;border-radius:2mm;padding:3mm;display:flex;flex-direction:column;justify-content:space-between;">
-                {''.join('<div style="border-bottom:0.25mm solid #e2e8f0;height:6.5mm;"></div>' for _ in range(13))}
-              </div>
-            </section>
-            """,
-            "pill_text": "NOTLAR",
-            "pill_rgb": (51, 65, 85),
-            "slide_title": "Şube ve Saha Notları",
-            "hl_label": "GYSYS • SİNOP",
-            "hl_val": "NOTLAR",
-            "bullets": ["Saha denetimleri ve şube işlemleri için not alanı."]
-        })
+    # ARKA KAPAK İÇİ: NOTLAR (Sayfa numarası yok — toplam 28 sayfa / 14 yaprak)
+    pages.append({
+        "html": f"""
+        <section class="page inner-page p-odd">
+          <div class="page-head">Sinop İl Tarım ve Orman Müdürlüğü — Gıda ve Yem Şube Müdürlüğü</div>
+          <div class="sec-band" style="background:#334155"><span class="sec-band-badge">NOTLAR</span><div class="sec-band-title">ŞUBE &amp; SAHA NOTLARI</div></div>
+          <div style="flex:1;border:0.35mm dashed #cbd5e1;border-radius:2mm;padding:3mm;display:flex;flex-direction:column;justify-content:space-between;">
+            {''.join('<div style="border-bottom:0.25mm solid #e2e8f0;height:6.5mm;"></div>' for _ in range(13))}
+          </div>
+        </section>
+        """,
+        "pill_text": "NOTLAR",
+        "pill_rgb": (51, 65, 85),
+        "slide_title": "Şube ve Saha Notları",
+        "hl_label": "GYSYS • SİNOP",
+        "hl_val": "NOTLAR",
+        "bullets": ["Saha denetimleri ve şube işlemleri için not alanı."]
+    })
 
     # SAYFA 28: ARKA KAPAK
     pages.append({
@@ -1056,7 +1055,10 @@ def build_sube_pages(fines, year):
 </style>"""
 
     import re as _re
-    for _idx in range(2, len(pages) - 4):
+    # 28 sayfa (1 Ön Kapak, 2 Ön Kapak Arkası, 3..26 İçerik [1..24], 27 Arka Kapak İçi, 28 Arka Kapak)
+    if len(pages) > 28:
+        del pages[26:len(pages)-2]
+    for _idx in range(2, len(pages) - 2):
         _pnum = _idx - 1
         pages[_idx]["html"] = _re.sub(r"— \d+ —", f"— {_pnum} —", pages[_idx]["html"])
 
