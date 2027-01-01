@@ -1637,6 +1637,12 @@ def build_pages_and_slides_data(fines, year):
             <thead><tr><th>İhlal / Madde</th><th style="width:33%">{year} Tutar</th><th style="width:20%">Not / Mercii</th></tr></thead>
             <tbody>{ozet_html}</tbody>
           </table>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5996 SK • 4733 SK • 4250 SK • 5977 SK • 5262 SK • 5326 SK • 7201 SK.<br/>
+            <strong>40/1-a..o:</strong> Sağlığa zararlı (1–5 Yıl Hapis), zararlı yem/temas/kalıntı ({p_40b}), kodeks ({p_40j}), taklit-tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+).<br/>
+            <strong>41/1-a..ı:</strong> Hijyen ({p_41a_bir}/{p_41a_per}/{p_41a_ur}), onaysız ({p_41b_dep}/{p_41b_ur}), kayıtsız ({p_41c_per}/{p_41c_ur}), engelleme/ithalat ({p_41c_eng}), STT ({p_41d_stt}).<br/>
+            <strong>4733 / 4250 / 5977 / 5262:</strong> TADAB ({p_4733_bel}+), gece alkol ({p_4250_gec}), GDO (5–12 Yıl), organik ({p_5262_org}).
+          </div>
           <div class="page-foot">Çizelge D — 35 —</div>
         </section>
         """,
@@ -1734,6 +1740,14 @@ def build_pages_and_slides_data(fines, year):
             <div class="p-tekerrur" style="margin-top:0">
               Çalıştırılacak mühendis/veteriner hekimin diploma sureti, SGK işe giriş bildirgesi ve noter/oda onaylı sözleşmesi dosyaya eklenip GGBS'ye işlenir. Personel ayrılırsa işletme <strong>30 gün içinde</strong> yenisini bildirmek zorundadır (40/1-ı: {p_40i}).
             </div>
+          </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5996 m. 30/1 • m. 22/7 • Kayıt–Onay Yön. m. 5, 7 • Kanun Ek-1.<br/>
+            <strong>Form:</strong> Yerinde İnceleme Formu; onaysız/eksikte Mühürleme + El Koyma Tutanağı + İPC Kararı (7201 SK ile tebliğ).<br/>
+            <strong>5996 m. 30/1 &amp; Kayıt–Onay m. 5, 7:</strong> Onaya tabi tesisler Şartlı/Kesin Onay Belgesi almadan çalışamaz.<br/>
+            <strong>41/1-b:</strong> Onay Belgesi almadan çalışma cezası: <strong>Üretim {p_41b_ur} • Depo/Satış {p_41b_dep}</strong> + faaliyet durdurma.<br/>
+            <strong>5996 m. 22/7 &amp; Ek-1:</strong> Kapsamdaki işletmeler zorunlu teknik personel istihdam etmek zorundadır.<br/>
+            <strong>40/1-ı:</strong> Zorunlu teknik personel çalıştırmama veya 30 gün içinde bildirmeme cezası: <strong>{p_40i}</strong>.
           </div>
           <div class="page-foot">Şube İşlemleri — 37 —</div>
         </section>
