@@ -1306,7 +1306,7 @@ def build_pages_and_slides_data(fines, year):
             ("Zararlı Yem & Aflatoksin B1", "Aflatoksin B1, ağır metal, küflü/bozulmuş veya hayvan sağlığına zararlı yem arzı yasaktır.", f"40/1-b / 40/1-d<br/>{p_40b} + İmha"),
             ("Yemlik GDO (5977 SK)", "Onaysız GDO yem ithali/kullanımı adli suçtur; onaylı yemlik GDO'da etiket/izlenebilirlik şarttır.", f"5977 m. 15<br/>5–12 Yıl / İPC"),
         ],
-        "<strong>İtiraz Farkı:</strong> 4733 SK tutanaklarında itiraz mercii <strong>15 gün İdare Mahkemesi</strong>; 4250 ve 5996 SK tutanaklarında <strong>15 gün Sulh Ceza Hâkimliği</strong> yazılır.",
+        f"<strong>İlgili Mevzuat:</strong> 4733 SK • 4250 SK • 5996 SK (Yem Hijyeni) • 5977 SK (Biyogüvenlik/GDO).<br/><strong>Formlar:</strong> TADAB Tespit Tutanağı + Resmî Kontrol Raporu + El Koyma Tutanağı + İPC Kararı (7201 SK) + Savcılık Suç Duyurusu.<br/><strong>İtiraz Farkı:</strong> 4733 SK → 15 gün İdare Mahkemesi • 4250 &amp; 5996 SK → 15 gün Sulh Ceza<br/><strong>4733 SK (8/5-g,ı,k):</strong> Belgesiz ({p_4733_bel}+), nargile belgesiz ({p_4733_nar}), internet ({p_4733_int}+)<br/><strong>4250 SK (m. 6–7):</strong> Gece alkol satışı ({p_4250_gec}); 18 yaş altında TCK 194 (Savcılık)<br/><strong>41/1-b / 41/1-c:</strong> Onaysız yem fabrikası ({p_41b_ur}) / Kayıtsız yem bayisi ({p_41c_per})<br/><strong>40/1-ı / 40/1-k:</strong> Yem fabrikasında Ek-1 eksikliği ({p_40i}) / Yem etiket-beyan ({p_40k_et})<br/><strong>40/1-b / 5977 m. 15:</strong> Zararlı yem ({p_40b}) / Onaysız GDO (5–12 Yıl Hapis)",
         "Alkol–Tütün–Nargile ve Yem İşletmeleri Denetimi",
         "TADAB (4733/4250) • YEM HİJYENİ • GDO (5977)",
         f"{p_4733_bel}+  |  {p_4250_gec}  |  {p_40b}",
