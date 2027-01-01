@@ -323,6 +323,13 @@ def build_pages_and_slides_data(fines, year):
             </div>
             <div class="p-tekerrur">Yeni kurulan veya geliri tespit edilemeyen işletmelerde doğrudan Alt Sınır uygulanır.</div>
           </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5326 SK (Kabahatler Kanunu) m. 17, 27 • 5996 SK m. 42/2 • 4733 SK • 6183 SK.<br/>
+            <strong>5326 SK m. 17, 27:</strong> 15 gün itiraz süresi; peşin ödemede %25 (1/4) indirim uygulanır.<br/>
+            <strong>5996 SK m. 42/2:</strong> İPC yetkisi İl Müdürüne (yazılı devirle İlçe Müdürüne) aittir.<br/>
+            <strong>6183 SK:</strong> 30 gün içinde ödenmeyen kesinleşmiş İPC'ler tahsil için Vergi Dairesine bildirilir.<br/>
+            <strong>40/1-l:</strong> Taklit/tağşiş cezası: önceki yıl gayrisafi geliri × %1 (Alt {p_40l_ur_alt}, Üst {p_40l_ust}).
+          </div>
           <div class="page-foot">— 3 —</div>
         </section>
         """,
@@ -406,7 +413,13 @@ def build_pages_and_slides_data(fines, year):
             </tbody>
           </table>
 
-          <div class="mini-note"><strong>İmza İmtina Kuralı:</strong> İşletmeci imzadan kaçınırsa tutanağa <em>"İmzadan imtina etmiştir"</em> şerhi düşülüp en az 2 kontrol görevlisi tarafından imzalanır; karar 7201 SK uyarınca tebliğ edilir.</div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5996 SK • Resmi Kontroller Yön. • 4733 SK • 5977 SK • 7201 SK.<br/>
+            <strong>İmza İmtina Kuralı:</strong> İşletmeci imzadan kaçınırsa tutanağa <em>"İmzadan imtina etmiştir"</em> şerhi düşülüp en az 2 kontrol görevlisi imzalar ve 7201 SK uyarınca tebliğ edilir.<br/>
+            <strong>41/1-a / 41/1-b:</strong> Ağır hijyen ({p_41a_per}–{p_41a_ur}) / Onaysız çalışma ({p_41b_ur}) + Mühürleme.<br/>
+            <strong>41/1-d / 40/1-l:</strong> STT/bozulmuş ({p_41d_stt}) / Tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+) + El Koyma.<br/>
+            <strong>40/1-a / 42/1 / 5977 / TCK 194:</strong> Sağlığa zararlı, sahte evrak, GDO, 18 yaş altı alkol → Savcılık Suç Duyurusu.
+          </div>
           <div class="page-foot">— 5 —</div>
         </section>
         """,
@@ -1347,6 +1360,12 @@ def build_pages_and_slides_data(fines, year):
               <tr><td><b>Alo 174 / Analiz İtirazı</b></td><td>İhbar ≤ 15 gün • Şahit itiraz 7 gün</td><td>Resmi Kont. Yön.</td></tr>
             </tbody>
           </table>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5996 SK • Gıda Hijyeni Yön. • Özel Hijyen Yön. • 4250 SK • Resmi Kont. Yön.<br/>
+            <strong>41/1-a:</strong> Sıcaklık, polar (%25) ve şahit numune ihlali: Perakende {p_41a_per} / Üretim {p_41a_ur}.<br/>
+            <strong>40/1-j:</strong> Yumurta 28 gün, ekmek tuzu (≤ %1,5) ve enerji içeceği kodeks ihlali: {p_40j}.<br/>
+            <strong>4250 m. 6–7:</strong> Gece alkol satışı ({p_4250_gec}) ve 100 m mesafe kuralı.
+          </div>
           <div class="page-foot">Çizelge A — 30 —</div>
         </section>
         """,
@@ -1397,6 +1416,12 @@ def build_pages_and_slides_data(fines, year):
               • <strong>Meslek Grupları:</strong> İşin nev'ine göre Gıda / Ziraat / Su Ürünleri / Kimya Mühendisi, Veteriner Hekim, Kimyager.
             </div>
           </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5996 m. 30/1 • m. 22/7 • Kayıt–Onay Yön. m. 5, 6, 7 • Kanun Ek-1.<br/>
+            <strong>41/1-b:</strong> Onay Belgesi almadan çalışma cezası: Üretim {p_41b_ur} / Depo-Satış {p_41b_dep} + Mühürleme.<br/>
+            <strong>41/1-c:</strong> Kayıt Belgesi almadan çalışma cezası: Perakende {p_41c_per} / Üretim {p_41c_ur}.<br/>
+            <strong>40/1-ı:</strong> Zorunlu teknik personel (Ek-1) çalıştırmama cezası: {p_40i}.
+          </div>
           <div class="page-foot">Çizelge B — 31 —</div>
         </section>
         """,
@@ -1436,6 +1461,12 @@ def build_pages_and_slides_data(fines, year):
               <tr><td><b>GDO (5977) / Organik (5262)</b></td><td>Numune + El Koyma + Savcılık / İPC</td><td>Analiz/sertifika yokluğu + Toplatma/İmha</td></tr>
             </tbody>
           </table>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5996 SK • 4733 SK • 4250 SK • 5977 SK • 5262 SK • 7201 SK.<br/>
+            <strong>40/1-a / 40/1-l:</strong> Sağlığa zararlı (1–5 Yıl Hapis) / Taklit-tağşiş (%1 Ciro, Alt {p_40l_ur_alt}+ + İfşa).<br/>
+            <strong>41/1-a,b,c,d,ç:</strong> Hijyen ({p_41a_per}–{p_41a_ur}), Onaysız ({p_41b_ur}), Kayıtsız ({p_41c_per}), STT ({p_41d_stt}), Engelleme ({p_41c_eng}).<br/>
+            <strong>4733 / 4250 / 5977 / 5262:</strong> TADAB ({p_4733_bel}+), Gece alkol ({p_4250_gec}), GDO (5–12 Yıl), Organik ({p_5262_org}).
+          </div>
           <div class="page-foot">Çizelge C — 32 —</div>
         </section>
         """,
@@ -1647,6 +1678,11 @@ def build_pages_and_slides_data(fines, year):
             <div class="p-tekerrur" style="margin-top:0">
               Evraklar tamamsa başvuru GGBS'ye işlenir, <strong>İşletme Kayıt Belgesi (TR-57-K-...)</strong> düzenlenir. Ücretler Bakanlık Döner Sermaye İşletmesi yıllık birim fiyat tarifesine göre (faaliyet türü/kapasiteye göre) alınır. Belge sonrası en geç <strong>3 ay içinde</strong> ilk resmi kontrol yapılır; unvan/adres/faaliyet değişikliğinde belge yenilenir.
             </div>
+          </div>
+          <div class="mini-note">
+            <strong>İlgili Mevzuat:</strong> 5996 m. 30/1 ve Kayıt–Onay Yön. m. 5–6: Onay kapsamı dışındaki tüm gıda/yem işletmeleri Kayıt Belgesi almadan çalışamaz.<br/>
+            <strong>Form:</strong> Denetimde Resmî Kontrol Raporu; belgesiz tespitte İPC Kararı düzenlenir ve 7201 SK ile imza/PTT/KEP tebliğ edilir.<br/>
+            <strong>41/1-c:</strong> Kayıt Belgesi almadan çalışma cezası: <strong>Perakende/Toplu Tüketim {p_41c_per} • Üretim {p_41c_ur}</strong>.
           </div>
           <div class="page-foot">Şube İşlemleri — 36 —</div>
         </section>
